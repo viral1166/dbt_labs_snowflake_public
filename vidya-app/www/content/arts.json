@@ -1746,5 +1746,100 @@
     ],
     "src": "https://www.musee-orsay.fr/fr/oeuvres/8284",
     "srcName": "Musée d’Orsay"
+  },
+  {
+    "id": "van-gogh-night-cafe",
+    "c": "art",
+    "title": "Van Gogh’s The Night Café: a late-night room painted in clashing colour",
+    "short": "The Night Café",
+    "meta": "5 min read",
+    "tags": "#vangogh #postimpressionism #arles",
+    "blurb": "A bright, tilted café at night, with red walls, green billiard tables and a lamp glowing over the room.",
+    "synopsis": "Vincent van Gogh painted The Night Café in 1888 in Arles. The painting shows a late-night café in the town. The Yale University Art Gallery holds it, and it was bequeathed to the gallery in 1961.",
+    "why": "A story about a painter who used clashing colour to show how a room can feel.",
+    "body": [
+      "Vincent van Gogh painted The Night Café in 1888 in Arles, an oil on canvas about 72 by 92 centimetres.",
+      "Yale’s catalogue describes the scene as the Café de la Gare, an all-night establishment in Arles.",
+      "Van Gogh wrote to his brother Theo that the café was a place where a person could ruin themselves, go mad or commit crimes, and he painted it to show that feeling.",
+      "The painting came to Yale through a bequest in 1961, after passing through the collection of Stephen Carlton Clark."
+    ],
+    "src": "https://artgallery.yale.edu/collections/objects/12507",
+    "srcName": "Yale University Art Gallery"
+  },
+  {
+    "id": "kahlo-two-fridas",
+    "c": "art",
+    "title": "Kahlo’s The Two Fridas: two selves joined by one heart",
+    "short": "The Two Fridas",
+    "meta": "5 min read",
+    "tags": "#kahlo #selfportrait #mexico",
+    "blurb": "Two versions of the artist sit side by side, joined by a single blood-red vein.",
+    "synopsis": "Frida Kahlo painted The Two Fridas in 1939, during her separation and divorce from Diego Rivera. It shows two seated versions of herself, joined by a shared heart. The Museo de Arte Moderno in Mexico City holds it.",
+    "why": "A story about heartbreak painted as a double portrait.",
+    "body": [
+      "Frida Kahlo painted The Two Fridas in 1939, during her separation and divorce from Diego Rivera.",
+      "The two figures sit side by side, their hearts linked by a vein that runs between them.",
+      "The painting was first shown at the International Exhibition of Surrealism in Mexico City in January 1940.",
+      "The Instituto Nacional de Bellas Artes bought it from Kahlo, and it was transferred to the Museo de Arte Moderno in 1966."
+    ],
+    "src": "https://artsandculture.google.com/asset/the-two-fridas/zAHG4EZ1WrwVYg",
+    "srcName": "Google Arts & Culture"
+  },
+  {
+    "id": "wiley-napoleon",
+    "c": "art",
+    "title": "Kehinde Wiley’s Napoleon Leading the Army over the Alps: a modern hero on horseback",
+    "short": "Napoleon Leading the Army",
+    "meta": "4 min read",
+    "tags": "#wiley #contemporary #david",
+    "blurb": "A Black man in streetwear rides a rearing horse, echoing a famous painting of Napoleon.",
+    "synopsis": "Kehinde Wiley painted Napoleon Leading the Army over the Alps in 2005, for his Rumors of War series. It reworks Jacques-Louis David's famous painting of Napoleon, and the Brooklyn Museum holds it.",
+    "why": "A story about how a contemporary artist answers an old image of power.",
+    "body": [
+      "Kehinde Wiley painted Napoleon Leading the Army over the Alps in 2005, as part of the Rumors of War series.",
+      "The painting reworks Jacques-Louis David’s famous image of Napoleon crossing the Alps.",
+      "Wiley replaces the French emperor with a contemporary Black man in camouflage and boots, challenging who gets to be a hero.",
+      "The Brooklyn Museum holds the painting, and has shown it alongside David’s source image."
+    ],
+    "src": "https://brooklynmuseum.org/objects/169803",
+    "srcName": "Brooklyn Museum"
+  },
+  {
+    "id": "kollwitz-mothers",
+    "c": "art",
+    "title": "Kollwitz’s The Mothers: grief, held close",
+    "short": "The Mothers",
+    "meta": "4 min read",
+    "tags": "#kollwitz #printmaking #war",
+    "blurb": "A huddle of mothers clutch their children close, their faces turned down in grief.",
+    "synopsis": "Käthe Kollwitz made The Mothers as a lithograph in 1919, the year after the First World War ended. It shows a huddled group of women protecting their children. MoMA holds a print from the War series.",
+    "why": "A story about how an artist turned personal loss into an image of shared grief.",
+    "body": [
+      "Käthe Kollwitz made The Mothers in 1919, the year after the First World War ended.",
+      "The image shows a tight huddle of women with their arms around their children, one woman hiding her face in her hands.",
+      "Kollwitz lost her son and grandson in the war, and these losses shaped her work.",
+      "A related woodcut was the final image in her War series, which was completed in 1922–23."
+    ],
+    "src": "https://www.moma.org/collection/works/69687",
+    "srcName": "MoMA"
+  },
+  {
+    "id": "okeeffe-jimson-weed",
+    "c": "art",
+    "title": "O’Keeffe’s Jimson Weed/White Flower No. 1: a flower seen close up",
+    "short": "Jimson Weed",
+    "meta": "4 min read",
+    "tags": "#okeeffe #flowers #modernism",
+    "blurb": "A large white flower fills the frame, cropped so tightly that it becomes an abstract form.",
+    "synopsis": "Georgia O’Keeffe painted Jimson Weed/White Flower No. 1 in 1932. It is an oil on canvas, 48 by 40 inches, that shows a jimson weed blossom at a massive scale. The Crystal Bridges Museum of American Art in Arkansas holds it.",
+    "why": "A story about the flower painting that made a famous artist visible to a wider world.",
+    "body": [
+      "Georgia O’Keeffe painted Jimson Weed/White Flower No. 1 in 1932, an oil on canvas, 48 by 40 inches.",
+      "She cropped the flower tightly, so that the blossom seems to fill the whole of the view.",
+      "The Crystal Bridges Museum of American Art holds the painting, which sold in 2014 for more than 44 million dollars.",
+      "The work is one of O’Keeffe’s best-known flower paintings, and is often cited as a turning point in her career."
+    ],
+    "src": "https://crystalbridges.org/artworks/2014-35",
+    "srcName": "Crystal Bridges Museum of American Art"
   }
 ]

@@ -2376,5 +2376,65 @@
     "tags": "#funny #picturebook #family",
     "src": "https://collins.co.uk/products/9780007215997",
     "srcName": "HarperCollins Children's Books (UK)"
+  },
+  {
+    "id": "daring-greatly",
+    "c": "bias",
+    "title": "Daring Greatly",
+    "author": "Brené Brown",
+    "year": 2012,
+    "blurb": "Why vulnerability is not weakness, and how the courage to be seen changes the way we live, love and lead.",
+    "synopsis": "Brené Brown, a researcher on shame and vulnerability, argues that the willingness to be seen, with all our imperfections, is the root of courage. She draws on interviews and research to show how daring to be vulnerable changes relationships, work and parenting.",
+    "five": [
+      "Brown explains that vulnerability is the feeling of uncertainty, risk and emotional exposure.",
+      "She shows how shame grows when we hide our imperfections.",
+      "Stories from her research show people who chose courage over comfort.",
+      "She argues that courage and vulnerability go together in daring work and daring love.",
+      "The lesson is that being willing to be seen is the start of a braver life."
+    ],
+    "works": [
+      [
+        "The Gifts of Imperfection",
+        "2010"
+      ],
+      [
+        "Rising Strong",
+        "2015"
+      ],
+      [
+        "Dare to Lead",
+        "2018"
+      ]
+    ],
+    "why": "A brave, honest look at why being vulnerable takes real courage.",
+    "tags": "#courage #vulnerability #leadership",
+    "src": "https://www.penguinrandomhouse.com/books/600469/daring-greatly-by-brene-brown/9781592407330/",
+    "srcName": "Penguin Random House"
+  },
+  {
+    "id": "a-mind-for-numbers",
+    "c": "mind",
+    "title": "A Mind for Numbers",
+    "author": "Barbara Oakley",
+    "year": 2014,
+    "blurb": "How to learn maths and science well, even if you once thought you were bad at them.",
+    "synopsis": "Barbara Oakley, an engineering professor who once struggled with maths, explains how the brain learns difficult subjects. She shares practical techniques for focus, memory and practice, and shows that anyone can improve with the right habits.",
+    "five": [
+      "Oakley shares her own struggle with maths and her later success in engineering.",
+      "She explains how the brain switches between focused and diffuse modes of thought.",
+      "Practice, memory and repetition are shown as the keys to understanding hard ideas.",
+      "She offers techniques to overcome procrastination and maths anxiety.",
+      "The lesson is that a mind for numbers can be built, not simply inherited."
+    ],
+    "works": [
+      [
+        "Learning How to Learn",
+        "2018"
+      ]
+    ],
+    "why": "A hopeful guide for anyone who has ever felt bad at maths or science.",
+    "tags": "#learning #maths #science",
+    "src": "https://www.penguinrandomhouse.com/books/314056/a-mind-for-numbers-by-barbara-oakley-phd/",
+    "srcName": "Penguin Random House"
   }
 ]
