@@ -94,7 +94,8 @@ const CATS = {
   mind: ["Mind & brain", "#CCFBF1", "#115E59", "#0F766E", "Mind"],
   funny: ["Funny, with a moral", "#FEF9C3", "#854D0E", "#A16207", "Fun"],
   art: ["Art", "#EDE9FE", "#5B21B6", "#7C3AED", "Art"],
-  vedic: ["Vedic", "#FFEDD5", "#9A3412", "#9A3412", "Ved"]
+  vedic: ["Vedic", "#FFEDD5", "#9A3412", "#9A3412", "Ved"],
+  exercise: ["Exercises", "#DCFCE7", "#166534", "#15803D", "Fit"]
 };
 const ring = c => `right:10%;top:16%;width:26%;aspect-ratio:1;border-radius:50%;border:2px solid ${c}`;
 const band = c => `left:0;right:0;top:24%;height:4%;background:${c}`;
@@ -253,7 +254,7 @@ const ART_SCENES = [
   { sky: "#D9F99D", ground: "#365314", sun: "#FDE68A", thumbBg: "#365314", obj: "left:30%;bottom:26%;width:30%;height:22%;background:#65A30D;border-radius:10px" }
 ];
 // Adds or updates books and art entries. Built-in items are never replaced because content ids differ.
-function applyContent(books, arts) {
+function applyContent(books, arts, exercises, base) {
   (books || []).forEach((raw, i) => {
     if (!raw || !raw.id || !raw.title || !CATS[raw.c] || raw.c === "art") return;
     const pal = COVER_COLORS[i % COVER_COLORS.length];
@@ -270,12 +271,22 @@ function applyContent(books, arts) {
     if (idx >= 0) ARTS[idx] = a; else { ARTS.push(a); FEED.push(a.id); }
     CAT[a.id] = Object.assign({ type: "art", source: "Art story", thumbFg: "#fff" }, a);
   });
+  (exercises || []).forEach((raw, i) => {
+    if (!raw || !raw.id || !raw.title) return;
+    const sc = ART_SCENES[i % ART_SCENES.length];
+    const images = (raw.images || []).map(p => (base || "") + p);
+    const e = Object.assign({ type: "exercise", sky: sc.sky, ground: sc.ground, sun: sc.sun, thumbBg: sc.thumbBg, obj: sc.obj, tags: "", why: "", blurb: "", synopsis: "", body: [], meta: "", short: raw.title, source: "Exercise" }, raw, { c: "exercise", images, thumbFg: "#fff" });
+    const idx = ARTS.findIndex(x => x.id === e.id);
+    if (idx >= 0) ARTS[idx] = e; else { ARTS.push(e); FEED.push(e.id); }
+    CAT[e.id] = Object.assign({}, e);
+  });
 }
 async function loadContentFrom(base) {
   const get = async f => { const r = await fetch(base + f, { cache: "no-store" }); if (!r.ok) throw new Error(f + " " + r.status); return r.json(); };
   const [books, arts] = await Promise.all([get("books.json"), get("arts.json")]);
-  applyContent(books, arts);
-  return { books: books.length, arts: arts.length };
+  const exercises = await get("exercises.json").catch(() => []);
+  applyContent(books, arts, exercises, base);
+  return { books: books.length, arts: arts.length + exercises.length };
 }
 let refreshing = false;
 async function refreshContent() {
@@ -383,7 +394,7 @@ function go(screen, extra) {
 function openItem(id) {
   const it = item(id); if (!it) return;
   if (it.type === "book") go("book", { openId: id });
-  else if (it.type === "art") go("article", { openId: id });
+  else if (it.type === "art" || it.type === "exercise") go("article", { openId: id });
   else if (it.text === "isha") go("scripture", { text: "isha" });
   else go("scripture", { text: "gita", ch: it.ch, v: it.v });
 }
@@ -493,6 +504,7 @@ function coverHTML(it, w, h, au, ti, pad) {
   return `<span class="cover" style="width:${w};height:${h};padding:${pad};background:${it.bg};color:${it.fg}"><span class="au" style="font-size:${au}px">${esc(it.author)}</span><span class="ti" style="font-size:${ti}px">${esc(it.title)}</span><span style="position:absolute;${it.motif}"></span></span>`;
 }
 function illHTML(it, h, label) {
+  if (it.images && it.images.length) return `<span class="ill" role="img" aria-label="${esc("Picture for " + (it.short || it.title))}" style="display:block;position:relative;height:${h};background:#fff"><img src="${esc(it.images[0])}" alt="" loading="lazy" style="position:absolute;inset:0;width:100%;height:100%;object-fit:contain">${label || ""}</span>`;
   return `<span class="ill" role="img" aria-label="${esc("Illustration for " + (it.short || it.title))}" style="display:block;height:${h};background:${it.sky}"><span style="left:0;right:0;bottom:0;height:34%;background:${it.ground}"></span><span style="width:22%;aspect-ratio:1;border-radius:50%;right:10%;top:12%;background:${it.sun}"></span><span style="${it.obj}"></span>${label || ""}</span>`;
 }
 function visual(it, big) {
@@ -517,7 +529,7 @@ function unread() {
 /* ---------- screens ---------- */
 function vHome() {
   const o = other(), u = unread();
-  const stories = [["bias", "Mindset", "Bias", "#1E3A5F", "#fff"], ["mind", "Mind", "Brain", "#0F766E", "#fff"], ["funny", "Laugh", "Funny", "#FACC15", "#111"], ["art", "Art", "Art", "#7C3AED", "#fff"], ["vedic", "Gita", "Gita", "#9A3412", "#fff"], ["picks", P[o].name + "’s picks", P[o].initial, P[o].color, "#fff"]];
+  const stories = [["bias", "Mindset", "Bias", "#1E3A5F", "#fff"], ["mind", "Mind", "Brain", "#0F766E", "#fff"], ["funny", "Laugh", "Funny", "#FACC15", "#111"], ["art", "Art", "Art", "#7C3AED", "#fff"], ["exercise", "Fitness", "Fit", "#15803D", "#fff"], ["vedic", "Gita", "Gita", "#9A3412", "#fff"], ["picks", P[o].name + "’s picks", P[o].initial, P[o].color, "#fff"]];
   return `<div class="scr"><header class="hd"><span class="logo" style="flex:1">Vidya</span>
 <button class="ib" data-act="go" data-to="activity" aria-label="Activity and liked history">${I.heart(26)}</button>
 <button class="ib" data-act="go" data-to="chat" aria-label="${u ? "Messages, " + u + " unread" : "Messages with " + P[o].name}">${I.send(26)}${u ? `<span style="position:absolute;top:4px;right:2px;min-width:18px;height:18px;border-radius:9px;background:#DC2626;color:#fff;font-size:11px;font-weight:700;display:flex;align-items:center;justify-content:center;padding:0 4px">${u}</span>` : ""}</button></header>
@@ -541,7 +553,7 @@ function exploreItems() {
 }
 function vExplore() {
   const o = other(), list = exploreItems();
-  const chips = [["all", "All"], ["bias", "Challenging bias"], ["mind", "Mind & brain"], ["funny", "Funny, with a moral"], ["art", "Art"], ["vedic", "Vedic"], ["picks", P[o].name + "’s picks"]];
+  const chips = [["all", "All"], ["bias", "Challenging bias"], ["mind", "Mind & brain"], ["funny", "Funny, with a moral"], ["art", "Art"], ["exercise", "Exercises"], ["vedic", "Vedic"], ["picks", P[o].name + "’s picks"]];
   return `<div class="scr"><header style="flex:none;padding:10px 14px 8px;display:flex;flex-direction:column;gap:10px"><h1 style="margin:0;font-size:22px">Explore</h1>
 <div style="display:flex;align-items:center;gap:8px;height:42px;background:var(--soft);border-radius:10px;padding:0 12px">${I.search(18)}<input id="q" data-in="q" aria-label="Search" value="${esc(UI.drafts.q || "")}" placeholder="Search books, authors, art, verses" style="flex:1;border:0;background:none;outline:none">${UI.drafts.q ? `<button data-act="clearq" style="font-size:13px;color:var(--mut);height:36px">Clear</button>` : ""}</div>
 <div class="chips" role="group" aria-label="Categories">${chips.map(([k, l]) => `<button class="chip${UI.cat === k ? " on" : ""}" aria-pressed="${UI.cat === k}" data-act="cat" data-cat="${k}">${esc(l)}</button>`).join("")}</div></header>
@@ -561,7 +573,7 @@ function vDaily() {
 <span style="font-size:11px;font-weight:600;letter-spacing:1.5px;text-transform:uppercase;color:#FDE68A">${esc(d.source)}</span>
 ${sa ? `<p lang="sa" style="margin:0;font-family:'Noto Serif Devanagari',serif;font-size:19px;line-height:1.7;white-space:pre-line">${esc(sa)}</p>` : ""}
 <h2 style="margin:0;font-size:21px;line-height:1.3">${esc(d.type === "book" ? d.title + " (" + d.year + ")" : d.title)}</h2><p style="margin:0;font-size:15px;line-height:1.55;color:#f5f5f5">${esc(d.synopsis)}</p>
-<button class="btn" data-act="open" data-id="${d.id}" style="align-self:flex-start;border-radius:999px;background:#fff;color:#111">${d.type === "book" ? "Open full card" : d.type === "art" ? "Read the story" : "Read the explanation"}</button></div>
+<button class="btn" data-act="open" data-id="${d.id}" style="align-self:flex-start;border-radius:999px;background:#fff;color:#111">${d.type === "book" ? "Open full card" : d.type === "exercise" ? "Open the exercise" : d.type === "art" ? "Read the story" : "Read the explanation"}</button></div>
 <div style="position:absolute;right:8px;bottom:14px;display:flex;flex-direction:column;gap:6px;align-items:center;color:#fff">${actionsRow(d, true).replace('style="margin-left:auto"', "")}
 <button class="ib" data-act="dprev" aria-label="Previous lesson" style="border-radius:50%;border:1px solid #525252">${I.up(22)}</button><button class="ib" data-act="dnext" aria-label="Next lesson" style="border-radius:50%;background:#fff;color:#111">${I.down(22)}</button></div></div>
 <p style="margin:0 0 8px;text-align:center;font-size:12px;color:#a3a3a3">Use the arrows for the previous or next lesson</p></div>`;
@@ -653,9 +665,9 @@ function vBook() {
 <form data-form="note" data-id="${b.id}" style="display:flex;gap:8px"><input id="note" data-in="note" class="fld" aria-label="Add a note" value="${esc(UI.drafts.note || "")}" placeholder="Add a note for ${esc(P[other()].name)}"><button class="btn" type="submit" style="background:none;color:var(--acc)">Post</button></form></section></div></div></div>`;
 }
 function vArticle() {
-  const it = item(UI.openId); const a = deco(it && it.type === "art" ? it : CAT.monet);
+  const it = item(UI.openId); const a = deco(it && (it.type === "art" || it.type === "exercise") ? it : CAT.monet);
   return `<div class="scr"><header class="hd" style="padding-left:6px"><button class="ib" data-act="back" aria-label="Back">${I.back(24)}</button><h1>Art story</h1><button class="ib" data-act="save" data-id="${a.id}" aria-pressed="${a.saved}" aria-label="${a.saved ? "Remove from saved" : "Save"}">${I.save(23, a.saved ? "currentColor" : "none")}</button></header>
-<div class="sc">${illHTML(a, "230px")}<article style="padding:18px 18px 28px;display:flex;flex-direction:column;gap:12px"><h2 style="margin:0;font-size:24px;line-height:1.2">${esc(a.title)}</h2><div style="font-size:12px;color:var(--mut)">${esc(a.meta)}</div>
+<div class="sc">${a.images && a.images.length > 1 ? `<div style="display:flex;gap:6px;overflow-x:auto">${a.images.map(s => `<img src="${esc(s)}" alt="" loading="lazy" style="height:230px;flex:none;object-fit:contain;background:#fff">`).join("")}</div>` : illHTML(a, "230px")}<article style="padding:18px 18px 28px;display:flex;flex-direction:column;gap:12px"><h2 style="margin:0;font-size:24px;line-height:1.2">${esc(a.title)}</h2><div style="font-size:12px;color:var(--mut)">${esc(a.meta)}</div>
 ${a.body.map(p => `<p style="margin:0;font-size:16px;line-height:1.65">${esc(p)}</p>`).join("")}<div class="acts" style="border-top:1px solid var(--line);margin-top:6px">${actionsRow(a)}</div>
 ${a.src ? `<button class="btn" data-act="source" data-id="${a.id}" style="width:100%">View source ↗ <span style="font-weight:400;color:var(--mut)">${esc(a.srcName || "")}</span></button>` : ""}
 <button class="lnk" data-act="comment" data-id="${a.id}">${esc(a.commentLabel)}</button></article></div></div>`;
@@ -707,7 +719,7 @@ function vSheet() {
     inner = `<div style="overflow-y:auto;padding:14px 18px 22px;display:flex;flex-direction:column;gap:14px"><div style="display:flex;gap:14px;align-items:flex-start">${visual(si, false)}<div style="display:flex;flex-direction:column;gap:6px"><span class="pill" style="background:${cat[1]};color:${cat[2]}">${esc(cat[0])}</span><h3 style="margin:0;font-size:18px;line-height:1.25">${esc(si.title)}</h3><div style="font-size:13px;color:var(--mut)">${esc(si.meta)}</div></div></div>
 <div><h4 style="margin:0 0 6px;font-size:14px">Synopsis</h4><p style="margin:0;font-size:14px;line-height:1.55">${esc(si.synopsis)}</p></div>
 <div style="background:var(--card);border-radius:12px;padding:12px 14px"><h4 style="margin:0 0 6px;font-size:14px">Why it fits your categories</h4><p style="margin:0;font-size:13px;line-height:1.55;color:var(--mut)">${esc(si.why)}</p><div style="display:flex;flex-wrap:wrap;gap:6px;margin-top:10px">${(si.type === "book" ? ["Standalone", "Not a period drama", "Plain language"] : [si.type === "art" ? "Art story" : "Vedic text"]).map(x => `<span class="ok">${I.check(12)}${x}</span>`).join("")}</div></div>
-<div style="display:flex;gap:8px"><button class="btn pri" data-act="open" data-id="${si.id}" style="flex:1">${si.type === "book" ? "Open full card" : si.type === "art" ? "Read the story" : "Read the verse"}</button>${actionsRow(si).replace('style="margin-left:auto"', "")}</div></div>`;
+<div style="display:flex;gap:8px"><button class="btn pri" data-act="open" data-id="${si.id}" style="flex:1">${si.type === "book" ? "Open full card" : si.type === "exercise" ? "Open the exercise" : si.type === "art" ? "Read the story" : "Read the verse"}</button>${actionsRow(si).replace('style="margin-left:auto"', "")}</div></div>`;
   } else if (UI.sheet === "verses") {
     title = "Chapters and verses";
     const t = UI.menuText;
