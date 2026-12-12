@@ -146,19 +146,19 @@ const BOOKS = [
     works: [["Marry Him", 2010]] }
 ];
 const ARTS = [
-  { id: "monet", c: "art", title: "Why Monet painted the same haystacks 25 times", short: "Monet’s haystacks", meta: "4 min read", sky: "#F4C27A", ground: "#7A8B3A", sun: "#F97316", thumbBg: "#B45309", tags: "#impressionism #light #monet",
+  { id: "monet", src: "https://www.metmuseum.org/art/collection/search/437122", srcName: "The Met collection", c: "art", title: "Why Monet painted the same haystacks 25 times", short: "Monet’s haystacks", meta: "4 min read", sky: "#F4C27A", ground: "#7A8B3A", sun: "#F97316", thumbBg: "#B45309", tags: "#impressionism #light #monet",
     obj: "left:12%;bottom:26%;width:38%;height:30%;background:#B45309;border-radius:50% 50% 8% 8% / 70% 70% 8% 8%",
     blurb: "He worked on several canvases at once, switching as the light changed.",
     synopsis: "In 1890–91 Claude Monet painted the stacks of wheat near his home in Giverny again and again, working on several canvases at once and switching as the light changed through the day and the seasons.",
     why: "An art story about how great artists see: the subject was never the hay, it was light and time.",
     body: ["In 1890, Claude Monet began painting the stacks of wheat that stood in a field next to his home in Giverny, in northern France.", "He set up several canvases at once and switched between them as the light shifted, sometimes after only minutes. Over 1890–91 he made about 25 of them, in summer haze, autumn sun and winter frost.", "When 15 were shown together in Paris in 1891, they were a great success. Viewers realised the real subject was not the hay at all, but light, colour and the passing of time."] },
-  { id: "varma", c: "art", title: "Raja Ravi Varma’s printing press", short: "Ravi Varma’s press", meta: "6 min read", sky: "#C4B5FD", ground: "#4C1D95", sun: "#FDE68A", thumbBg: "#4C1D95", tags: "#indianart #ravivarma",
+  { id: "varma", src: "https://artsandculture.google.com/story/LgWhb6TmLZfoIw", srcName: "Google Arts & Culture", c: "art", title: "Raja Ravi Varma’s printing press", short: "Ravi Varma’s press", meta: "6 min read", sky: "#C4B5FD", ground: "#4C1D95", sun: "#FDE68A", thumbBg: "#4C1D95", tags: "#indianart #ravivarma",
     obj: "left:12%;bottom:26%;width:28%;height:38%;background:#7C3AED;border:3px solid #FDE68A",
     blurb: "How one painter put art of the epics into ordinary homes.",
     synopsis: "In 1894 the painter Raja Ravi Varma set up a lithographic press near Bombay. Prints of his paintings of gods and epics became affordable, and for the first time ordinary homes could hang such art.",
     why: "An Indian art story about how art reached everyday people, and how one artist shaped how millions imagine the epics.",
     body: ["Raja Ravi Varma (1848–1906) was famous for painting Hindu gods and scenes from the epics in a realistic style influenced by European oil painting.", "In 1894 he set up a lithographic press in Ghatkopar, near Bombay, later moving it to Malavli near Lonavala. It turned his paintings into cheap colour prints.", "For the first time, ordinary families could hang images of Lakshmi, Saraswati or Shakuntala at home. Many of the faces we picture for these figures still trace back to his prints."] },
-  { id: "kalamkari", c: "art", title: "How Kalamkari got its name", short: "Kalamkari", meta: "5 min read", sky: "#E7E5E4", ground: "#3F3F46", sun: "#B91C1C", thumbBg: "#3F3F46", tags: "#kalamkari #textiles",
+  { id: "kalamkari", src: "https://sahapedia.org/kalamkari-introduction", srcName: "Sahapedia", c: "art", title: "How Kalamkari got its name", short: "Kalamkari", meta: "5 min read", sky: "#E7E5E4", ground: "#3F3F46", sun: "#B91C1C", thumbBg: "#3F3F46", tags: "#kalamkari #textiles",
     obj: "left:18%;bottom:22%;width:4%;height:44%;background:#78350F;transform:rotate(-25deg)",
     blurb: "Pen-work: epic scenes drawn freehand on cloth with a bamboo pen.",
     synopsis: "Kalamkari means pen-work: qalam for pen and kari for craft. Artists in Andhra Pradesh draw epic scenes freehand on cloth with a bamboo pen and fill them with natural dyes.",
@@ -240,6 +240,62 @@ const CAT = {};
 BOOKS.forEach(b => { CAT[b.id] = Object.assign({ type: "book", source: "Book · " + CATS[b.c][0], short: b.title, meta: b.author + " · " + b.year, thumbBg: b.bg, thumbFg: b.fg }, b); });
 ARTS.forEach(a => { CAT[a.id] = Object.assign({ type: "art", source: "Art story", thumbFg: "#fff" }, a); });
 CAT[ISHA.id] = Object.assign({ thumbFg: "#fff" }, ISHA);
+
+/* ---------- books and art from content files (pull down on Home to refresh) ---------- */
+const CONTENT_REMOTE = "https://raw.githubusercontent.com/viral1166/dbt_labs_snowflake_public/claude/beautiful-rubin-gh5cgb/vidya-app/content/";
+const COVER_STYLES = [ring, band, dot];
+const COVER_COLORS = [["#0F766E", "#fff", "#E6F2F0"], ["#1E3A5F", "#fff", "#E8EEF6"], ["#7C2D12", "#fff", "#F7EBE4"], ["#4C1D95", "#fff", "#EEE9FB"], ["#854D0E", "#fff", "#FBF3DA"], ["#111827", "#fff", "#EEF0F3"]];
+const ART_SCENES = [
+  { sky: "#F4C27A", ground: "#7A8B3A", sun: "#F97316", thumbBg: "#B45309", obj: "left:12%;bottom:26%;width:38%;height:30%;background:#B45309;border-radius:50% 50% 8% 8% / 70% 70% 8% 8%" },
+  { sky: "#C4B5FD", ground: "#4C1D95", sun: "#FDE68A", thumbBg: "#4C1D95", obj: "left:12%;bottom:26%;width:28%;height:38%;background:#7C3AED;border:3px solid #FDE68A" },
+  { sky: "#BFDBFE", ground: "#1E3A8A", sun: "#FDE047", thumbBg: "#1E3A8A", obj: "left:20%;bottom:30%;width:7%;height:20%;background:#FDE047;border-radius:50% 50% 20% 20%" },
+  { sky: "#FECACA", ground: "#7F1D1D", sun: "#FCA5A5", thumbBg: "#7F1D1D", obj: "right:16%;bottom:28%;width:22%;height:34%;background:#FCA5A5;border-radius:50% 50% 8% 8%" },
+  { sky: "#D9F99D", ground: "#365314", sun: "#FDE68A", thumbBg: "#365314", obj: "left:30%;bottom:26%;width:30%;height:22%;background:#65A30D;border-radius:10px" }
+];
+// Adds or updates books and art entries. Built-in items are never replaced because content ids differ.
+function applyContent(books, arts) {
+  (books || []).forEach((raw, i) => {
+    if (!raw || !raw.id || !raw.title || !CATS[raw.c] || raw.c === "art") return;
+    const pal = COVER_COLORS[i % COVER_COLORS.length];
+    const b = Object.assign({ type: "book", bg: pal[0], fg: pal[1], tileBg: pal[2], motif: COVER_STYLES[i % 3](pal[1]), five: [], works: [], tags: "", why: "", blurb: "" }, raw);
+    const idx = BOOKS.findIndex(x => x.id === b.id);
+    if (idx >= 0) BOOKS[idx] = b; else { BOOKS.push(b); FEED.push(b.id); }
+    CAT[b.id] = Object.assign({ type: "book", source: "Book · " + CATS[b.c][0], short: b.title, meta: b.author + " · " + b.year, thumbBg: b.bg, thumbFg: b.fg }, b);
+  });
+  (arts || []).forEach((raw, i) => {
+    if (!raw || !raw.id || !raw.title) return;
+    const sc = ART_SCENES[i % ART_SCENES.length];
+    const a = Object.assign({ type: "art", sky: sc.sky, ground: sc.ground, sun: sc.sun, thumbBg: sc.thumbBg, obj: sc.obj, tags: "", why: "", blurb: "", synopsis: "", body: [], meta: "", short: raw.title }, raw, { c: "art" });
+    const idx = ARTS.findIndex(x => x.id === a.id);
+    if (idx >= 0) ARTS[idx] = a; else { ARTS.push(a); FEED.push(a.id); }
+    CAT[a.id] = Object.assign({ type: "art", source: "Art story", thumbFg: "#fff" }, a);
+  });
+}
+async function loadContentFrom(base) {
+  const get = async f => { const r = await fetch(base + f, { cache: "no-store" }); if (!r.ok) throw new Error(f + " " + r.status); return r.json(); };
+  const [books, arts] = await Promise.all([get("books.json"), get("arts.json")]);
+  applyContent(books, arts);
+  return { books: books.length, arts: arts.length };
+}
+let refreshing = false;
+async function refreshContent() {
+  if (refreshing) return;
+  refreshing = true; flash("Refreshing books and art…");
+  try { const n = await loadContentFrom(CONTENT_REMOTE); flash("Up to date: " + n.books + " books, " + n.arts + " art stories"); }
+  catch (e) {
+    try { const n = await loadContentFrom("content/"); flash("Offline: showing saved books and art (" + n.books + " books, " + n.arts + " stories)"); }
+    catch (e2) { flash("Couldn’t refresh. Check your connection."); }
+  }
+  refreshing = false; render();
+}
+// Pull down on Home (at the top of the feed) to refresh books and art. Only that feed is affected.
+let pullStart = null, pullDist = 0;
+document.addEventListener("touchstart", e => {
+  const sc = document.querySelector(".sc");
+  pullStart = UI.screen === "home" && sc && sc.scrollTop <= 0 && !refreshing ? e.touches[0].clientY : null; pullDist = 0;
+}, { passive: true });
+document.addEventListener("touchmove", e => { if (pullStart != null) pullDist = e.touches[0].clientY - pullStart; }, { passive: true });
+document.addEventListener("touchend", () => { const go2 = pullStart != null && pullDist > 80; pullStart = null; pullDist = 0; if (go2) refreshContent(); }, { passive: true });
 
 const S = { me: "viral", mode: "connecting", canWrite: true, stale: false, gita: null, gitaErr: false,
   data: { marks: {}, comments: {}, messages: {}, profiles: {}, explanations: {} } };
@@ -601,6 +657,7 @@ function vArticle() {
   return `<div class="scr"><header class="hd" style="padding-left:6px"><button class="ib" data-act="back" aria-label="Back">${I.back(24)}</button><h1>Art story</h1><button class="ib" data-act="save" data-id="${a.id}" aria-pressed="${a.saved}" aria-label="${a.saved ? "Remove from saved" : "Save"}">${I.save(23, a.saved ? "currentColor" : "none")}</button></header>
 <div class="sc">${illHTML(a, "230px")}<article style="padding:18px 18px 28px;display:flex;flex-direction:column;gap:12px"><h2 style="margin:0;font-size:24px;line-height:1.2">${esc(a.title)}</h2><div style="font-size:12px;color:var(--mut)">${esc(a.meta)}</div>
 ${a.body.map(p => `<p style="margin:0;font-size:16px;line-height:1.65">${esc(p)}</p>`).join("")}<div class="acts" style="border-top:1px solid var(--line);margin-top:6px">${actionsRow(a)}</div>
+${a.src ? `<button class="btn" data-act="source" data-id="${a.id}" style="width:100%">View source ↗ <span style="font-weight:400;color:var(--mut)">${esc(a.srcName || "")}</span></button>` : ""}
 <button class="lnk" data-act="comment" data-id="${a.id}">${esc(a.commentLabel)}</button></article></div></div>`;
 }
 function vChat() {
@@ -716,7 +773,7 @@ document.addEventListener("click", e => {
     case "mtext": UI.menuText = d.t; render(); break;
     case "mch": UI.menuCh = UI.menuCh === +d.c ? 0 : +d.c; render(); break;
     case "mverse": if (+d.c === 0) { UI.text = "isha"; UI.sheet = null; startLock(); render(); } else gotoVerse(+d.c, +d.v); break;
-    case "source": { const bk = BOOKS.find(x => x.id === d.id); if (bk && bk.src) { window.VidyaNative ? VidyaNative.openLink(bk.src) : window.open(bk.src, "_blank"); } break; }
+    case "source": { const bk = CAT[d.id]; if (bk && bk.src) { window.VidyaNative ? VidyaNative.openLink(bk.src) : window.open(bk.src, "_blank"); } break; }
     case "export": exportData(); break;
     case "ptab": UI.profTab = d.tab; render(); break;
     case "editbio": UI.editingBio = !UI.editingBio; UI.drafts.bio = (S.data.profiles[S.me] || {}).bio || ""; render(); break;
@@ -764,6 +821,7 @@ function subscribe() {
 }
 (() => {
   S.mode = "local"; loadLocal(); render();
+  loadContentFrom("content/").then(() => render()).catch(() => {});
   if (window.VidyaNative) VidyaNative.onBack(() => {
     if (locked()) { flash("Keep reading for " + Math.ceil((UI.lockUntil - Date.now()) / 1000) + " more seconds"); return; }
     if (UI.sheet) { UI.sheet = null; render(); return; }
