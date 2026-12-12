@@ -55,13 +55,13 @@ jobs:
 
       - name: Copy APK
         run: |
-          APK=$(find vidya-app/android -name '*.apk' -path '*outputs*' | head -1)
-          echo "Found $APK"; test -n "$APK"; cp "$APK" Vidya.apk
+          APK=$(find android -name '*.apk' -path '*outputs*' | head -1)
+          echo "Found $APK"; test -n "$APK"; cp "$APK" Vidya.apk && ls -l Vidya.apk
 
       - uses: actions/upload-artifact@v4
         with:
           name: Vidya-apk
-          path: Vidya.apk
+          path: vidya-app/Vidya.apk
 
       - name: Publish release for easy phone download
         uses: softprops/action-gh-release@v2
@@ -69,4 +69,4 @@ jobs:
           tag_name: vidya-build-${{ github.run_number }}
           name: Vidya build ${{ github.run_number }}
           make_latest: false
-          files: Vidya.apk
+          files: vidya-app/Vidya.apk
