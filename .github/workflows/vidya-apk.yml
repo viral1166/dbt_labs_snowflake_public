@@ -29,12 +29,14 @@ jobs:
           distribution: temurin
           java-version: 21
 
-      - name: Install Android platform 37 (SDK is preinstalled on the runner)
+      - name: Install newest Android platform the runner offers
         run: |
-          SDKM=$(find "$ANDROID_HOME/cmdline-tools" -path '*/bin/sdkmanager' | head -1)
-          echo "Using $SDKM"
-          yes | "$SDKM" --sdk_root="$ANDROID_HOME" --licenses > /dev/null || true
-          "$SDKM" --sdk_root="$ANDROID_HOME" "platforms;android-37" "build-tools;37.0.0" > /dev/null
+          SDKM="$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager"
+          yes | "$SDKM" --sdk_root="$ANDROID_HOME" --licenses > /dev/null 2>&1 || true
+          N=$("$SDKM" --sdk_root="$ANDROID_HOME" --list 2>/dev/null | grep -o 'platforms;android-[0-9]*' | sed 's/.*-//' | sort -n | tail -1)
+          echo "Newest platform: $N"
+          "$SDKM" --sdk_root="$ANDROID_HOME" "platforms;android-$N" > /dev/null
+          echo "PLATFORM=$N" >> "$GITHUB_ENV"
           echo "sdk.dir=$ANDROID_HOME" > "$GITHUB_WORKSPACE/vidya-app/android/local.properties"
 
       - name: Build web bundle and sync Android project
@@ -47,7 +49,7 @@ jobs:
         working-directory: vidya-app/android
         run: |
           chmod +x gradlew
-          ./gradlew assembleDebug --no-daemon
+          ./gradlew assembleDebug --no-daemon -PcompileSdkVersion=$PLATFORM -PtargetSdkVersion=$PLATFORM
 
       - name: Copy APK
         run: cp vidya-app/android/app/build/outputs/apk/debug/app-debug.apk Vidya.apk
