@@ -54,7 +54,9 @@ jobs:
           ./gradlew assembleDebug --no-daemon -PcompileSdkVersion=$PLATFORM -PtargetSdkVersion=$PLATFORM
 
       - name: Copy APK
-        run: cp vidya-app/android/app/build/outputs/apk/debug/app-debug.apk Vidya.apk
+        run: |
+          APK=$(find vidya-app/android -name '*.apk' -path '*outputs*' | head -1)
+          echo "Found $APK"; test -n "$APK"; cp "$APK" Vidya.apk
 
       - uses: actions/upload-artifact@v4
         with:
