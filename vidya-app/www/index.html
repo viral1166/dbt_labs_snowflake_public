@@ -613,7 +613,8 @@ ${v === 1 ? `<p style="margin:0;font-size:14px;color:var(--mut)"><b style="color
     : c ? `<section style="background:var(--card);border-radius:14px;padding:14px;display:flex;flex-direction:column;gap:10px"><p style="margin:0;font-size:14px;color:var(--mut)">A plain-words explanation for this verse is coming in a later update. Read the translation above.</p></section>` : "";
   return `${illHTML(d, "150px", `<span style="left:14px;bottom:10px;color:#fff;font-weight:700;font-size:13px;text-shadow:0 1px 3px rgba(0,0,0,.5)">${esc(d.meta)}</span>`)}
 <article style="padding:18px 18px 28px;display:flex;flex-direction:column;gap:16px">${prog}
-<div style="background:var(--vedbg);border-radius:14px;padding:16px"><p class="sa" lang="sa">${esc(g.sa)}</p><p class="tr">${esc(g.tr)}</p></div>
+<div style="background:var(--vedbg);border-radius:14px;padding:16px"><p class="sa" lang="sa">${esc(g.sa)}</p><p class="tr">${esc(g.tr)}</p>
+<button class="ib" data-act="chant" data-src="${c ? `content/audio/gita/${c}-${v}.mp3` : "content/audio/isha/1.mp3"}" aria-label="Play Sanskrit chant for this verse" style="margin-top:8px;display:flex;align-items:center;gap:6px;font-size:13px">${I.play ? I.play(18) : "▶"} Play chant</button></div>
 ${g.en ? `<section class="sec"><h3>Translation</h3><p style="margin:0;font-size:15px;line-height:1.55">${esc(g.en)}</p><p style="margin:4px 0 0;font-size:11px;color:var(--mut)">Shri Purohit Swami (1935)</p></section>` : ""}
 ${explBlock}
 <div style="display:flex;align-items:center;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
@@ -763,6 +764,11 @@ document.addEventListener("click", e => {
   const d = el.dataset, id = d.id;
   switch (d.act) {
     case "go": go(d.to); break;
+    case "chant": {
+      const a = new Audio(d.src);
+      a.play().catch(() => flash("The chant for this verse isn’t available yet."));
+      break;
+    }
     case "back": go(UI.from && UI.from !== UI.screen ? UI.from : "home"); break;
     case "like": toggle("like", id); break;
     case "save": toggle("save", id, "Saved to " + P[S.me].name + "’s shelf", "Removed from saved"); break;
