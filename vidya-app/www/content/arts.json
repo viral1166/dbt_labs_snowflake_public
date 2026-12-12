@@ -340,5 +340,100 @@
     ],
     "src": "https://www.metmuseum.org/art/collection/search/57651",
     "srcName": "The Metropolitan Museum of Art"
+  },
+  {
+    "id": "the-scream",
+    "c": "art",
+    "title": "Munch’s The Scream: a scream in the landscape",
+    "short": "The Scream",
+    "meta": "4 min read",
+    "tags": "#munch #expressionism #anxiety",
+    "blurb": "A walk at sunset that became one of the world’s most recognised images of anxiety.",
+    "synopsis": "Edvard Munch began The Scream after a walk at sunset with two friends in Oslo. The Munch Museum calls it a universal symbol of anxiety, and it exists in several versions.",
+    "why": "A story about how a single moment of feeling can become a picture everyone recognises.",
+    "body": [
+      "Edvard Munch made The Scream in the 1890s, and the Munch Museum says it began with a walk Munch took around sunset with two friends.",
+      "The museum notes that the work exists in several versions, including paintings, pastels and prints. The motif has become one of the best-known images in art.",
+      "The figure’s open mouth and the swirling landscape are not realistic, but they make the feeling clear. The painting is a study of the human condition rather than a scene.",
+      "The Scream shows how an art work can carry an inner state of mind to people across the world."
+    ],
+    "src": "https://munch.no/en/our-collection/5-things-you-should-know-about-the-scream/",
+    "srcName": "Munch Museum"
+  },
+  {
+    "id": "little-dancer",
+    "c": "art",
+    "title": "Degas’s Little Dancer Aged Fourteen: one sculpture, many copies",
+    "short": "Little Dancer",
+    "meta": "5 min read",
+    "tags": "#degas #sculpture #impressionism",
+    "blurb": "The wax statue Degas made and kept, and why bronze copies fill museums around the world.",
+    "synopsis": "Edgar Degas modelled Little Dancer Aged Fourteen in wax, with real cloth and a tutu. He showed it once, in 1881, and kept it in his studio until his death.",
+    "why": "A story about an artist who kept reworking a single piece, and how one work travelled the world in copies.",
+    "body": [
+      "Edgar Degas made Little Dancer Aged Fourteen as a wax figure over a metal armature, bulked out with materials such as wood, rope and cloth.",
+      "The National Gallery of Art explains that Degas showed the work publicly only once, at the 1881 exhibition of Impressionists. Afterwards it stayed in his studio for the rest of his life.",
+      "Bronze copies were cast after his death, and they now fill museums around the world. The gallery notes that Degas himself made only one original.",
+      "The little dancer shows how a single artwork can be copied endlessly while the original remains one of a kind."
+    ],
+    "src": "https://www.nga.gov/stories/edgar-degas-one-little-dancer.html",
+    "srcName": "National Gallery of Art"
+  },
+  {
+    "id": "madame-x",
+    "c": "art",
+    "title": "Sargent’s Madame X: the painting that shocked Paris",
+    "short": "Madame X",
+    "meta": "5 min read",
+    "tags": "#sargent #portrait #scandal",
+    "blurb": "A portrait that caused a scandal in Paris, and how X-rays revealed Sargent’s changes.",
+    "synopsis": "John Singer Sargent painted Madame X, a portrait of Virginie Gautreau, in Paris. The painting caused a scandal, and the Met’s research shows how Sargent changed it, including the shoulder strap.",
+    "why": "A story about how a shocking portrait was reworked, and how a museum can read its hidden layers.",
+    "body": [
+      "John Singer Sargent painted the portrait of Virginie Gautreau, known as Madame X, in Paris. When it was shown in 1884, many viewers found the pose and the pale skin scandalous.",
+      "The Met’s essay Revealing Madame X describes how Sargent altered the painting, including moving one shoulder strap. X-radiographs and pigment mapping show the changes that the artist made.",
+      "The Met’s other essay traces how the painting came to New York in 1916, after the sitter’s death, and how it has been shown since.",
+      "Madame X shows how a portrait can change as its painter reconsiders it, and how science can reveal those decisions."
+    ],
+    "src": "https://www.metmuseum.org/essays/revealing-madame-x",
+    "srcName": "The Metropolitan Museum of Art"
+  },
+  {
+    "id": "sunflower-seeds",
+    "c": "art",
+    "title": "Ai Weiwei’s Sunflower Seeds: millions of porcelain seeds",
+    "short": "Sunflower Seeds",
+    "meta": "4 min read",
+    "tags": "#aiweiwei #contemporary #china",
+    "blurb": "Porcelain seeds on the floor of Tate Modern’s Turbine Hall, made one by one by hand.",
+    "synopsis": "Ai Weiwei’s Sunflower Seeds filled the Turbine Hall at Tate Modern from October 2010 to May 2011. Each seed was made by hand in Jingdezhen, and the work was framed as a comment on mass production and Chinese identity.",
+    "why": "A story about how a huge artwork can ask us to look at labour, scale and individual lives.",
+    "body": [
+      "Ai Weiwei’s Sunflower Seeds was the eleventh commission in Tate Modern’s Unilever Series. It was shown in the Turbine Hall from 12 October 2010 to 2 May 2011.",
+      "Tate describes the work as millions of porcelain seeds, each made by hand. Dezeen reports that each seed was moulded, fired, painted and fired again in Jingdezhen.",
+      "The work was also a comment on mass production and on the workers who made the seeds, and it was framed as a collective action in support of artistic freedom.",
+      "Sunflower Seeds shows how one simple form, repeated many times, can hold a whole community’s labour."
+    ],
+    "src": "https://www.tate.org.uk/whats-on/tate-modern/exhibition/unilever-series/unilever-series-ai-weiwei-sunflower-seeds",
+    "srcName": "Tate"
+  },
+  {
+    "id": "chagall-village",
+    "c": "art",
+    "title": "Chagall’s I and the Village: memory of a childhood village",
+    "short": "I and the Village",
+    "meta": "4 min read",
+    "tags": "#chagall #memory #cubism",
+    "blurb": "A dreamlike painting of a village Chagall left behind, shown through two faces and a cow.",
+    "synopsis": "Marc Chagall painted I and the Village in 1911 in Paris, the year after he left his childhood home. It draws on memories of his village in what is now Belarus and was shaped by the new ideas of Cubism.",
+    "why": "A story about how an artist keeps a childhood place alive through memory and dream.",
+    "body": [
+      "Marc Chagall painted I and the Village in 1911, when he was living in Paris. He had left his childhood home the year before.",
+      "MoMA’s catalogue describes the painting as drawing on memories of his village in what is now Belarus. Its style is shaped in part by the new influence of Cubism.",
+      "The painting shows two faces joined by a thin line, along with a cow, a figure and village houses, in a dreamlike arrangement. MoMA’s audio notes say the line between the eyes shows the figures depend on each other.",
+      "I and the Village shows how memory can be rebuilt as a picture, with the past and the present side by side."
+    ],
+    "src": "https://www.moma.org/collection/works/78984",
+    "srcName": "MoMA"
   }
 ]

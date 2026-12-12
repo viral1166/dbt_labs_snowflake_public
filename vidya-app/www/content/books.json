@@ -759,5 +759,119 @@
     "tags": "#neuroscience #music #brain",
     "src": "https://publishersweekly.com/9781400040810",
     "srcName": "Publishers Weekly (Knopf)"
+  },
+  {
+    "id": "stumbling-on-happiness",
+    "c": "mind",
+    "title": "Stumbling on Happiness",
+    "author": "Daniel Gilbert",
+    "year": 2006,
+    "blurb": "Why the mind is bad at predicting what will make us happy, and what that means for our choices.",
+    "synopsis": "Harvard psychologist Daniel Gilbert uses research on the imagination to explain why people misjudge their future feelings. Our minds simulate the future poorly, and that shapes what we choose.",
+    "five": [
+      "We are good at imagining events but poor at imagining how we will feel about them.",
+      "People adapt to good and bad events faster than they expect.",
+      "The mind fills gaps in memory and imagination with a flattering version of the past and future.",
+      "Gilbert uses experiments to show how people predict their own happiness.",
+      "The lesson is that we can use other people's experience to make wiser choices."
+    ],
+    "works": [],
+    "why": "A clear, research-based look at how the mind imagines the future, with a practical lesson about choice.",
+    "tags": "#happiness #psychology #mind",
+    "src": "https://www.publishersweekly.com/9781400042661",
+    "srcName": "Publishers Weekly (Knopf)"
+  },
+  {
+    "id": "moonwalking-einstein",
+    "c": "mind",
+    "title": "Moonwalking with Einstein",
+    "author": "Joshua Foer",
+    "year": 2011,
+    "blurb": "A journalist trains his memory for the US memory championship and learns how the mind stores what it knows.",
+    "synopsis": "Joshua Foer covers a memory competition and then trains for it himself. Along the way he explores memory techniques from ancient times to modern neuroscience.",
+    "five": [
+      "Foer goes from journalist to competitor as he learns the memory palace method.",
+      "The ancient Greeks and Romans used imagery to remember speeches and facts.",
+      "Memory champions are not born with special brains; they use training and technique.",
+      "The book connects memory research with a hands-on story.",
+      "The lesson is that the mind can be trained, and forgetting is part of how it works."
+    ],
+    "works": [],
+    "why": "A lively, true story about the mind and how memory can be trained, with a good sense of humour.",
+    "tags": "#memory #neuroscience #curiosity",
+    "src": "https://www.penguin.co.uk/books/183/183943/moonwalking-with-einstein/9780141032139.html",
+    "srcName": "Penguin UK"
+  },
+  {
+    "id": "matilda",
+    "c": "funny",
+    "title": "Matilda",
+    "author": "Roald Dahl",
+    "year": 1988,
+    "blurb": "A brilliant young girl with a cruel family finds courage, friendship and a way to fight back.",
+    "synopsis": "Matilda loves reading and is far cleverer than her parents and the headmistress, Miss Trunchbull. With the help of her teacher, Miss Honey, she uses her wits to stand up to injustice.",
+    "five": [
+      "Matilda teaches herself to read from the library long before she starts school.",
+      "Her parents think she is a nuisance, and the Trunchbull bullies the children at Crunchem Hall.",
+      "Miss Honey is kind to Matilda, and she has her own sad history.",
+      "Matilda discovers that her mind can move things and that she can use it to help others.",
+      "The moral is that kindness and courage can beat cruelty and dishonesty."
+    ],
+    "works": [
+      [
+        "Charlie and the Chocolate Factory",
+        "1964"
+      ],
+      [
+        "The BFG",
+        "1982"
+      ]
+    ],
+    "why": "Funny and warm, with a clear moral about kindness, courage and standing up to bullies.",
+    "tags": "#humour #courage #books",
+    "src": "https://www.penguin.co.uk/books/58699/matilda-by-dahl-roald/9780141929453",
+    "srcName": "Penguin UK (Puffin)"
+  },
+  {
+    "id": "westing-game",
+    "c": "funny",
+    "title": "The Westing Game",
+    "author": "Ellen Raskin",
+    "year": 1978,
+    "blurb": "Sixteen heirs race to solve a mystery set by a dead millionaire, with clues that make them rivals and partners.",
+    "synopsis": "After the eccentric Samuel Westing dies, his heirs must work in pairs to solve the puzzle of his will. Each clue pushes them to look at one another differently.",
+    "five": [
+      "Sixteen unlikely heirs are brought together in an apartment building by a dead millionaire.",
+      "The will sets a puzzle, and each heir must work with a partner.",
+      "Clues and riddles lead the heirs to question their own assumptions about people.",
+      "The story is full of twists, wordplay and surprising friendships.",
+      "The moral is that people are rarely what they first seem, and fairness matters."
+    ],
+    "works": [],
+    "why": "A witty puzzle story that is fun for all ages and rewards careful reading.",
+    "tags": "#mystery #humour #puzzle",
+    "src": "https://www.penguinrandomhouse.com/books/296599/the-westing-game-by-ellen-raskin/9780451480989",
+    "srcName": "Penguin Random House"
+  },
+  {
+    "id": "wonder",
+    "c": "bias",
+    "title": "Wonder",
+    "author": "R. J. Palacio",
+    "year": 2012,
+    "blurb": "A boy with a facial difference starts school for the first time and learns what kindness really means.",
+    "synopsis": "August Pullman, born with a severe facial difference, is home-schooled until fifth grade. His first year at school brings friendship, cruelty and courage, told from several viewpoints.",
+    "five": [
+      "August is nervous about starting school and wants to be seen as an ordinary boy.",
+      "He makes a friend, Jack, but other children are unkind.",
+      "The story is told from several characters’ points of view, including his sister Via.",
+      "Each chapter shows a choice to be kind or unkind.",
+      "The lesson is that kindness is a choice everyone can make."
+    ],
+    "works": [],
+    "why": "An inspiring, honest story about kindness and courage, without preaching.",
+    "tags": "#kindness #school #family",
+    "src": "https://www.publishersweekly.com/9780375869020",
+    "srcName": "Publishers Weekly (Knopf Books for Young Readers)"
   }
 ]
