@@ -1119,5 +1119,81 @@
     ],
     "src": "https://www.sfmoma.org/artwork/91.161/",
     "srcName": "SFMOMA"
+  },
+  {
+    "id": "whistler-old-battersea-bridge",
+    "c": "art",
+    "title": "Whistler’s Nocturne: a bridge disappearing into the night",
+    "short": "Old Battersea Bridge",
+    "meta": "4 min read",
+    "tags": "#whistler #nocturne #tonalism",
+    "blurb": "A river at night, with a bridge barely visible through blue and gold mist.",
+    "synopsis": "James McNeill Whistler painted Nocturne: Blue and Gold – Old Battersea Bridge around 1872–75. It shows the Thames at dusk, with the bridge reduced to a soft, half-seen shape. Tate holds the painting.",
+    "why": "A story about how a painting can be about atmosphere rather than detail.",
+    "body": [
+      "James McNeill Whistler painted Nocturne: Blue and Gold – Old Battersea Bridge around 1872–75, a view of the Thames seen from below the bridge.",
+      "Whistler first exhibited the work under the title Nocturne in Blue and Silver. He later retitled it Nocturne in Blue and Gold for his 1892 exhibition at Goupil’s, according to the Glasgow Whistler catalogue.",
+      "The painting is now in the Tate collection, where it was presented by the Art Fund in 1905.",
+      "Whistler wanted the viewer to feel the mood of a night scene, and the bridge dissolves into that mood as you look."
+    ],
+    "src": "https://www.tate.org.uk/art/artworks/whistler-nocturne-blue-and-gold-old-battersea-bridge-n01959",
+    "srcName": "Tate"
+  },
+  {
+    "id": "milkmaid-vermeer",
+    "c": "art",
+    "title": "The Milkmaid: a single moment that never stops",
+    "short": "The Milkmaid",
+    "meta": "4 min read",
+    "tags": "#vermeer #dutch #light",
+    "blurb": "A maidservant pours milk in a quiet kitchen, and time seems to stand still.",
+    "synopsis": "Johannes Vermeer painted The Milkmaid around 1658–1660. It shows a maidservant absorbed in pouring milk, with the light falling across the bread and the jug. The Rijksmuseum holds the painting.",
+    "why": "A story about how a plain moment can become a masterpiece of light.",
+    "body": [
+      "Johannes Vermeer painted The Milkmaid around 1658–1660. It shows a maidservant pouring milk, entirely absorbed in her work.",
+      "The Rijksmuseum notes that Vermeer built up the light from many small coloured dots, which makes the surfaces seem to glow.",
+      "X-ray research has shown that Vermeer first painted a basket of laundry in the scene, and that a jug holder and a fire basket were later painted over.",
+      "The milk appears to keep streaming from the jug, a trick that still interests visitors and researchers today."
+    ],
+    "src": "https://www.rijksmuseum.nl/en/collection/SK-A-2344",
+    "srcName": "Rijksmuseum"
+  },
+  {
+    "id": "rembrandt-self-portrait-34",
+    "c": "art",
+    "title": "Rembrandt at 34: a self-portrait that claims a place",
+    "short": "Self Portrait at 34",
+    "meta": "4 min read",
+    "tags": "#rembrandt #selfportrait #baroque",
+    "blurb": "A young Rembrandt in a confident pose, borrowing the look of a gentleman.",
+    "synopsis": "Rembrandt painted Self-Portrait at the Age of 34 in 1640. The National Gallery in London holds it. The painter presents himself with the pose and clothes of a gentleman, far above the usual status of artists at the time.",
+    "why": "A story about an artist who painted himself as someone he wanted the world to see.",
+    "body": [
+      "Rembrandt painted Self-Portrait at the Age of 34 in 1640, when he was in his thirties and at the height of his success in Amsterdam.",
+      "The pose draws on portraits by Titian and Raphael, which Rembrandt would have known from prints and copies.",
+      "The National Gallery describes the confident, proud and shrewd self-image Rembrandt projects, and the painting is kept in its collection in London.",
+      "By taking the pose and clothes of a gentleman, Rembrandt was claiming a higher social standing than artists usually enjoyed."
+    ],
+    "src": "https://www.nationalgallery.org.uk/paintings/rembrandt-self-portrait-at-the-age-of-34",
+    "srcName": "The National Gallery"
+  },
+  {
+    "id": "caravaggio-medusa",
+    "c": "art",
+    "title": "Caravaggio’s Medusa: a horror painted on a shield",
+    "short": "Medusa",
+    "meta": "4 min read",
+    "tags": "#caravaggio #mythology #baroque",
+    "blurb": "The snake-haired head of Medusa, painted on a round wooden shield and frozen mid-scream.",
+    "synopsis": "Caravaggio painted Medusa around 1596–98 on a convex wooden shield. It is held by the Uffizi in Florence. The painting turns a myth about terror into a shocking, close-up image.",
+    "why": "A story about how a painting can be made to frighten the viewer.",
+    "body": [
+      "Caravaggio painted Medusa on a convex wooden shield, roughly 60 by 55 centimetres. The Uffizi dates the work broadly to 1596–98.",
+      "The Uffizi says the shield was probably made at the request of Cardinal Francesco Maria del Monte and given to Ferdinando I de’ Medici.",
+      "The round, curved surface is part of the image, as if the viewer is confronted by the monster directly.",
+      "Medusa shows Caravaggio’s power to make a mythical horror feel physically present."
+    ],
+    "src": "https://artsandculture.google.com/asset/medusa/FAFPqU12CekL8Q",
+    "srcName": "Google Arts & Culture"
   }
 ]

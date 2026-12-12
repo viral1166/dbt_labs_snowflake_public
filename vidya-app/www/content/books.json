@@ -1676,5 +1676,107 @@
     "tags": "#psychology #decisions #friendship",
     "src": "https://wwnorton.co.uk/books/9780393254594-the-undoing-project",
     "srcName": "W. W. Norton"
+  },
+  {
+    "id": "brief-history-of-time",
+    "c": "bias",
+    "title": "A Brief History of Time",
+    "author": "Stephen Hawking",
+    "year": 1988,
+    "blurb": "A physicist's guide to the universe, from the Big Bang to black holes, written for ordinary readers.",
+    "synopsis": "Stephen Hawking explains the big questions of cosmology: how the universe began, what black holes are, and whether time has a beginning or an end. He writes without equations, so the ideas are open to any curious reader.",
+    "five": [
+      "Hawking starts with how we picture the universe, from ancient models to Newton.",
+      "He explains space, time and the expanding universe in plain language.",
+      "Black holes and their strange behaviour get a chapter of their own.",
+      "The book asks whether the universe has a beginning and what that means.",
+      "It ends by asking why we are able to ask these questions at all."
+    ],
+    "works": [
+      [
+        "The Universe in a Nutshell",
+        "2001"
+      ],
+      [
+        "Black Holes and Baby Universes",
+        "1993"
+      ],
+      [
+        "The Grand Design",
+        "2010"
+      ]
+    ],
+    "why": "A challenge to think bigger about our place in the universe.",
+    "tags": "#science #cosmology #curiosity",
+    "src": "https://www.penguin.co.uk/books/330079/a-brief-history-of-time/9780857501004",
+    "srcName": "Penguin Books UK"
+  },
+  {
+    "id": "overstory",
+    "c": "bias",
+    "title": "The Overstory",
+    "author": "Richard Powers",
+    "year": 2018,
+    "blurb": "Nine strangers are drawn together by trees, and each one is changed by what they learn about the natural world.",
+    "synopsis": "Richard Powers follows nine characters whose lives gradually connect through their relationship with trees. Their stories move from quiet attention to direct activism, asking what people owe to the living world.",
+    "five": [
+      "The novel opens with the family histories of several characters across generations.",
+      "Each character encounters trees in a different way, from a tree planter to a scientist.",
+      "The stories come together around a fight to protect old forests.",
+      "Powers asks hard questions about activism, risk and personal commitment.",
+      "The book challenges readers to see trees as the most patient witnesses of our time."
+    ],
+    "works": [
+      [
+        "Galatea 2.2",
+        "1995"
+      ],
+      [
+        "The Echo Maker",
+        "2006"
+      ],
+      [
+        "Orfeo",
+        "2014"
+      ]
+    ],
+    "why": "A novel that asks you to look at trees, and at your own choices, differently.",
+    "tags": "#nature #activism #fiction",
+    "src": "https://wwnorton.co.uk/books/9780393635522-the-overstory",
+    "srcName": "W. W. Norton (UK)"
+  },
+  {
+    "id": "bird-by-bird",
+    "c": "mind",
+    "title": "Bird by Bird",
+    "author": "Anne Lamott",
+    "year": 1994,
+    "blurb": "A writer's guide to the craft of writing and to living with doubt, told through small, honest lessons.",
+    "synopsis": "Anne Lamott shares practical advice about writing, from getting started to dealing with the fear of the blank page. The book is as much about calm, patience and self-acceptance as it is about sentences.",
+    "five": [
+      "Lamott describes the anxiety that stops many people from writing at all.",
+      "She suggests working in small, manageable steps, one bird at a time.",
+      "Stories from her own writing life make the advice concrete and warm.",
+      "She writes about shitty first drafts as a normal part of the process.",
+      "The lesson is that patience with yourself is the real skill behind any creative work."
+    ],
+    "works": [
+      [
+        "Operating Instructions",
+        "1993"
+      ],
+      [
+        "Traveling Mercies",
+        "1999"
+      ],
+      [
+        "Help, Thanks, Wow",
+        "2012"
+      ]
+    ],
+    "why": "A calm, funny guide for anyone who has ever been afraid to start.",
+    "tags": "#writing #mindfulness #creativity",
+    "src": "https://www.penguinrandomhouse.com/books/97395/bird-by-bird-by-anne-lamott/",
+    "srcName": "Penguin Random House"
   }
 ]
