@@ -1514,5 +1514,94 @@
     "tags": "#neuroscience #memoir #resilience",
     "src": "https://www.simonandschuster.ca/books/9781451621396",
     "srcName": "Simon & Schuster Canada (Free Press)"
+  },
+  {
+    "id": "the-shallows",
+    "c": "mind",
+    "title": "The Shallows",
+    "author": "Nicholas Carr",
+    "year": 2010,
+    "blurb": "How the internet is changing the way we read, think and remember, and what we might lose.",
+    "synopsis": "Nicholas Carr argues that the habits of online reading, with its constant links and interruptions, may be reshaping the brain. He draws on neuroscience, history and his own experience of losing his attention to the net.",
+    "five": [
+      "Carr noticed he could no longer read long books without drifting off.",
+      "He explains how the brain adapts to the tools we use, a quality called neuroplasticity.",
+      "Hyperlinks and constant alerts make deep reading harder.",
+      "Carr traces the history of reading and of the printed book to show what is changing.",
+      "The lesson is that we must choose how we use technology, rather than let it choose for us."
+    ],
+    "works": [],
+    "why": "A thoughtful, research-based look at attention and the brain, written with care rather than panic.",
+    "tags": "#attention #technology #neuroscience",
+    "src": "https://wwnorton.co.uk/books/9780393072228-the-shallows",
+    "srcName": "W. W. Norton"
+  },
+  {
+    "id": "marshmallow-test",
+    "c": "mind",
+    "title": "The Marshmallow Test",
+    "author": "Walter Mischel",
+    "year": 2014,
+    "blurb": "The psychologist who designed the famous marshmallow experiment explains what self-control is and how to build it.",
+    "synopsis": "Walter Mischel, who designed the Stanford marshmallow experiments, shows how self-control works in the mind. He explains the strategies children and adults use to wait, resist and plan for the future.",
+    "five": [
+      "In the 1960s children were offered one marshmallow now or two if they waited.",
+      "Some children waited, while others found ways to distract themselves.",
+      "Mischel's later studies followed the children into adulthood.",
+      "He describes the mental strategies that make waiting easier, such as thinking of the treat in an abstract way.",
+      "The lesson is that self-control is a skill that can be learned and trained."
+    ],
+    "works": [],
+    "why": "An engaging, research-based account of how the mind handles temptation and delay.",
+    "tags": "#selfcontrol #psychology #mind",
+    "src": "https://www.hachettebookgroup.com/titles/walter-mischel/the-marshmallow-test/9780316230865/",
+    "srcName": "Hachette Book Group (Little, Brown Spark)"
+  },
+  {
+    "id": "charlie-chocolate-factory",
+    "c": "funny",
+    "title": "Charlie and the Chocolate Factory",
+    "author": "Roald Dahl",
+    "year": 1964,
+    "blurb": "A poor boy wins a golden ticket to a mysterious chocolate factory, where four spoiled children get what they deserve.",
+    "synopsis": "Willy Wonka invites five golden-ticket winners into his strange chocolate factory. Augustus, Veruca, Violet and Mike each misbehave and meet a comic fate, while Charlie Bucket behaves with kindness and wins the grand prize.",
+    "five": [
+      "Charlie Bucket is poor, but he loves his family and dreams of a golden ticket.",
+      "Wonka's factory is strange and full of wonders, including a chocolate river.",
+      "The other children each misbehave and suffer a funny and fitting punishment.",
+      "Charlie shows kindness and honesty throughout, and he is rewarded for it.",
+      "The moral is that good character matters more than wealth or greed."
+    ],
+    "works": [
+      [
+        "Matilda",
+        "1988"
+      ]
+    ],
+    "why": "Funny, inventive and sharply moral, a classic that shows children that kindness is rewarded.",
+    "tags": "#humour #kindness #adventure",
+    "src": "https://penguin.co.uk/books/58693/charlie-and-the-chocolate-factory/9780141960616",
+    "srcName": "Penguin UK (Puffin)"
+  },
+  {
+    "id": "diary-young-naturalist",
+    "c": "bias",
+    "title": "Diary of a Young Naturalist",
+    "author": "Dara McAnulty",
+    "year": 2020,
+    "blurb": "A teenage naturalist writes about the seasons, his home patch and the fight to protect wildlife.",
+    "synopsis": "Dara McAnulty, a teenager from Northern Ireland with autism, keeps a diary of a year in the natural world. He writes about birds, insects and the places he loves, and about the threats they face.",
+    "five": [
+      "Dara watches the seasons change on the land near his home in Northern Ireland.",
+      "He notices birds, insects and plants that most people overlook.",
+      "He writes honestly about school, autism and the pressure to fit in.",
+      "The diary shows the damage that human activity is doing to wildlife.",
+      "The lesson is that paying close attention to nature can make us care about it, and act to protect it."
+    ],
+    "works": [],
+    "why": "A fresh, personal voice about nature, attention and courage, which won the Wainwright Prize.",
+    "tags": "#nature #youth #environment",
+    "src": "https://www.penguin.co.uk/books/443882/diary-of-a-young-naturalist-by-mcanulty-dara/9781529109603",
+    "srcName": "Penguin UK (Ebury Press)"
   }
 ]

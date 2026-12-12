@@ -967,5 +967,81 @@
     ],
     "src": "https://mnk.pl/en/collections/lady-with-an-ermine/",
     "srcName": "National Museum in Kraków"
+  },
+  {
+    "id": "caillebotte-rainy-day",
+    "c": "art",
+    "title": "Caillebotte’s Paris Street; Rainy Day: an umbrella city",
+    "short": "Paris Street; Rainy Day",
+    "meta": "4 min read",
+    "tags": "#caillebotte #impressionism #paris",
+    "blurb": "Umbrellas, wet pavements and a new boulevard in the rain, painted at a huge scale.",
+    "synopsis": "Gustave Caillebotte painted Paris Street; Rainy Day in 1877. It shows people walking down a new boulevard in the rain, and it is now held by the Art Institute of Chicago.",
+    "why": "A story about how an ordinary rainy day in a changing city can become a monument of modern life.",
+    "body": [
+      "Gustave Caillebotte painted Paris Street; Rainy Day in 1877, for the Impressionist exhibition that year. It is a very large oil on canvas, more than two metres high.",
+      "The Art Institute of Chicago describes the scene as a typical Impressionist subject, the new boulevards that were changing Paris, shown with unusual monumentality.",
+      "The museum acquired the painting in 1964. Before that it passed through several collectors, and it was shown in later Caillebotte retrospectives.",
+      "The painting shows how a rainy street and passing strangers can make the modern city feel new and full of life."
+    ],
+    "src": "https://www.artic.edu/artworks/20684/paris-street-rainy-day",
+    "srcName": "Art Institute of Chicago"
+  },
+  {
+    "id": "origin-of-the-world",
+    "c": "art",
+    "title": "Courbet’s The Origin of the World: a painting that broke the rules",
+    "short": "The Origin of the World",
+    "meta": "4 min read",
+    "tags": "#courbet #realism #scandal",
+    "blurb": "A small, intimate canvas that shocked its owners, and was hidden for decades before the public saw it.",
+    "synopsis": "Gustave Courbet painted The Origin of the World in 1866. It was kept private for generations, and the Musée d’Orsay in Paris has shown it publicly since it entered the collection in 1995.",
+    "why": "A story about how a painting can challenge what is shown and what is hidden in art.",
+    "body": [
+      "Gustave Courbet painted The Origin of the World in 1866, as a small oil on canvas about 46 by 55 centimetres.",
+      "The painting was kept in private collections for much of its life. The Musée d’Orsay explains that it reached the museum in 1995, after a tax settlement following the death of the psychoanalyst Jacques Lacan.",
+      "The museum has shown it permanently to the public since 1995, and it hangs in Room 20. The Orsay notes that Courbet’s skill and amber palette keep the picture from being read only as pornography.",
+      "The Origin of the World shows how a single intimate study can change how viewers think about the nude in art."
+    ],
+    "src": "https://www.musee-orsay.fr/fr/oeuvres/lorigine-du-monde-69330",
+    "srcName": "Musée d’Orsay"
+  },
+  {
+    "id": "lichtenstein-whaam",
+    "c": "art",
+    "title": "Lichtenstein’s Whaam!: comic book pop on a wall",
+    "short": "Whaam!",
+    "meta": "4 min read",
+    "tags": "#lichtenstein #popart #comics",
+    "blurb": "A fighter jet fires a rocket in a huge comic-book panel, and a painter turns a cartoon into a monument.",
+    "synopsis": "Roy Lichtenstein painted Whaam! in 1963, a large canvas adapted from a comic book panel. Tate bought it in 1966, and it has become one of the most powerful images of Pop Art.",
+    "why": "A story about how a cheap comic panel can become a serious work of modern art.",
+    "body": [
+      "Roy Lichtenstein painted Whaam! in 1963, based on a panel from a comic book about a war between American and Japanese pilots.",
+      "Tate describes it as one of the most powerful monuments of 1960s Pop Art, and it is among its most popular works on display.",
+      "Tate’s 2013 Tate Etc. article uses the preparatory drawing to show how Lichtenstein changed the original panel, including the text.",
+      "Whaam! shows how a bold, mechanical image can carry a big emotional punch, even when it comes from a comic."
+    ],
+    "src": "https://www.tate.org.uk/art/artworks/lichtenstein-whaam-t00897",
+    "srcName": "Tate"
+  },
+  {
+    "id": "kandinsky-yellow-red-blue",
+    "c": "art",
+    "title": "Kandinsky’s Yellow-Red-Blue: shapes that sound like music",
+    "short": "Yellow-Red-Blue",
+    "meta": "4 min read",
+    "tags": "#kandinsky #abstract #bauhaus",
+    "blurb": "A painting of circles, squares and triangles in primary colours, made when Kandinsky was teaching at the Bauhaus.",
+    "synopsis": "Vassily Kandinsky painted Yellow-Red-Blue in 1925, during his time at the Bauhaus in Dessau. It is part of the Centre Pompidou collection, which received it through Nina Kandinsky’s bequest in 1976.",
+    "why": "A story about how an artist believed colour and shape could speak, like music.",
+    "body": [
+      "Vassily Kandinsky painted Yellow-Red-Blue (Gelb-Rot-Blau) in 1925, during his years teaching at the Bauhaus in Dessau.",
+      "The Centre Pompidou records the work as 128 by 201.5 centimetres, and says it entered the collection through Nina Kandinsky’s bequest in 1976.",
+      "Kandinsky linked each form and colour to a sensation, and the Bauhaus questionnaires paired the triangle, square and circle with yellow, red and blue.",
+      "Yellow-Red-Blue shows how an artist can use pure shapes and colours to create something close to music."
+    ],
+    "src": "https://www.centrepompidou.fr/fr/id/cEpEKE",
+    "srcName": "Centre Pompidou"
   }
 ]
