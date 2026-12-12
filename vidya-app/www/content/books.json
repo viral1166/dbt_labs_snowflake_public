@@ -1974,5 +1974,95 @@
     "tags": "#funny #courage #classic",
     "src": "https://www.penguin.co.uk/books/58702/the-witches-by-roald-dahl/9780241578179",
     "srcName": "Puffin (Penguin UK)"
+  },
+  {
+    "id": "i-am-malala",
+    "c": "bias",
+    "title": "I Am Malala",
+    "author": "Malala Yousafzai",
+    "year": 2013,
+    "blurb": "A teenage girl from Pakistan's Swat Valley writes about fighting for education, and surviving an attack for it.",
+    "synopsis": "Malala Yousafzai tells the story of growing up in the Swat Valley, where the Taliban banned girls from school. She describes her campaign for education, the attack that nearly killed her, and the recovery that turned her into a global voice.",
+    "five": [
+      "Malala describes her childhood in the Swat Valley and her love of school.",
+      "She explains how the Taliban banned girls from education and how she spoke out.",
+      "The attack on her life, and her long recovery, are told with clarity and courage.",
+      "Her family and community are shown as the foundation of her strength.",
+      "The message is that one voice for education can change the world."
+    ],
+    "works": [
+      [
+        "We Are Displaced",
+        "2019"
+      ],
+      [
+        "Malala's Magic Pencil",
+        "2017"
+      ]
+    ],
+    "why": "A brave, inspiring story that makes you think about what education means.",
+    "tags": "#courage #education #inspiration",
+    "src": "https://www.littlebrown.com/titles/malala-yousafzai/i-am-malala/9780316322409/",
+    "srcName": "Little, Brown (Hachette)"
+  },
+  {
+    "id": "long-walk-to-freedom",
+    "c": "bias",
+    "title": "Long Walk to Freedom",
+    "author": "Nelson Mandela",
+    "year": 1994,
+    "blurb": "Nelson Mandela's own account of his life, from a village childhood to prison and the fight against apartheid.",
+    "synopsis": "Nelson Mandela tells his life story, from his childhood in the Eastern Cape through his years as a lawyer, his long imprisonment, and his eventual release. The book is both a personal memoir and a lesson in patience and principled leadership.",
+    "five": [
+      "Mandela describes growing up in a rural village with the traditions of his people.",
+      "He tells how he became a lawyer and joined the struggle against apartheid.",
+      "The years of imprisonment are described with honesty and restraint.",
+      "He writes about the negotiations that led to a democratic South Africa.",
+      "The book's lesson is that courage, patience and forgiveness can change a nation."
+    ],
+    "works": [
+      [
+        "Conversations with Myself",
+        "2010"
+      ]
+    ],
+    "why": "A powerful example of courage, patience and forgiveness in one life.",
+    "tags": "#courage #leadership #memoir",
+    "src": "https://www.hachettebookgroup.com/titles/nelson-mandela/long-walk-to-freedom/9780316548182/",
+    "srcName": "Hachette Book Group"
+  },
+  {
+    "id": "esio-trot",
+    "c": "funny",
+    "title": "Esio Trot",
+    "author": "Roald Dahl",
+    "year": 1990,
+    "blurb": "A lonely man falls in love with the neighbour's tortoise, and tries every clever trick to win her heart.",
+    "synopsis": "Mr Hoppy is shy and in love with Mrs Silver, who keeps a tortoise she adores. He tries a series of plans to win her over, but the tortoise has a mind of its own. The story is funny, gentle and full of wordplay about patience.",
+    "five": [
+      "Mr Hoppy is a lonely, shy man who lives opposite Mrs Silver.",
+      "He is deeply in love with her, but she only cares about her tortoise, Alfie.",
+      "Hoppy tries to win the tortoise over with a series of clever plans.",
+      "Each plan goes wrong in a funny way, but Hoppy never gives up.",
+      "The moral is that patience and kindness can win hearts in the end."
+    ],
+    "works": [
+      [
+        "Danny the Champion of the World",
+        "1975"
+      ],
+      [
+        "The BFG",
+        "1982"
+      ],
+      [
+        "Matilda",
+        "1988"
+      ]
+    ],
+    "why": "A funny, warm story that rewards patience and kindness.",
+    "tags": "#funny #patience #kindness",
+    "src": "https://www.penguin.co.uk/books/58696/esio-trot-by-dahl-roald/9780141349589",
+    "srcName": "Puffin (Penguin UK)"
   }
 ]

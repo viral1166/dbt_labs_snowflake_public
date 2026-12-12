@@ -1347,5 +1347,100 @@
     ],
     "src": "https://www.musee-orsay.fr/es/obras/le-berceau-1132",
     "srcName": "Musée d’Orsay"
+  },
+  {
+    "id": "cezanne-mont-sainte-victoire",
+    "c": "art",
+    "title": "Cézanne’s Mont Sainte-Victoire: a mountain studied again and again",
+    "short": "Mont Sainte-Victoire",
+    "meta": "4 min read",
+    "tags": "#cezanne #postimpressionism #landscape",
+    "blurb": "A mountain above the Provence countryside, painted again and again until it became a study of form and colour.",
+    "synopsis": "Paul Cézanne painted Mont Sainte-Victoire many times in his late years. The version held by the Philadelphia Museum of Art is an oil from about 1902–1906. It shows the mountain as a structure built from planes of colour.",
+    "why": "A story about an artist who returned to the same view to find new ways of seeing.",
+    "body": [
+      "Paul Cézanne painted Mont Sainte-Victoire many times in his late years, returning to the same view above Aix-en-Provence.",
+      "The Philadelphia Museum of Art holds one of these oils, dated by the museum to about 1902–1906.",
+      "Cézanne built the landscape from small planes of colour rather than from careful outlines, which gave the mountain a sense of solid weight.",
+      "Each version shows how the artist searched for a new way to organise nature on the canvas."
+    ],
+    "src": "https://philamuseum.org/collection/object/102997",
+    "srcName": "Philadelphia Museum of Art"
+  },
+  {
+    "id": "hals-laughing-cavalier",
+    "c": "art",
+    "title": "The Laughing Cavalier: a smile that puzzles the viewer",
+    "short": "The Laughing Cavalier",
+    "meta": "4 min read",
+    "tags": "#hals #baroque #portrait",
+    "blurb": "A young nobleman in black with a half-smile, painted with quick, confident brushwork.",
+    "synopsis": "Frans Hals painted The Laughing Cavalier in 1624. The sitter remains unidentified. The Wallace Collection in London holds the portrait, which the 4th Marquess of Hertford bought in 1865.",
+    "why": "A story about a portrait whose smile has kept people guessing for centuries.",
+    "body": [
+      "Frans Hals painted The Laughing Cavalier in 1624, an oil on canvas portrait of a young man in a black costume.",
+      "The sitter is unidentified, and the nickname comes from the smile that seems to play across his face.",
+      "The Wallace Collection notes the skill with which Hals handled the black sash, using a restricted palette to great effect.",
+      "The 4th Marquess of Hertford bought the painting in 1865, and it passed to Sir Richard Wallace before reaching the nation."
+    ],
+    "src": "https://www.wallacecollection.org/art/collection/collection-highlights/laughing-cavalier/",
+    "srcName": "The Wallace Collection"
+  },
+  {
+    "id": "homer-gulf-stream",
+    "c": "art",
+    "title": "Winslow Homer’s The Gulf Stream: a boat, a storm and a shark",
+    "short": "The Gulf Stream",
+    "meta": "4 min read",
+    "tags": "#homer #americanart #sea",
+    "blurb": "A lone man on a drifting boat faces a storm and a shark in the open sea.",
+    "synopsis": "Winslow Homer painted The Gulf Stream in 1899 in oil on canvas. It shows a Black sailor alone on a broken boat, facing a storm and the sharks below. The Metropolitan Museum of Art holds the painting.",
+    "why": "A story about isolation and courage, told through a single dramatic scene.",
+    "body": [
+      "Winslow Homer painted The Gulf Stream in 1899, after studies he made on trips to the Bahamas.",
+      "The painting shows a lone man on a drifting, broken boat, facing a dark storm and sharks in the water.",
+      "Homer built the composition on strong diagonals, which give the boat a sense of danger and movement.",
+      "The Metropolitan Museum of Art holds the painting, which is among the best-known works of American marine art."
+    ],
+    "src": "https://www.metmuseum.org/art/collection/search/11122",
+    "srcName": "The Met"
+  },
+  {
+    "id": "monet-japanese-footbridge",
+    "c": "art",
+    "title": "Monet’s Japanese Footbridge: a bridge over the water lilies",
+    "short": "The Japanese Footbridge",
+    "meta": "4 min read",
+    "tags": "#monet #impressionism #garden",
+    "blurb": "An arched bridge spans a pond of water lilies, painted in soft, shimmering colour.",
+    "synopsis": "Claude Monet painted The Japanese Footbridge in 1899 at his garden in Giverny. He painted twelve views of the pond from one spot that year. The National Gallery of Art in Washington holds this version.",
+    "why": "A story about an artist who painted one view again and again to catch the changing light.",
+    "body": [
+      "Claude Monet painted The Japanese Footbridge in 1899 at his garden in Giverny, where he had built a pond with water lilies and an arched bridge.",
+      "That year he painted twelve works from one vantage point, studying how the light changed the same scene.",
+      "The bridge was inspired by Japanese woodcuts from Monet’s own collection.",
+      "The National Gallery of Art in Washington holds this version, which was given in 1992 by a group of donors."
+    ],
+    "src": "https://www.nga.gov/artworks/74796-japanese-footbridge",
+    "srcName": "National Gallery of Art, Washington"
+  },
+  {
+    "id": "giotto-lamentation",
+    "c": "art",
+    "title": "Giotto’s Lamentation: grief painted on a chapel wall",
+    "short": "Lamentation",
+    "meta": "4 min read",
+    "tags": "#giotto #fresco #renaissance",
+    "blurb": "Mary holds the dead Christ, and the crowd around them shows grief in every gesture.",
+    "synopsis": "Giotto painted the Lamentation as a fresco in the Scrovegni Chapel in Padua, around 1304–1306. The scene shows Mary cradling the dead Christ while mourners gather. It is part of a full cycle of the life of Christ.",
+    "why": "A story about how a painter made grief feel real and human.",
+    "body": [
+      "Giotto painted the Lamentation as a fresco in the Scrovegni Chapel in Padua, usually dated to around 1304–1306.",
+      "The chapel was built by the wealthy Scrovegni family, who commissioned the decorations.",
+      "Smarthistory describes Mary cradling the dead Christ, with a simple landscape and a mourning crowd that directs us to her grief.",
+      "The figures show a range of emotion through gesture and expression, which made the scene feel intensely human."
+    ],
+    "src": "https://artsandculture.google.com/asset/giotto-s-lamentation-of-christ-scrovegni-chapel-padua/2AGAeslVvj2OUg",
+    "srcName": "Google Arts & Culture"
   }
 ]
