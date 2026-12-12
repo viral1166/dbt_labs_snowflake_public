@@ -226,5 +226,119 @@
     ],
     "src": "https://brooklynmuseum.org/exhibitions/basquiat_notebooks",
     "srcName": "Brooklyn Museum"
+  },
+  {
+    "id": "night-watch",
+    "c": "art",
+    "title": "Rembrandt’s The Night Watch: a daylight march",
+    "short": "The Night Watch",
+    "meta": "5 min read",
+    "tags": "#rembrandt #dutchgolden #groupportrait",
+    "blurb": "The painting that is not really a night scene, and how its name came about.",
+    "synopsis": "Rembrandt painted The Night Watch in 1642 for the civic guard company of Amsterdam. The Rijksmuseum notes that the scene is a daytime march, and the dark name came later.",
+    "why": "A story about how a painting's name can mislead us, and how the work changes when we look closely.",
+    "body": [
+      "In 1642 Rembrandt van Rijn was commissioned to paint a group portrait of a civic guard company in Amsterdam. The painting shows the men moving out in a busy, lively scene.",
+      "The Rijksmuseum’s “10 things” feature points out that the work is not called The Night Watch by its makers. Sir Joshua Reynolds is said to have given it the name, and the dark varnish made the scene look like night.",
+      "The painting has been moved, cut down to fit a new wall and attacked, and it has since been treated many times. Its survival is part of its story.",
+      "The Night Watch reminds us that a famous title can hide what a work actually shows."
+    ],
+    "src": "https://www.rijksmuseum.nl/en/stories/10-things/story/10-things-about-rembrandt-s-night-watch",
+    "srcName": "Rijksmuseum"
+  },
+  {
+    "id": "calling-st-matthew",
+    "c": "art",
+    "title": "Caravaggio’s The Calling of Saint Matthew: light in a tavern",
+    "short": "The Calling of St Matthew",
+    "meta": "5 min read",
+    "tags": "#caravaggio #baroque #light",
+    "blurb": "A tax collector is called by a glance of light, in a painting that changed Baroque art.",
+    "synopsis": "Caravaggio painted The Calling of Saint Matthew in 1599–1600 for the Contarelli Chapel in Rome. Light enters from the side and falls on the men at the table, as Jesus points to Matthew.",
+    "why": "A story about how a single beam of light can turn an ordinary room into a moment of faith.",
+    "body": [
+      "Caravaggio painted The Calling of Saint Matthew for the Contarelli Chapel in the church of San Luigi dei Francesi in Rome. It was commissioned in 1599 and completed in 1599–1600.",
+      "The scene shows Matthew the tax collector at a table with four other men when Jesus and Saint Peter enter. Jesus points at Matthew, and the light falls on the group in a way that makes the moment feel sudden.",
+      "The painting is one of a three-part cycle in the chapel, and it hangs opposite The Martyrdom of Saint Matthew. The chapel is still open to visitors, and entry is free.",
+      "The painting shows how Caravaggio brings sacred events into everyday rooms, which made his art powerful and new."
+    ],
+    "src": "https://smarthistory.org/?p=2445",
+    "srcName": "Smarthistory"
+  },
+  {
+    "id": "broadway-boogie-woogie",
+    "c": "art",
+    "title": "Mondrian’s Broadway Boogie Woogie: the city as rhythm",
+    "short": "Broadway Boogie Woogie",
+    "meta": "4 min read",
+    "tags": "#mondrian #abstract #newyork",
+    "blurb": "How Mondrian turned the grid of New York into music you can almost hear.",
+    "synopsis": "Piet Mondrian painted Broadway Boogie Woogie in 1942–43 after fleeing Europe for New York. The lines and coloured squares recall the traffic and lights of Times Square and the rhythm of jazz.",
+    "why": "A story about how an artist can turn a city's energy into a calm, precise picture.",
+    "body": [
+      "Piet Mondrian painted Broadway Boogie Woogie in 1942–43, after he had fled Nazi-occupied Europe for New York in 1940–41.",
+      "MoMA’s learning materials explain that the title joins two things Mondrian loved about the city, Broadway and boogie-woogie. The coloured squares and lines suggest the blinking lights and movement of the street.",
+      "The painting is a carefully balanced grid, but the bright squares make it feel restless. The museum’s audio guide describes it as a blend of order and rhythm.",
+      "Broadway Boogie Woogie shows that abstraction can carry the sound and speed of a real place."
+    ],
+    "src": "https://www.moma.org/collection/works/78682",
+    "srcName": "MoMA"
+  },
+  {
+    "id": "okeeffe-cows-skull",
+    "c": "art",
+    "title": "Georgia O’Keeffe’s Cow’s Skull: Red, White, and Blue",
+    "short": "Cow’s Skull: Red, White, and Blue",
+    "meta": "4 min read",
+    "tags": "#okeeffe #american #desert",
+    "blurb": "A bleached skull on a striped ground, and how O’Keeffe made the desert into a symbol of America.",
+    "synopsis": "Georgia O’Keeffe painted Cow’s Skull: Red, White, and Blue in 1931 after she had brought bones back from New Mexico. The Met says the skull's jagged edges and bleached colour carry the desert's enduring beauty.",
+    "why": "A story about how a found object can become a national symbol in the artist's hands.",
+    "body": [
+      "In 1931 Georgia O’Keeffe painted Cow’s Skull: Red, White, and Blue, one of her most celebrated Southwestern works. She had begun to paint bones she had brought back from New Mexico.",
+      "The Met’s essay notes that she isolates a single skull, with jagged edges and a bleached, worn surface. The striped background suggests the American spirit, as she understood it.",
+      "The painting turns a piece of the desert into a national emblem. Its red, white and blue reads as patriotic, but the skull stays strange and quiet.",
+      "The work shows that an everyday object can hold both the land and the people who live on it."
+    ],
+    "src": "https://www.metmuseum.org/essays/georgia-okeeffe-1887-1986",
+    "srcName": "The Metropolitan Museum of Art"
+  },
+  {
+    "id": "hilma-af-klint",
+    "c": "art",
+    "title": "Hilma af Klint and the Paintings for the Temple",
+    "short": "Hilma af Klint",
+    "meta": "5 min read",
+    "tags": "#hilmaafklint #abstract #spirituality",
+    "blurb": "A Swedish painter made abstract works decades before the famous names, for a temple that was never built.",
+    "synopsis": "Hilma af Klint painted her Paintings for the Temple between 1906 and 1915, a cycle of about 193 works. The Guggenheim show Paintings for the Future brought them to wide attention in 2018–19.",
+    "why": "A story about an artist who was overlooked for decades and whose visions reshaped the history of abstraction.",
+    "body": [
+      "Hilma af Klint, a Swedish painter, made a cycle of about 193 works between 1906 and 1915. She said spirit guides directed her work, and the paintings were meant to fill a temple that was never built.",
+      "The series includes large canvases in bold colours and geometric forms, made years before many European painters are usually credited with abstraction.",
+      "The Solomon R. Guggenheim Museum presented the works in Hilma af Klint: Paintings for the Future in 2018–19, which brought her to a wide audience.",
+      "Af Klint’s story shows how an artist can be forgotten, then recognised again, and why the history of art is always being rewritten."
+    ],
+    "src": "https://www.smithsonianmag.com/smart-news/guggenheim-spotlights-swedish-spiritualist-hilma-af-klint-europes-little-known-first-abstract-artist-180970530/",
+    "srcName": "Smithsonian Magazine"
+  },
+  {
+    "id": "hiroshige-edo",
+    "c": "art",
+    "title": "Hiroshige’s One Hundred Famous Views of Edo",
+    "short": "One Hundred Famous Views of Edo",
+    "meta": "4 min read",
+    "tags": "#hiroshige #ukiyoe #edo",
+    "blurb": "Ordinary people, rain and snow in Edo, and a series that inspired Western painters.",
+    "synopsis": "Utagawa Hiroshige began One Hundred Famous Views of Edo in the late 1850s. The series of prints shows the city, its seasons and everyday people, and it later inspired artists such as Van Gogh.",
+    "why": "A story about how a print shows an ordinary city in weather and light, and why the world noticed.",
+    "body": [
+      "Utagawa Hiroshige (1797–1858) made One Hundred Famous Views of Edo, a series of ukiyo-e woodblock prints of the city of Edo, now Tokyo.",
+      "The prints show bridges, rain, snow and crowds in each season. Hiroshige turned the everyday life of the city into a series of quiet landscapes.",
+      "The series is well known in the West and inspired artists including Vincent van Gogh, who admired the bold lines and flat colour.",
+      "Hiroshige’s prints show how a traveller’s view of a city can become a lasting record of its life."
+    ],
+    "src": "https://www.metmuseum.org/art/collection/search/57651",
+    "srcName": "The Metropolitan Museum of Art"
   }
 ]

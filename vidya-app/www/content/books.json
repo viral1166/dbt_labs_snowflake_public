@@ -588,5 +588,176 @@
     "tags": "#humour #friendship #mystery",
     "src": "https://us.macmillan.com/books/9780374312640/holes",
     "srcName": "Macmillan (Farrar, Straus and Giroux)"
+  },
+  {
+    "id": "silent-spring",
+    "c": "bias",
+    "title": "Silent Spring",
+    "author": "Rachel Carson",
+    "year": 1962,
+    "blurb": "A marine biologist's warning about pesticides and the damage they do to the natural world.",
+    "synopsis": "Rachel Carson traced how chemical pesticides move through soil, water and food chains, harming birds, fish and people. Her careful evidence and clear prose helped start the modern environmental movement.",
+    "five": [
+      "Carson shows how a single spray can spread far beyond the field it was meant for.",
+      "Birds, fish and insects are the first signs that a poison is working through the food chain.",
+      "She questions the confidence of industry and officials who claim chemicals are safe.",
+      "The book is built on scientific studies, and Carson explains them without jargon.",
+      "The lesson is that we must weigh nature's costs before we act on short-term gains."
+    ],
+    "works": [
+      [
+        "The Sea Around Us",
+        "1951"
+      ],
+      [
+        "The Edge of the Sea",
+        "1955"
+      ]
+    ],
+    "why": "A challenging, evidence-based book that asks us to look at the costs we do not see.",
+    "tags": "#environment #science #courage",
+    "src": "https://search.worldcat.org/oclc/561302",
+    "srcName": "WorldCat"
+  },
+  {
+    "id": "noise",
+    "c": "bias",
+    "title": "Noise: A Flaw in Human Judgment",
+    "author": "Daniel Kahneman, Olivier Sibony, Cass R. Sunstein",
+    "year": 2021,
+    "blurb": "Why people who should decide the same way often do not, and how to reduce that variability.",
+    "synopsis": "The authors show that judgments in medicine, justice and business vary widely even when the facts are the same. This unwanted variability, which they call noise, is a bigger problem than most people realise.",
+    "five": [
+      "Two experts given the same case often reach very different decisions.",
+      "Noise is random error, and it is separate from the bias we usually discuss.",
+      "Simple rules and checklists can reduce noise in hiring, sentencing and forecasting.",
+      "The authors show that noise is common in fields people assume are objective.",
+      "The lesson is that better decisions need structure, not just better intentions."
+    ],
+    "works": [
+      [
+        "Thinking, Fast and Slow",
+        "2011"
+      ],
+      [
+        "Nudge",
+        "2008"
+      ]
+    ],
+    "why": "A sharp, practical book about how judgment goes wrong and how to make it steadier.",
+    "tags": "#decisions #judgment #psychology",
+    "src": "https://www.hachettebookgroup.com/titles/daniel-kahneman/noise/9780316451406/",
+    "srcName": "Hachette Book Group (Little, Brown Spark)"
+  },
+  {
+    "id": "shoe-dog",
+    "c": "bias",
+    "title": "Shoe Dog",
+    "author": "Phil Knight",
+    "year": 2016,
+    "blurb": "The inside story of how a small running-shoe business became Nike, told by its founder.",
+    "synopsis": "Phil Knight shares his early years, the risks he took and the people who helped him build a company from nothing. It is a candid account of persistence, doubt and hard choices.",
+    "five": [
+      "Knight starts with a plan to sell Japanese running shoes in America and sells them from his car.",
+      "Money and cash flow are almost always the biggest problem in the early years.",
+      "He describes the friendships and fights that shaped the company.",
+      "The book is honest about failure, self-doubt and near-collapse.",
+      "The lesson is that a bold idea needs stubborn effort and people you can trust."
+    ],
+    "works": [],
+    "why": "An inspiring but frank memoir about building something from nothing, without self-help clichés.",
+    "tags": "#business #memoir #perseverance",
+    "src": "https://www.simonandschuster.com/books/Shoe-Dog/Phil-Knight/9781501135910",
+    "srcName": "Simon & Schuster (Scribner)"
+  },
+  {
+    "id": "nudge",
+    "c": "mind",
+    "title": "Nudge",
+    "author": "Richard H. Thaler, Cass R. Sunstein",
+    "year": 2008,
+    "blurb": "How small changes in the way choices are presented can help people make better decisions without taking their freedom away.",
+    "synopsis": "Thaler and Sunstein describe choice architecture, the design of the setting in which people decide. Default options, clear feedback and well-placed reminders can guide behaviour toward health, savings and better habits.",
+    "five": [
+      "People often follow the default option, so a good default can help them save or eat better.",
+      "A nudge keeps every choice open, and it does not forbid anything.",
+      "The authors use examples from pensions, healthy food and organ donation.",
+      "Small design decisions shape behaviour more than most people expect.",
+      "The lesson is that thoughtful design can help people act in their own long-term interest."
+    ],
+    "works": [
+      [
+        "Nudge: The Final Edition",
+        "2021"
+      ],
+      [
+        "Noise",
+        "2021"
+      ]
+    ],
+    "why": "A clear look at how the mind is shaped by surroundings, with a practical and moral lesson about design.",
+    "tags": "#behaviour #choice #psychology",
+    "src": "https://www.penguin.co.uk/books/56784/nudge/",
+    "srcName": "Penguin UK"
+  },
+  {
+    "id": "blink",
+    "c": "mind",
+    "title": "Blink",
+    "author": "Malcolm Gladwell",
+    "year": 2005,
+    "blurb": "How the mind reaches sound judgments in a moment, and when those snap decisions go wrong.",
+    "synopsis": "Gladwell looks at thin-slicing, the ability to read a situation from a small amount of information. He shows where rapid judgment works well and where it fails, with examples from art, medicine and police work.",
+    "five": [
+      "The mind can make a sound judgment in the blink of an eye.",
+      "Rapid judgment is powerful, but it can also be shaped by bias and expectation.",
+      "Gladwell uses examples from art experts, doctors and first impressions.",
+      "The book asks how we can train intuition to be reliable.",
+      "The lesson is that the unconscious mind knows more than we think, but it needs care."
+    ],
+    "works": [
+      [
+        "The Tipping Point",
+        "2000"
+      ],
+      [
+        "Outliers",
+        "2008"
+      ]
+    ],
+    "why": "A short, lively look at the mind's quick judgments and why we should understand them.",
+    "tags": "#intuition #psychology #decisions",
+    "src": "https://www.hachettebookgroup.com/titles/malcolm-gladwell/blink/9780316011785/?lens=little-brown",
+    "srcName": "Hachette Book Group (Little, Brown)"
+  },
+  {
+    "id": "musicophilia",
+    "c": "mind",
+    "title": "Musicophilia",
+    "author": "Oliver Sacks",
+    "year": 2007,
+    "blurb": "Stories of people whose brains respond to music in surprising ways, from memory loss to hallucinations.",
+    "synopsis": "Oliver Sacks describes patients for whom music can restore memory, cause involuntary movement or trigger strange experiences. The book shows how deeply music is wired into the brain.",
+    "five": [
+      "A man with severe memory loss can still sing and recall tunes that he cannot place otherwise.",
+      "Music can help people with Parkinson's disease move more easily.",
+      "Sacks describes musical hallucinations and the brain's ability to create sound.",
+      "The stories show how the brain can reorganise itself after injury or change.",
+      "The lesson is that music connects memory, emotion and movement in one system."
+    ],
+    "works": [
+      [
+        "The Man Who Mistook His Wife for a Hat",
+        "1985"
+      ],
+      [
+        "The Mind's Eye",
+        "2010"
+      ]
+    ],
+    "why": "A warm, careful account of neuroplasticity through real patients, told with compassion.",
+    "tags": "#neuroscience #music #brain",
+    "src": "https://publishersweekly.com/9781400040810",
+    "srcName": "Publishers Weekly (Knopf)"
   }
 ]
