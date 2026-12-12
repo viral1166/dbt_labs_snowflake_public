@@ -1336,5 +1336,99 @@
     "tags": "#humour #cleverness #courage",
     "src": "https://www.panmacmillan.com/authors/julia-donaldson/the-gruffalo/9781509830398",
     "srcName": "Pan Macmillan"
+  },
+  {
+    "id": "emperor-of-all-maladies",
+    "c": "bias",
+    "title": "The Emperor of All Maladies",
+    "author": "Siddhartha Mukherjee",
+    "year": 2010,
+    "blurb": "A biography of cancer, from ancient remedies to modern treatment, and the doctors and patients who fought it.",
+    "synopsis": "Siddhartha Mukherjee, an oncologist, traces the history of cancer through the people who studied and treated it. He mixes science, personal stories and patient care into a long, humane account.",
+    "five": [
+      "Mukherjee traces cancer back to ancient descriptions and early surgery.",
+      "He shows how each generation of doctors tried new treatments, some of them harsh.",
+      "Patients and families appear as real people, not only as cases.",
+      "The book explains the science of cells, genes and treatment with clarity.",
+      "The lesson is that progress against disease comes from patient, shared effort over many years."
+    ],
+    "works": [
+      [
+        "The Gene: An Intimate History",
+        "2016"
+      ]
+    ],
+    "why": "A serious, moving history that shows how medicine grows through persistence and humanity.",
+    "tags": "#medicine #history #science",
+    "src": "https://publishersweekly.com/9781439107959",
+    "srcName": "Publishers Weekly (Scribner)"
+  },
+  {
+    "id": "cosmos-sagan",
+    "c": "mind",
+    "title": "Cosmos",
+    "author": "Carl Sagan",
+    "year": 1980,
+    "blurb": "A journey through space and time, from the origins of the universe to the future of the human species.",
+    "synopsis": "Carl Sagan takes readers through the history of astronomy and the ideas that shaped it. He covers the size of the cosmos, the life of stars and the search for life beyond Earth.",
+    "five": [
+      "Sagan describes how small our planet is in the vastness of the universe.",
+      "He traces how the science of astronomy grew from ancient observers to modern telescopes.",
+      "Stars are born and die, and the elements of life were made inside them.",
+      "The book asks what the search for life beyond Earth says about our own species.",
+      "The lesson is that curiosity and evidence can give us a humble sense of wonder."
+    ],
+    "works": [
+      [
+        "Pale Blue Dot",
+        "1994"
+      ]
+    ],
+    "why": "A clear, wonder-filled book that makes science a source of humility and awe.",
+    "tags": "#space #science #wonder",
+    "src": "https://penguinrandomhouse.ca/books/159730/cosmos-by-carl-sagan/9780345539434",
+    "srcName": "Penguin Random House Canada"
+  },
+  {
+    "id": "very-hungry-caterpillar",
+    "c": "funny",
+    "title": "The Very Hungry Caterpillar",
+    "author": "Eric Carle",
+    "year": 1969,
+    "blurb": "A small caterpillar eats its way through the week, and comes out as a beautiful butterfly.",
+    "synopsis": "A tiny egg hatches on a Sunday, and a hungry caterpillar eats through a long list of foods, growing bigger each day. After a cocoon and a long sleep, it becomes a butterfly.",
+    "five": [
+      "A caterpillar hatches from an egg on a Sunday morning.",
+      "Each day it eats more and more, through fruit, sweets and a lot of food.",
+      "The holes in the pages let young readers poke and count as the story goes on.",
+      "After a cocoon, the caterpillar transforms into a beautiful butterfly.",
+      "The lesson is that patience and growth can turn a small life into something beautiful."
+    ],
+    "works": [],
+    "why": "A playful, clever picture book about growth, counting and patience.",
+    "tags": "#picturebook #nature #humour",
+    "src": "https://www.penguin.co.uk/books/37091/the-very-hungry-caterpillar/9780140569322",
+    "srcName": "Penguin UK"
+  },
+  {
+    "id": "little-prince",
+    "c": "bias",
+    "title": "The Little Prince",
+    "author": "Antoine de Saint-Exupéry",
+    "year": 1943,
+    "blurb": "A pilot stranded in the desert meets a boy from a tiny planet, who teaches him what really matters.",
+    "synopsis": "A pilot crashes in the Sahara and meets a small prince who has travelled from asteroid to asteroid. Through the prince's questions and stories, the pilot relearns the value of friendship, love and imagination.",
+    "five": [
+      "A pilot's plane crashes in the desert, and he meets a prince from a tiny planet.",
+      "The prince visits several strange planets, each with a grown-up who has lost sight of what matters.",
+      "He tells the pilot about a rose he loves and must leave behind.",
+      "The fox teaches the prince that what is essential is invisible to the eye.",
+      "The lesson is that love and friendship give life its meaning, and we are responsible for what we tame."
+    ],
+    "works": [],
+    "why": "A short, timeless fable that gently asks grown-ups to see with the heart.",
+    "tags": "#fable #friendship #wisdom",
+    "src": "https://www.penguin.co.uk/books/57300/the-little-prince-by-saint-exupery-antoine-de/9780141185620",
+    "srcName": "Penguin UK"
   }
 ]
