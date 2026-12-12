@@ -873,5 +873,130 @@
     "tags": "#kindness #school #family",
     "src": "https://www.publishersweekly.com/9780375869020",
     "srcName": "Publishers Weekly (Knopf Books for Young Readers)"
+  },
+  {
+    "id": "mans-search-for-meaning",
+    "c": "bias",
+    "title": "Man’s Search for Meaning",
+    "author": "Viktor E. Frankl",
+    "year": 1946,
+    "blurb": "A psychiatrist's account of surviving Nazi concentration camps and what gave some prisoners the will to live.",
+    "synopsis": "Viktor Frankl, a psychiatrist, describes his years in the camps and the observations he made of his fellow prisoners. He then sets out logotherapy, the idea that the search for meaning is central to human life.",
+    "five": [
+      "Frankl describes the daily cruelty of the camps and the struggle to keep one's dignity.",
+      "He notes that those who held onto a purpose or a person often survived longer.",
+      "The book separates suffering from meaning: we can choose our response even when we cannot choose our fate.",
+      "Frankl then explains logotherapy, a method that helps people find purpose.",
+      "The lesson is that meaning can be found even in the worst circumstances."
+    ],
+    "works": [
+      [
+        "The Doctor and the Soul",
+        "1955"
+      ]
+    ],
+    "why": "A hard, honest book about meaning under extreme suffering, written without easy answers.",
+    "tags": "#meaning #resilience #psychology",
+    "src": "https://www.beacon.org/Mans-Search-for-Meaning-P2354.aspx",
+    "srcName": "Beacon Press"
+  },
+  {
+    "id": "rosie-project",
+    "c": "funny",
+    "title": "The Rosie Project",
+    "author": "Graeme Simsion",
+    "year": 2013,
+    "blurb": "A brilliant, socially awkward geneticist designs a questionnaire to find the perfect wife and meets someone far from his list.",
+    "synopsis": "Don Tillman, a genetics professor, runs a scientific screening process for a partner. His plans collapse when he meets Rosie, a woman who is searching for her biological father.",
+    "five": [
+      "Don designs a questionnaire to find a suitable partner in the most logical way.",
+      "Rosie breaks every rule on his list, and her chaos makes his life more interesting.",
+      "The comedy comes from Don's literal thinking and his attempts to be sociable.",
+      "Don and Rosie help each other with a mystery about her father.",
+      "The moral is that love and friendship cannot be planned, but they can be built with patience."
+    ],
+    "works": [
+      [
+        "The Rosie Effect",
+        "2014"
+      ]
+    ],
+    "why": "A warm, funny novel that shows how a rigid mind learns to be kind and flexible.",
+    "tags": "#humour #love #friendship",
+    "src": "https://www.simonandschuster.com/books/The-Rosie-Project/Graeme-Simsion/9781476729107",
+    "srcName": "Simon & Schuster"
+  },
+  {
+    "id": "the-martian",
+    "c": "bias",
+    "title": "The Martian",
+    "author": "Andy Weir",
+    "year": 2014,
+    "blurb": "An astronaut stranded on Mars uses humour, science and stubbornness to survive until rescue.",
+    "synopsis": "Mark Watney is left behind on Mars after a storm. With limited supplies, he uses engineering, chemistry and dark humour to stay alive while NASA plans a rescue.",
+    "five": [
+      "Mark is presumed dead and left alone on the red planet.",
+      "He solves each problem with science, from growing food to making water.",
+      "His log entries give the story its humour and its voice.",
+      "NASA and his crewmates work to bring him home against long odds.",
+      "The lesson is that clear thinking, patience and humour can carry a person through almost anything."
+    ],
+    "works": [
+      [
+        "Artemis",
+        "2017"
+      ]
+    ],
+    "why": "A gripping survival story where competence and humour replace melodrama.",
+    "tags": "#science #survival #courage",
+    "src": "https://penguinrandomhouse.com/books/234102/the-martian-by-andy-weir/9780804139038",
+    "srcName": "Penguin Random House"
+  },
+  {
+    "id": "into-thin-air",
+    "c": "bias",
+    "title": "Into Thin Air",
+    "author": "Jon Krakauer",
+    "year": 1997,
+    "blurb": "A journalist's account of a deadly 1996 expedition up Mount Everest, and the choices that went wrong.",
+    "synopsis": "Jon Krakauer joined a commercial expedition to the summit of Everest in 1996. A storm trapped several climbers, and he writes honestly about the decisions, the risks and the loss.",
+    "five": [
+      "Krakauer climbs as a journalist on a guided expedition up Everest.",
+      "Commercial climbing brings many people to high altitude, with crowded routes and risks.",
+      "A sudden storm traps climbers high on the mountain, and several die.",
+      "Krakauer examines his own choices, including the decision to reach the summit.",
+      "The lesson is that ambition and altitude make judgment harder, and humility matters."
+    ],
+    "works": [
+      [
+        "Under the Banner of Heaven",
+        "2003"
+      ]
+    ],
+    "why": "A tense, honest look at what drives people to extreme challenges, and what those challenges cost.",
+    "tags": "#adventure #mountains #courage",
+    "src": "https://www.penguinrandomhouse.com/books/isbn/9780679457527",
+    "srcName": "Penguin Random House (Villard)"
+  },
+  {
+    "id": "boy-who-harnessed-the-wind",
+    "c": "bias",
+    "title": "The Boy Who Harnessed the Wind",
+    "author": "William Kamkwamba, Bryan Mealer",
+    "year": 2009,
+    "blurb": "A Malawian boy builds a windmill from scrap to bring electricity and water to his famine-stricken village.",
+    "synopsis": "William Kamkwamba left school when his family could not pay the fees. Using library books and scrap parts, he built a windmill that powered lights and pumped water in his village in Malawi.",
+    "five": [
+      "A famine forces William's family to struggle, and he cannot pay for school.",
+      "He finds a physics book in the library and teaches himself from it.",
+      "He builds a windmill from scrap, with bicycle parts and pipes.",
+      "His windmill brings light, water and hope to the village.",
+      "The lesson is that curiosity and persistence can change a community."
+    ],
+    "works": [],
+    "why": "An inspiring true story of self-education and courage, told plainly.",
+    "tags": "#courage #science #hope",
+    "src": "https://www.publishersweekly.com/9780061730320",
+    "srcName": "Publishers Weekly (William Morrow)"
   }
 ]

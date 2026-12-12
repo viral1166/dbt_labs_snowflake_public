@@ -435,5 +435,81 @@
     ],
     "src": "https://www.moma.org/collection/works/78984",
     "srcName": "MoMA"
+  },
+  {
+    "id": "persistence-of-memory",
+    "c": "art",
+    "title": "Dalí’s The Persistence of Memory: melting clocks",
+    "short": "The Persistence of Memory",
+    "meta": "4 min read",
+    "tags": "#dali #surrealism #dreams",
+    "blurb": "Soft clocks draping a landscape, and a surrealist's view of time and dreams.",
+    "synopsis": "Salvador Dalí painted The Persistence of Memory in 1931. The soft, melting clocks in a dreamlike landscape have become one of the best-known images of Surrealism.",
+    "why": "A story about how a small painting of melting clocks turned time itself into a dream.",
+    "body": [
+      "Salvador Dalí painted The Persistence of Memory in 1931. It is a small canvas, about 24 by 33 centimetres, showing soft clocks in a dreamlike landscape.",
+      "MoMA’s collection page records the work as an oil on canvas, given to the museum by an anonymous donor. It has been in the collection since 1934, and it was first shown at the Julien Levy Gallery in 1932.",
+      "The melting clocks are often read as a comment on time and memory. The central figure and the distant landscape add to the sense of a dream.",
+      "The painting shows how a small, precise image can carry a whole world of feeling."
+    ],
+    "src": "https://www.moma.org/collection/works/79018",
+    "srcName": "MoMA"
+  },
+  {
+    "id": "campbells-soup-cans",
+    "c": "art",
+    "title": "Warhol’s Campbell’s Soup Cans: thirty-two cans in a row",
+    "short": "Campbell’s Soup Cans",
+    "meta": "4 min read",
+    "tags": "#warhol #popart #consumer",
+    "blurb": "Thirty-two identical soup cans, hand-painted, that changed how art looked at everyday things.",
+    "synopsis": "Andy Warhol painted Campbell’s Soup Cans in 1962 as a set of 32 canvases, one for each soup flavour sold at the time. The work, first shown at the Ferus Gallery in Los Angeles, made everyday products central to art.",
+    "why": "A story about how a shop-shelf product, repeated and hand-painted, became a landmark of modern art.",
+    "body": [
+      "Andy Warhol painted Campbell’s Soup Cans in 1962, as a set of 32 canvases, one for each variety of soup Campbell’s sold at the time.",
+      "MoMA’s learning materials note that the canvases were first shown at the Ferus Gallery in Los Angeles, where they were displayed on the wall and on shelves.",
+      "Despite their mechanical look, the canvases are hand-painted. MoMA notes that the fleur-de-lys pattern on each can was hand-stamped.",
+      "The work shows how art can ask us to look again at the ordinary things we buy and use every day."
+    ],
+    "src": "https://www.moma.org/collection/works/79809",
+    "srcName": "MoMA"
+  },
+  {
+    "id": "seurat-la-grande-jatte",
+    "c": "art",
+    "title": "Seurat’s A Sunday on La Grande Jatte: dots of light",
+    "short": "A Sunday on La Grande Jatte",
+    "meta": "5 min read",
+    "tags": "#seurat #pointillism #neoimpressionism",
+    "blurb": "Tiny coloured dots build a Sunday park by the Seine, and critics first disliked it.",
+    "synopsis": "Georges Seurat worked on A Sunday on La Grande Jatte from 1884 to 1886. Built from small coloured dots, the painting shows people of every age and class on the banks of the Seine.",
+    "why": "A story about a new way of seeing colour, and how a work the critics mocked became a classic.",
+    "body": [
+      "Georges Seurat worked on A Sunday on La Grande Jatte from 1884 to 1886, and it became a founding work of neo-Impressionism.",
+      "The painting is built from small dots of pure colour, which the eye blends from a distance. The Art Institute of Chicago notes that it shows people of every age and social class on the banks of the Seine.",
+      "Critics first panned the work. The Art Institute says it later became Seurat’s best-known painting, and it was bought by Frederic Clay Bartlett in 1924.",
+      "The painting shows how a method of tiny dots can make a calm scene feel vivid and alive."
+    ],
+    "src": "https://www.artic.edu/artworks/27992/a-sunday-on-la-grande-jatte-1884",
+    "srcName": "Art Institute of Chicago"
+  },
+  {
+    "id": "hunters-in-the-snow",
+    "c": "art",
+    "title": "Bruegel’s Hunters in the Snow: a winter village",
+    "short": "Hunters in the Snow",
+    "meta": "4 min read",
+    "tags": "#bruegel #winter #renaissance",
+    "blurb": "Weary hunters trudge home through the snow, and the village below goes about its life.",
+    "synopsis": "Pieter Bruegel the Elder painted Hunters in the Snow in 1565. The painting shows hunters returning with their exhausted dogs to a low-lying village in winter.",
+    "why": "A story about how an ordinary winter day can hold a whole village's life in one picture.",
+    "body": [
+      "Pieter Bruegel the Elder painted Hunters in the Snow in 1565, as part of a series that followed the seasons and the months.",
+      "The Kunsthistorisches Museum in Vienna describes the scene: the hunting party returns to a low-lying village, accompanied by an exhausted pack of dogs.",
+      "The painting is full of small activities, such as skaters on a frozen pond and people working in the village. The hunters, seen from behind, give the viewer a place in the scene.",
+      "Hunters in the Snow shows how a quiet winter scene can hold both hardship and everyday life."
+    ],
+    "src": "https://khm.at/en/object/327",
+    "srcName": "Kunsthistorisches Museum Vienna"
   }
 ]
