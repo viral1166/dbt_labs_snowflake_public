@@ -1442,5 +1442,43 @@
     ],
     "src": "https://artsandculture.google.com/asset/giotto-s-lamentation-of-christ-scrovegni-chapel-padua/2AGAeslVvj2OUg",
     "srcName": "Google Arts & Culture"
+  },
+  {
+    "id": "church-heart-of-the-andes",
+    "c": "art",
+    "title": "Church’s Heart of the Andes: a mountain painted from many sketches",
+    "short": "Heart of the Andes",
+    "meta": "5 min read",
+    "tags": "#church #hudsonriver #landscape",
+    "blurb": "A huge mountain valley in Ecuador, painted from years of sketches into one dazzling view.",
+    "synopsis": "Frederic Edwin Church painted Heart of the Andes in 1859. He built the picture from many pencil and oil sketches he made in Ecuador. The Metropolitan Museum of Art holds it, and it is on view in the American Wing.",
+    "why": "A story about how an artist combined real travel with imagination to create a huge landscape.",
+    "body": [
+      "Frederic Edwin Church painted Heart of the Andes in 1859, after travelling in South America.",
+      "The Met notes that the painting was assembled from scores of pencil and oil sketches Church made in Ecuador.",
+      "The composition reflects the climate zones that the scientist Alexander von Humboldt had described.",
+      "The Metropolitan Museum of Art holds the painting, which came to the museum through a bequest of Margaret E. Dows in 1909."
+    ],
+    "src": "https://www.metmuseum.org/art/collection/search/10481",
+    "srcName": "The Met"
+  },
+  {
+    "id": "klee-twittering-machine",
+    "c": "art",
+    "title": "Klee’s Twittering Machine: a mechanical bird that sings",
+    "short": "Twittering Machine",
+    "meta": "4 min read",
+    "tags": "#klee #bauhaus #modernism",
+    "blurb": "A row of mechanical birds on a wire, drawn with a light, playful line and a hint of menace.",
+    "synopsis": "Paul Klee made Twittering Machine in 1922 with an oil transfer technique, then added watercolour and ink. The Museum of Modern Art in New York holds it. The work shows a mechanical music box of birds, which seems funny and uneasy at once.",
+    "why": "A story about a small drawing that asks big questions about nature and machines.",
+    "body": [
+      "Paul Klee made Twittering Machine in 1922, using an oil transfer technique and then adding watercolour and pen and ink.",
+      "The museum records show the work was bought by MoMA, and it is held in the museum’s collection in New York.",
+      "The image shows birds lined up on a wire, turned by a crank, like a music box that sings on its own.",
+      "The picture balances humour and unease, which is typical of Klee’s playful but deep approach to art."
+    ],
+    "src": "https://moma.org/collection/works/37347",
+    "srcName": "MoMA"
   }
 ]

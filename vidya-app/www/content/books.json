@@ -2064,5 +2064,125 @@
     "tags": "#funny #patience #kindness",
     "src": "https://www.penguin.co.uk/books/58696/esio-trot-by-dahl-roald/9780141349589",
     "srcName": "Puffin (Penguin UK)"
+  },
+  {
+    "id": "art-of-learning",
+    "c": "mind",
+    "title": "The Art of Learning",
+    "author": "Josh Waitzkin",
+    "year": 2007,
+    "blurb": "A former chess prodigy explains how he learned to learn, and how the same principles apply to any skill.",
+    "synopsis": "Josh Waitzkin, the chess prodigy whose story inspired a famous film, describes how he moved from chess to martial arts. He shares the principles he used to master each field, from staying calm under pressure to making small improvements every day.",
+    "five": [
+      "Waitzkin describes his early years in chess and the pressure of being a prodigy.",
+      "He explains how he learned to focus on the process rather than the result.",
+      "Lessons from chess and martial arts show how to stay present under pressure.",
+      "He argues that learning is about investing in small, steady changes.",
+      "The lesson is that a mind trained to learn can master almost any field."
+    ],
+    "works": [
+      [
+        "Searching for Bobby Fischer",
+        "1988"
+      ]
+    ],
+    "why": "A calm, inspiring look at how the mind learns and grows.",
+    "tags": "#learning #focus #performance",
+    "src": "https://www.simonandschuster.com/books/The-Art-of-Learning/Josh-Waitzkin/9781416538868",
+    "srcName": "Simon & Schuster"
+  },
+  {
+    "id": "the-snowy-day",
+    "c": "bias",
+    "title": "The Snowy Day",
+    "author": "Ezra Jack Keats",
+    "year": 1962,
+    "blurb": "A small boy explores a snowy city, and the simple joys of one winter day.",
+    "synopsis": "Peter wakes up to a city covered in fresh snow. He spends the day playing alone and with friends, making tracks, sliding and building a snowball he keeps in his pocket. Ezra Jack Keats shows a quiet, joyful world through collage and bright colour.",
+    "five": [
+      "Peter wakes up to find the city covered in fresh, white snow.",
+      "He goes outside and makes footprints, and tries sliding and throwing snow.",
+      "He fills his pockets with a snowball to save for later.",
+      "Back home, he dreams about the snow and what he will do tomorrow.",
+      "The book celebrates everyday wonder and the joy of a simple day."
+    ],
+    "works": [
+      [
+        "Whistle for Willie",
+        "1964"
+      ],
+      [
+        "Peter's Chair",
+        "1967"
+      ],
+      [
+        "A Letter to Amy",
+        "1968"
+      ]
+    ],
+    "why": "A gentle, joyful picture book that shows how wonder is found in ordinary days.",
+    "tags": "#wonder #childhood #picturebook",
+    "src": "https://penguinrandomhouse.com/books/323302/the-snowy-day-by-ezra-jack-keats",
+    "srcName": "Penguin Random House"
+  },
+  {
+    "id": "story-of-ferdinand",
+    "c": "funny",
+    "title": "The Story of Ferdinand",
+    "author": "Munro Leaf",
+    "year": 1936,
+    "blurb": "A gentle bull would rather sit and smell the flowers than fight, and the whole town learns what he is really like.",
+    "synopsis": "Ferdinand is a young bull who would rather sit under his favourite cork tree and smell the flowers than run and butt his head. When he is picked for the bullfight, his peaceful choice has funny and surprising results.",
+    "five": [
+      "Ferdinand is a young bull who is different from the other bulls.",
+      "While they play and fight, Ferdinand sits quietly and smells the flowers.",
+      "Men come to pick the strongest bull for the bullfight in Madrid.",
+      "Ferdinand sits on a bee, and the results are funny and surprising.",
+      "The moral is that being yourself, and staying gentle, is a strength of its own."
+    ],
+    "works": [
+      [
+        "Noodle",
+        "1937"
+      ],
+      [
+        "Wee Gillis",
+        "1938"
+      ]
+    ],
+    "why": "A funny, gentle story with a moral about staying true to yourself.",
+    "tags": "#funny #kindness #classic",
+    "src": "https://penguinrandomhouse.com/books/323491/the-story-of-ferdinand-by-munro-leaf-illustrated-by-robert-lawson",
+    "srcName": "Penguin Random House"
+  },
+  {
+    "id": "psychology-of-money",
+    "c": "mind",
+    "title": "The Psychology of Money",
+    "author": "Morgan Housel",
+    "year": 2020,
+    "blurb": "Short stories about how people think about money, and why behaviour matters more than maths.",
+    "synopsis": "Morgan Housel argues that how we behave with money matters more than what we know. Through short, story-led chapters he shows how greed, fear, luck and personal history shape our financial decisions.",
+    "five": [
+      "Housel says good financial results depend more on behaviour than on knowledge.",
+      "Short stories show how luck and risk shape outcomes.",
+      "He describes how greed and fear push people into poor decisions.",
+      "Personal experience and upbringing shape how each of us sees money.",
+      "The lesson is to stay patient, humble and steady with your finances."
+    ],
+    "works": [
+      [
+        "The Art of Spending Money",
+        "2023"
+      ],
+      [
+        "Same as Ever",
+        "2023"
+      ]
+    ],
+    "why": "A readable, human way to understand how the mind handles money.",
+    "tags": "#money #behaviour #psychology",
+    "src": "https://harriman.house/books/the-psychology-of-money",
+    "srcName": "Harriman House"
   }
 ]
