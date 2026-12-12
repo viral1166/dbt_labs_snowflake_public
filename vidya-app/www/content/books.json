@@ -2184,5 +2184,167 @@
     "tags": "#money #behaviour #psychology",
     "src": "https://harriman.house/books/the-psychology-of-money",
     "srcName": "Harriman House"
+  },
+  {
+    "id": "stillness-is-the-key",
+    "c": "mind",
+    "title": "Stillness Is the Key",
+    "author": "Ryan Holiday",
+    "year": 2019,
+    "blurb": "A practical guide to finding calm, focus and meaning in a noisy world, drawn from Stoic and Eastern traditions.",
+    "synopsis": "Ryan Holiday argues that a calm, clear mind is the key to meaning and good work. He draws on ancient philosophy and stories from history to show how to quieten the noise of modern life and act with purpose.",
+    "five": [
+      "Holiday describes how constant noise and busyness pull attention away from what matters.",
+      "He draws on Stoic and Eastern ideas about stillness and self-control.",
+      "Stories from history show how calm people make better decisions.",
+      "He offers practical habits such as reflection, limits and simple routines.",
+      "The lesson is that stillness is not idleness, but the foundation for clear action."
+    ],
+    "works": [
+      [
+        "The Obstacle Is the Way",
+        "2014"
+      ],
+      [
+        "Ego Is the Enemy",
+        "2016"
+      ],
+      [
+        "Discipline Is Destiny",
+        "2022"
+      ]
+    ],
+    "why": "A calm, thoughtful invitation to slow down and find your centre.",
+    "tags": "#stillness #philosophy #focus",
+    "src": "https://www.penguinrandomhouse.com/books/591652",
+    "srcName": "Penguin Random House"
+  },
+  {
+    "id": "mindsight",
+    "c": "mind",
+    "title": "Mindsight",
+    "author": "Daniel J. Siegel",
+    "year": 2010,
+    "blurb": "How paying attention to your own mind can change how your brain works, and how you relate to others.",
+    "synopsis": "Daniel Siegel introduces mindsight, the ability to see the workings of our own minds and those of others. He explains how focused attention can reshape the brain and build healthier relationships, and he offers practical exercises for daily life.",
+    "five": [
+      "Siegel defines mindsight as seeing the mind, our own and other people's.",
+      "He explains how the brain shapes experience and how experience reshapes the brain.",
+      "Attention, he argues, can be trained to change habits and emotional patterns.",
+      "Relationships improve when people learn to notice and understand each other's minds.",
+      "The lesson is that awareness can change both the brain and the way we live together."
+    ],
+    "works": [
+      [
+        "The Developing Mind",
+        "1999"
+      ],
+      [
+        "Mind: A Journey to the Heart of Being Human",
+        "2017"
+      ]
+    ],
+    "why": "An accessible guide to how attention can reshape the mind.",
+    "tags": "#mindfulness #brain #relationships",
+    "src": "https://penguinrandomhouse.com/books/166726",
+    "srcName": "Penguin Random House"
+  },
+  {
+    "id": "wings-of-fire",
+    "c": "bias",
+    "title": "Wings of Fire",
+    "author": "A. P. J. Abdul Kalam",
+    "year": 1999,
+    "blurb": "The life story of a boy from a small island town who rose to become India's president, through hard work and belief.",
+    "synopsis": "A. P. J. Abdul Kalam tells his story from a childhood in Rameswaram, through his years as a student and scientist, to his work on India's missile and space programmes. The book shows how dreams and discipline can lift a person far beyond their start.",
+    "five": [
+      "Kalam describes a childhood in Rameswaram, where money was short but ambition was not.",
+      "He recalls teachers who encouraged his curiosity and taught him to dream big.",
+      "His early work in aeronautics and rocket science shows persistence through failure.",
+      "He describes the teamwork behind India's missile and space programmes.",
+      "The message is that hard work, faith and service can turn a modest start into a meaningful life."
+    ],
+    "works": [
+      [
+        "Ignited Minds",
+        "2002"
+      ],
+      [
+        "India 2020",
+        "1998"
+      ]
+    ],
+    "why": "An inspiring life story of hard work and big dreams.",
+    "tags": "#inspiration #science #india",
+    "src": "https://presidentofindia.nic.in/dr-apj-abdul-kalam/book/wings-fire",
+    "srcName": "President of India (official site)"
+  },
+  {
+    "id": "freckle-juice",
+    "c": "funny",
+    "title": "Freckle Juice",
+    "author": "Judy Blume",
+    "year": 1971,
+    "blurb": "A boy longs for freckles so badly that he pays his classmate for a secret recipe, with funny results.",
+    "synopsis": "Andrew wants freckles like his classmate Sharon's, and he would do anything to get them. He pays her for the secret recipe, and the funny scheme to get his freckles ends in a lesson about wanting what you already have.",
+    "five": [
+      "Andrew is jealous of the freckles his classmate Sharon has.",
+      "She offers him a secret recipe for freckle juice in exchange for money.",
+      "Andrew saves his pocket money and makes his own special brew.",
+      "The result is funny, messy and not quite what he hoped for.",
+      "The lesson is that you don't need to change yourself to be liked."
+    ],
+    "works": [
+      [
+        "Sheila the Great",
+        "1975"
+      ],
+      [
+        "Tales of a Fourth Grade Nothing",
+        "1972"
+      ],
+      [
+        "Blubber",
+        "1974"
+      ]
+    ],
+    "why": "A light, funny story about wanting something and learning to be happy with yourself.",
+    "tags": "#funny #childhood #selfacceptance",
+    "src": "https://www.simonandschuster.com/books/Freckle-Juice/Judy-Blume/9781481411035",
+    "srcName": "Simon & Schuster"
+  },
+  {
+    "id": "snail-and-the-whale",
+    "c": "funny",
+    "title": "The Snail and the Whale",
+    "author": "Julia Donaldson",
+    "year": 2003,
+    "blurb": "A tiny snail travels the world on a whale's tail, and then finds a clever way to help it home.",
+    "synopsis": "A small snail longs to see the world, so he hitches a ride on a whale's tail. Their journey takes them far away, until the whale is stranded in a bay. The snail's clever plan saves the day, and he shows that small things can matter.",
+    "five": [
+      "A tiny snail dreams of seeing the world.",
+      "He hitches a ride on the tail of a huge whale, and they travel far.",
+      "The whale is beached in a bay, and the snail must find a way to help.",
+      "With help from the community, the snail's plan brings the whale back to the sea.",
+      "The moral is that small creatures can make a big difference with cleverness and courage."
+    ],
+    "works": [
+      [
+        "The Gruffalo",
+        "1999"
+      ],
+      [
+        "Room on the Broom",
+        "2001"
+      ],
+      [
+        "Stick Man",
+        "2005"
+      ]
+    ],
+    "why": "A funny, warm story that shows small creatures can save the day.",
+    "tags": "#funny #courage #picturebook",
+    "src": "https://www.panmacmillan.com/authors/julia-donaldson/the-snail-and-the-whale/9781509812523",
+    "srcName": "Pan Macmillan"
   }
 ]

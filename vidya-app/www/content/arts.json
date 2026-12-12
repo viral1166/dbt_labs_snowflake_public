@@ -1651,5 +1651,43 @@
     ],
     "src": "https://www.uffizi.it/en/artworks/venus-urbino-titian",
     "srcName": "Uffizi"
+  },
+  {
+    "id": "delacroix-women-of-algiers",
+    "c": "art",
+    "title": "Delacroix’s Women of Algiers: a harem scene painted in colour",
+    "short": "Women of Algiers",
+    "meta": "4 min read",
+    "tags": "#delacroix #romanticism #colour",
+    "blurb": "A group of women rest in a richly coloured room, painted with bold, glowing colour.",
+    "synopsis": "Eugène Delacroix painted the first version of Women of Algiers in Their Apartment in 1834. It is held at the Louvre in Paris. The painting was restored in 2021, and the restoration revealed the artist's vivid use of colour.",
+    "why": "A story about a painting that shows how colour can carry emotion and mystery.",
+    "body": [
+      "Eugène Delacroix painted the first version of Women of Algiers in Their Apartment in 1834, after a trip to North Africa.",
+      "The painting is about 180 by 229 centimetres, and the Louvre holds it in its permanent collection.",
+      "The Louvre restored the painting in 2021, removing layers of yellowed varnish and revealing the artist's vivid colour.",
+      "A later version, painted between 1847 and 1849, is in Montpellier."
+    ],
+    "src": "https://musee.louvre.fr/en/explore/life-at-the-museum/the-conservation-treatment-of-women-of-algiers-in-their-apartment",
+    "srcName": "Louvre"
+  },
+  {
+    "id": "delaunay-three-windows",
+    "c": "art",
+    "title": "Robert Delaunay’s Three Windows: light broken into colour",
+    "short": "The Three Windows",
+    "meta": "4 min read",
+    "tags": "#delaunay #orphism #abstract",
+    "blurb": "Windows, a tower and a wheel are broken into shimmering, overlapping colour.",
+    "synopsis": "Robert Delaunay painted The Three Windows, the Tower and the Wheel in 1912. It is part of his series of Windows paintings, in which light and colour break the shapes of the city. The Museum of Modern Art in New York holds it.",
+    "why": "A story about a painter who turned the look of light through a window into pure colour.",
+    "body": [
+      "Robert Delaunay painted The Three Windows, the Tower and the Wheel in 1912, as part of a series of Windows paintings.",
+      "In the series, he broke the shapes of windows, towers and wheels into overlapping planes of colour.",
+      "The Museum of Modern Art in New York holds the painting, and its provenance record passes through Sonia Delaunay-Terk, who inherited it from her husband.",
+      "The series marked Delaunay's turn towards abstraction and a fascination with colour."
+    ],
+    "src": "https://www.moma.org/collection/works/79487",
+    "srcName": "MoMA"
   }
 ]
