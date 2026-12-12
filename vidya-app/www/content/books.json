@@ -1101,5 +1101,115 @@
     "tags": "#courage #grief #journey",
     "src": "https://publishersweekly.com/9780307592736",
     "srcName": "Publishers Weekly (Knopf)"
+  },
+  {
+    "id": "born-to-run",
+    "c": "bias",
+    "title": "Born to Run",
+    "author": "Christopher McDougall",
+    "year": 2009,
+    "blurb": "A search for the Tarahumara, a running people of Mexico, and the question of why humans love to run.",
+    "synopsis": "Christopher McDougall, a injured runner, travels to Mexico's Copper Canyons to learn about the Tarahumara. Their simple running style and the ultramarathon they inspire raise questions about running, endurance and joy.",
+    "five": [
+      "McDougall is a runner with recurring injuries who wonders why his body breaks down.",
+      "He travels to the Copper Canyons to find the Tarahumara, famous for long-distance running.",
+      "The Tarahumara run in simple sandals and for joy as much as for competition.",
+      "The book follows a race that brings elite runners together with the Tarahumara.",
+      "The lesson is that humans were built to move, and joy comes from simple effort."
+    ],
+    "works": [],
+    "why": "A thrilling adventure that also makes a case for simple, joyful effort.",
+    "tags": "#running #adventure #courage",
+    "src": "https://bookshop.org/book/9780307271914",
+    "srcName": "Bookshop.org (Knopf)"
+  },
+  {
+    "id": "surely-youre-joking-feynman",
+    "c": "funny",
+    "title": "Surely You’re Joking, Mr. Feynman!",
+    "author": "Richard P. Feynman, Ralph Leighton",
+    "year": 1985,
+    "blurb": "The physicist's funny, true stories of a curious mind, from safecracking to samba drums.",
+    "synopsis": "Richard Feynman, a Nobel-winning physicist, tells stories from his life in a series of anecdotes. He cracks safes, plays the bongos, and questions every assumption, always with a sense of humour.",
+    "five": [
+      "Feynman learns to crack safes at Los Alamos, which shows his curiosity in action.",
+      "He describes learning drums and samba with delight and without any fear of looking silly.",
+      "He tells how he rejects the pretension of experts who claim to know more than they do.",
+      "His stories about teaching show how he wanted students to think for themselves.",
+      "The moral is that curiosity and honesty are more valuable than status."
+    ],
+    "works": [
+      [
+        "What Do You Care What Other People Think?",
+        "1988"
+      ]
+    ],
+    "why": "Funny, warm and wise, a reminder that curiosity is a way of life.",
+    "tags": "#humour #science #curiosity",
+    "src": "https://wwnorton.co.uk/books/9780393316049-surely-you-re-joking-mr-feynman",
+    "srcName": "W. W. Norton"
+  },
+  {
+    "id": "lab-girl",
+    "c": "bias",
+    "title": "Lab Girl",
+    "author": "Hope Jahren",
+    "year": 2016,
+    "blurb": "A geobiologist's memoir about plants, persistence and the friendships that kept her in science.",
+    "synopsis": "Hope Jahren describes her life as a scientist who studies trees and seeds. She writes about the hard work of research, the lab she built with a friend, and the courage it takes to keep going.",
+    "five": [
+      "Jahren describes growing up in Minnesota with a love of plants.",
+      "She builds a research career studying how plants grow and what they store.",
+      "The lab she shares with a close friend becomes a second home.",
+      "She writes honestly about the setbacks and the loneliness of science.",
+      "The lesson is that patient, careful work and loyal friends can carry a person through."
+    ],
+    "works": [],
+    "why": "A candid look at science as hard, slow and human work.",
+    "tags": "#science #memoir #persistence",
+    "src": "https://knopfdoubleday.com/?p=43210",
+    "srcName": "Knopf Doubleday"
+  },
+  {
+    "id": "sixth-extinction",
+    "c": "bias",
+    "title": "The Sixth Extinction",
+    "author": "Elizabeth Kolbert",
+    "year": 2014,
+    "blurb": "A journalist's account of the current mass extinction, caused by humans, across the history of life on Earth.",
+    "synopsis": "Elizabeth Kolbert travels the world to see species in decline and reviews past mass extinctions. She argues that human activity is driving a sixth extinction, and that the outcome is still open.",
+    "five": [
+      "Kolbert describes five past mass extinctions in Earth's history.",
+      "She visits sites where scientists study frogs, corals and other species under threat.",
+      "Human activity such as farming, shipping and burning fuel is changing the planet quickly.",
+      "The book explains why some species cannot adapt fast enough.",
+      "The lesson is that the choices we make now will shape which species survive."
+    ],
+    "works": [],
+    "why": "A serious, clear book about humanity's effect on the living world, which won the Pulitzer Prize.",
+    "tags": "#environment #science #nature",
+    "src": "https://www.publishersweekly.com/9780805092998",
+    "srcName": "Publishers Weekly (Henry Holt)"
+  },
+  {
+    "id": "man-who-planted-trees",
+    "c": "bias",
+    "title": "The Man Who Planted Trees",
+    "author": "Jean Giono",
+    "year": 1953,
+    "blurb": "A shepherd plants acorns alone for decades, and turns a dead valley into a forest.",
+    "synopsis": "A narrator meets Elzéard Bouffier, a shepherd who plants one hundred acorns each day in a barren land. Over the decades the valley fills with trees, villages return, and the change is quiet and lasting.",
+    "five": [
+      "The narrator meets an old shepherd who plants trees across a bare valley.",
+      "Bouffier plants a hundred acorns each day for years, with patience and no reward.",
+      "Over decades a forest grows, and clear water and birds return.",
+      "Visitors and villagers slowly join his work and see what is possible.",
+      "The lesson is that small, steady acts of care can change a whole landscape."
+    ],
+    "works": [],
+    "why": "A short, quiet parable of patience and generosity that is inspiring without preaching.",
+    "tags": "#nature #patience #hope",
+    "src": "https://www.penguin.co.uk/books/374210/the-man-who-planted-trees-by-giono-jean/9781860461170",
+    "srcName": "Penguin UK (Harvill Press)"
   }
 ]

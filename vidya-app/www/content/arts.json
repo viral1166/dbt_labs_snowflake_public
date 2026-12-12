@@ -606,5 +606,81 @@
     ],
     "src": "https://www.artic.edu/artworks/111442/the-child-s-bath",
     "srcName": "Art Institute of Chicago"
+  },
+  {
+    "id": "nighthawks",
+    "c": "art",
+    "title": "Hopper’s Nighthawks: a late-night diner",
+    "short": "Nighthawks",
+    "meta": "4 min read",
+    "tags": "#hopper #american #night",
+    "blurb": "A diner glowing in an empty city street, and the loneliness that lives inside its light.",
+    "synopsis": "Edward Hopper painted Nighthawks in 1942, showing customers at a late-night diner through its large glass window. The Art Institute of Chicago bought it the same year.",
+    "why": "A story about how a quiet city scene can reflect a whole mood of loneliness and connection.",
+    "body": [
+      "Edward Hopper painted Nighthawks in 1942. It is oil on canvas, about 84 by 152 centimetres, showing a late-night diner seen through its large glass window.",
+      "The Art Institute of Chicago bought the painting in 1942, the year it was made. It was sold through Hopper’s New York dealer, Frank K. M. Rehn Galleries.",
+      "Hopper wrote to the museum’s director that he believed it was one of the best things he had painted, which shows how much the work meant to him.",
+      "Nighthawks shows how a simple city scene can carry a quiet mood of distance and company at the same time."
+    ],
+    "src": "https://www.artic.edu/artworks/111628/nighthawks",
+    "srcName": "Art Institute of Chicago"
+  },
+  {
+    "id": "american-gothic",
+    "c": "art",
+    "title": "Grant Wood’s American Gothic: a farmhouse and two faces",
+    "short": "American Gothic",
+    "meta": "4 min read",
+    "tags": "#woodgrant #american #regionalism",
+    "blurb": "A small Iowa farmhouse, a pitchfork and two stern faces, and a painting that started a long argument.",
+    "synopsis": "Grant Wood painted American Gothic in 1930, inspired by a farmhouse in Eldon, Iowa. The painting won a bronze medal and a $300 prize, and the Art Institute of Chicago bought it that year.",
+    "why": "A story about how a painting can be read as praise, satire or both, depending on who looks.",
+    "body": [
+      "Grant Wood painted American Gothic in 1930. It shows a farmer and his daughter in front of a small house with a Gothic-style window in Eldon, Iowa.",
+      "The painting was entered into the Art Institute of Chicago’s annual competition, where it won a bronze medal and a $300 prize. The museum then bought it.",
+      "Many people in Iowa were unhappy with the painting when it appeared in local newspapers, and some wrote to the museum. Wood repeatedly rejected the idea that it was a satire of the Midwest.",
+      "American Gothic shows how an image of ordinary farm life can become a national symbol and a subject of debate."
+    ],
+    "src": "https://artsandculture.google.com/story/IAWxkedWFg56fQ",
+    "srcName": "Google Arts & Culture"
+  },
+  {
+    "id": "durer-rhinoceros",
+    "c": "art",
+    "title": "Dürer’s The Rhinoceros: a beast drawn from a letter",
+    "short": "The Rhinoceros",
+    "meta": "4 min read",
+    "tags": "#durer #woodcut #renaissance",
+    "blurb": "An animal Dürer never saw, drawn from a written description and armoured like a knight.",
+    "synopsis": "Albrecht Dürer made the woodcut The Rhinoceros in 1515. He worked from a written description of an Indian rhinoceros sent to the Pope, and the print was copied for generations.",
+    "why": "A story about how a picture can shape what people believe a creature looks like, even when it is wrong.",
+    "body": [
+      "Albrecht Dürer made the woodcut The Rhinoceros in 1515. The Metropolitan Museum of Art holds an impression, a gift of Junius Spencer Morgan in 1919.",
+      "The National Gallery of Art notes that Dürer never saw the animal, and his rhinoceros wears an amusing suit of armour. Princeton’s account says Dürer used a written description of the animal, sent to the Pope from Portugal.",
+      "The Met’s catalogue notes that the image was not faithful to nature, but it had a lasting influence on how the rhinoceros was shown in books and art for generations.",
+      "The Rhinoceros shows how an artist’s imagination can shape how the world is imagined."
+    ],
+    "src": "https://www.metmuseum.org/art/collection/search/356497",
+    "srcName": "The Metropolitan Museum of Art"
+  },
+  {
+    "id": "vermeer-balance",
+    "c": "art",
+    "title": "Vermeer’s Woman Holding a Balance: the scale at rest",
+    "short": "Woman Holding a Balance",
+    "meta": "4 min read",
+    "tags": "#vermeer #dutchgolden #allegory",
+    "blurb": "A woman in a blue jacket waits with a pair of scales, and the picture asks what it means to judge.",
+    "synopsis": "Johannes Vermeer painted Woman Holding a Balance around 1664. The National Gallery of Art in Washington reads it as an allegory of judgment, with the woman waiting for the balance to come to rest.",
+    "why": "A story about a quiet moment that makes us think about fairness and conscience.",
+    "body": [
+      "Johannes Vermeer painted Woman Holding a Balance around 1664. It is a small oil on canvas showing a woman in a blue jacket with fur trim standing at a table.",
+      "The National Gallery of Art in Washington holds the painting, which came from the Widener Collection. Its feature on the work describes the woman waiting for the balance to settle.",
+      "The painting is read as allegorical. The gallery describes it as capturing the moment when an everyday action is lifted to something more lasting.",
+      "The painting shows how Vermeer could turn a simple room and a pair of scales into a moment of thought about judgment."
+    ],
+    "src": "https://www.nga.gov/artworks/1236-woman-holding-balance",
+    "srcName": "National Gallery of Art"
   }
 ]
