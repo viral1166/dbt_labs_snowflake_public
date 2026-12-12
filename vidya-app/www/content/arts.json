@@ -1271,5 +1271,81 @@
     ],
     "src": "https://www.uffizi.it/en/artworks/judith-beheading-holofernes",
     "srcName": "Uffizi"
+  },
+  {
+    "id": "jacob-lawrence-migration",
+    "c": "art",
+    "title": "Jacob Lawrence’s Migration Series: sixty panels of a great journey",
+    "short": "The Migration Series",
+    "meta": "5 min read",
+    "tags": "#jacoblawrence #migration #history",
+    "blurb": "Sixty small painted panels tell the story of African Americans moving north in search of freedom and work.",
+    "synopsis": "Jacob Lawrence painted The Migration Series in 1940–41. The sixty panels follow the movement of African Americans from the rural South to northern cities. MoMA holds half of the series, and the Phillips Collection in Washington holds the other half.",
+    "why": "A story about history told through small, bold panels that anyone can read.",
+    "body": [
+      "Jacob Lawrence painted The Migration Series in 1940–41. It is made of sixty panels, each with a short caption, showing the movement of African Americans from the rural South to northern cities.",
+      "The panels are painted in casein tempera on hardboard, in flat shapes and strong colour.",
+      "MoMA holds the even-numbered panels, and the Phillips Collection in Washington holds the odd-numbered ones.",
+      "The series reunited at MoMA in the exhibition One-Way Ticket in 2015, the first time all sixty panels had been shown together there in twenty years."
+    ],
+    "src": "https://www.moma.org/collection/works/78550",
+    "srcName": "MoMA"
+  },
+  {
+    "id": "rivera-detroit-industry",
+    "c": "art",
+    "title": "Diego Rivera’s Detroit Industry: a city painted at work",
+    "short": "Detroit Industry",
+    "meta": "5 min read",
+    "tags": "#rivera #mural #detroit",
+    "blurb": "A huge fresco of factory workers, machines and the making of cars, painted on the walls of an art museum.",
+    "synopsis": "Diego Rivera painted the Detroit Industry murals in 1932–33 for the Detroit Institute of Arts. The twenty-seven panels show industry at the Ford Motor Company and across the city. They are still on view in the museum today.",
+    "why": "A story about art that looks directly at work, and how people reacted to it.",
+    "body": [
+      "The Detroit Institute of Arts commissioned Diego Rivera in 1932, and he painted the frescoes in 1932–33. Edsel Ford sponsored the work.",
+      "The cycle has twenty-seven panels, showing industry at the Ford Motor Company and across Detroit, including the medical and chemical industries.",
+      "The murals drew controversy when they were unveiled, and some clergy and critics condemned them.",
+      "The National Park Service recognises the murals as a National Historic Landmark, and they are on view in the museum’s Rivera Court."
+    ],
+    "src": "https://dia.org/collection/detroit-industry-murals/58537",
+    "srcName": "Detroit Institute of Arts"
+  },
+  {
+    "id": "sargent-carnation-lily",
+    "c": "art",
+    "title": "Sargent’s Carnation, Lily, Lily, Rose: lanterns in a summer garden",
+    "short": "Carnation, Lily, Lily, Rose",
+    "meta": "4 min read",
+    "tags": "#sargent #impressionism #garden",
+    "blurb": "Two girls light Japanese lanterns in a garden at dusk, painted in an evening glow.",
+    "synopsis": "John Singer Sargent painted Carnation, Lily, Lily, Rose around 1885–86. It shows the Barnard sisters lighting lanterns in a garden. Tate Britain holds the painting, which was presented by the Chantrey Bequest in 1887.",
+    "why": "A story about a painting that was both praised and criticised when it first appeared.",
+    "body": [
+      "John Singer Sargent painted Carnation, Lily, Lily, Rose around 1885–86. The subjects are the Barnard sisters, daughters of the illustrator Frederick Barnard, a friend of Sargent.",
+      "The title comes from the refrain of a popular song, The Wreath, by Joseph Mazzinghi.",
+      "The painting was acclaimed and criticised when it was shown at the Royal Academy in 1887.",
+      "Tate Britain holds the painting, which was presented by the Trustees of the Chantrey Bequest in 1887."
+    ],
+    "src": "https://www.tate.org.uk/art/artworks/sargent-carnation-lily-lily-rose-n01615",
+    "srcName": "Tate"
+  },
+  {
+    "id": "morisot-cradle",
+    "c": "art",
+    "title": "Morisot’s The Cradle: a sister watches over a sleeping child",
+    "short": "The Cradle",
+    "meta": "4 min read",
+    "tags": "#morisot #impressionism #family",
+    "blurb": "A young mother gazes down at her sleeping baby in a quiet, intimate moment.",
+    "synopsis": "Berthe Morisot painted The Cradle in 1872. It shows her sister Edma watching over Edma’s sleeping daughter, Blanche. The Musée d’Orsay in Paris holds the painting, which was bought in 1930.",
+    "why": "A story about an artist who painted the everyday life of women and families.",
+    "body": [
+      "Berthe Morisot painted The Cradle in 1872. It shows her sister, Edma, watching over her sleeping daughter, Blanche.",
+      "The painting stayed in the family for years before it was bought for the French state in 1930.",
+      "It was shown at the Louvre’s Jeu de Paume gallery for many years before moving to the Musée d’Orsay.",
+      "Morisot painted intimate domestic scenes with a soft, quick touch that shows the feeling of the moment."
+    ],
+    "src": "https://www.musee-orsay.fr/es/obras/le-berceau-1132",
+    "srcName": "Musée d’Orsay"
   }
 ]

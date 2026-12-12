@@ -1876,5 +1876,103 @@
     "tags": "#inspiration #courage #picturebook",
     "src": "https://www.penguinrandomhouse.com/books/43092/oh-the-places-youll-go-by-dr-seuss/9780679805274/",
     "srcName": "Penguin Random House"
+  },
+  {
+    "id": "thinking-in-bets",
+    "c": "mind",
+    "title": "Thinking in Bets",
+    "author": "Annie Duke",
+    "year": 2018,
+    "blurb": "A former poker champion shows how to make better decisions when you do not have all the facts.",
+    "synopsis": "Annie Duke uses her years at the poker table to explain how we decide under uncertainty. She shows how to treat decisions as bets, to separate luck from skill, and to learn from outcomes without fooling ourselves.",
+    "five": [
+      "Duke explains that most decisions are made with incomplete information.",
+      "She argues that thinking of choices as bets helps us see uncertainty clearly.",
+      "Good outcomes can come from bad decisions, and bad outcomes from good ones.",
+      "She suggests habits such as seeking disconfirming evidence and talking through reasoning.",
+      "The lesson is to judge decisions by the process, not only by the result."
+    ],
+    "works": [
+      [
+        "How to Decide",
+        "2020"
+      ],
+      [
+        "Quit",
+        "2022"
+      ]
+    ],
+    "why": "A practical guide to thinking clearly when the answer is not obvious.",
+    "tags": "#decisions #thinking #uncertainty",
+    "src": "https://www.penguinrandomhouse.com/books/552885/thinking-in-bets-by-annie-duke/",
+    "srcName": "Penguin Random House"
+  },
+  {
+    "id": "james-and-the-giant-peach",
+    "c": "funny",
+    "title": "James and the Giant Peach",
+    "author": "Roald Dahl",
+    "year": 1961,
+    "blurb": "A lonely boy escapes his cruel aunts in a giant peach, and meets a band of talking insects.",
+    "synopsis": "James lives with two cruel aunts until a magic peach begins to grow and carries him on an adventure. Inside the enormous fruit he meets a group of insect friends, and together they travel across the sea.",
+    "five": [
+      "James is unhappy, living with two cruel aunts, Sponge and Spiker.",
+      "A magic accident makes a peach grow to an enormous size.",
+      "James crawls inside and meets a group of giant insects who become his friends.",
+      "The peach rolls and floats on an adventure across the ocean.",
+      "The moral is that kindness and friendship can turn a terrible life around."
+    ],
+    "works": [
+      [
+        "Danny the Champion of the World",
+        "1975"
+      ],
+      [
+        "The Twits",
+        "1980"
+      ],
+      [
+        "The Witches",
+        "1983"
+      ]
+    ],
+    "why": "A funny, bold adventure that shows how friendship can save you.",
+    "tags": "#funny #adventure #friendship",
+    "src": "https://www.penguin.co.uk/books/58698/james-and-the-giant-peach-by-dahl-roald/9780241558331",
+    "srcName": "Puffin (Penguin UK)"
+  },
+  {
+    "id": "the-witches",
+    "c": "funny",
+    "title": "The Witches",
+    "author": "Roald Dahl",
+    "year": 1983,
+    "blurb": "A boy and his grandmother discover a secret society of witches, and a plan to turn children into mice.",
+    "synopsis": "A boy and his Norwegian grandmother learn that witches are real and that they hate children. The boy uses his wits to stop a grand plan, and the story is full of dark humour and sly moral lessons.",
+    "five": [
+      "A boy is sent to live with his grandmother after losing his parents.",
+      "She teaches him to recognise the witches who walk among ordinary people.",
+      "At a hotel conference, the witches meet to plan their next scheme.",
+      "The boy is turned into a mouse, and must find a way to warn others.",
+      "The story's moral is that courage and cleverness can defeat even the most frightening enemies."
+    ],
+    "works": [
+      [
+        "The Twits",
+        "1980"
+      ],
+      [
+        "Matilda",
+        "1988"
+      ],
+      [
+        "The BFG",
+        "1982"
+      ]
+    ],
+    "why": "A spooky, funny story that rewards bravery and cleverness.",
+    "tags": "#funny #courage #classic",
+    "src": "https://www.penguin.co.uk/books/58702/the-witches-by-roald-dahl/9780241578179",
+    "srcName": "Puffin (Penguin UK)"
   }
 ]
