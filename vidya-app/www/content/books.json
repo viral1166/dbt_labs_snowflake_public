@@ -1603,5 +1603,78 @@
     "tags": "#nature #youth #environment",
     "src": "https://www.penguin.co.uk/books/443882/diary-of-a-young-naturalist-by-mcanulty-dara/9781529109603",
     "srcName": "Penguin UK (Ebury Press)"
+  },
+  {
+    "id": "tuesdays-with-morrie",
+    "c": "bias",
+    "title": "Tuesdays with Morrie",
+    "author": "Mitch Albom",
+    "year": 1997,
+    "blurb": "A former student visits his dying professor every Tuesday, and the lessons about life they share.",
+    "synopsis": "Mitch Albom reconnects with Morrie Schwartz, his old sociology professor, who is dying of ALS. Over weekly visits they talk about love, work, death and what really matters.",
+    "five": [
+      "Mitch visits Morrie every Tuesday as the illness slowly takes his body.",
+      "Morrie talks about family, work, culture and the fear of growing old.",
+      "They discuss forgiveness, regret and the value of being present with others.",
+      "Morrie accepts death with honesty and humour, and he shows Mitch how to live.",
+      "The lesson is that caring for others and living with purpose gives life its meaning."
+    ],
+    "works": [
+      [
+        "The Five People You Meet in Heaven",
+        "2003"
+      ]
+    ],
+    "why": "A tender, honest book about dying and living that avoids easy answers.",
+    "tags": "#life #compassion #mortality",
+    "src": "https://penguinrandomhouse.com/books/1588/tuesdays-with-morrie-by-mitch-albom/9780385484510",
+    "srcName": "Penguin Random House (Doubleday)"
+  },
+  {
+    "id": "hidden-life-of-trees",
+    "c": "mind",
+    "title": "The Hidden Life of Trees",
+    "author": "Peter Wohlleben",
+    "year": 2016,
+    "blurb": "A forester describes how trees communicate, share resources and care for their young in the forest.",
+    "synopsis": "Peter Wohlleben, a German forester, describes research into how trees live in communities. He explains how they signal, share nutrients through fungal networks and protect one another.",
+    "five": [
+      "Wohlleben shows that trees live in communities, not as lone individuals.",
+      "Trees send signals through the air and through underground fungal networks.",
+      "Mother trees help their young and share nutrients with those that need them.",
+      "He describes how logging and monoculture damage the forest's social life.",
+      "The lesson is that forests are complex living systems, worth protecting for their own sake."
+    ],
+    "works": [],
+    "why": "A warm, science-based look at forests that changes how we see trees.",
+    "tags": "#nature #science #forest",
+    "src": "https://www.publishersweekly.com/9781771642484",
+    "srcName": "Publishers Weekly (Greystone Books)"
+  },
+  {
+    "id": "undoing-project",
+    "c": "mind",
+    "title": "The Undoing Project",
+    "author": "Michael Lewis",
+    "year": 2016,
+    "blurb": "The friendship between two Israeli psychologists, Kahneman and Tversky, that changed how we understand judgment.",
+    "synopsis": "Michael Lewis tells the story of Daniel Kahneman and Amos Tversky, two psychologists whose collaboration upended ideas about human reason. Their research showed how predictable the mistakes in our judgment can be.",
+    "five": [
+      "Kahneman and Tversky meet in Jerusalem and begin a close partnership.",
+      "They show that people rely on mental shortcuts that lead to predictable errors.",
+      "Their work influences medicine, economics and sport.",
+      "Lewis explores the friendship, and the rivalry, that drove their research.",
+      "The lesson is that how we think can be studied, and that our minds have built-in blind spots."
+    ],
+    "works": [
+      [
+        "Moneyball",
+        "2003"
+      ]
+    ],
+    "why": "A warm, intelligent story about how two minds reshaped our view of decisions.",
+    "tags": "#psychology #decisions #friendship",
+    "src": "https://wwnorton.co.uk/books/9780393254594-the-undoing-project",
+    "srcName": "W. W. Norton"
   }
 ]

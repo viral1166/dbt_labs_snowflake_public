@@ -1043,5 +1043,81 @@
     ],
     "src": "https://www.centrepompidou.fr/fr/id/cEpEKE",
     "srcName": "Centre Pompidou"
+  },
+  {
+    "id": "michelangelo-david",
+    "c": "art",
+    "title": "Michelangelo’s David: a giant from one marble block",
+    "short": "David",
+    "meta": "5 min read",
+    "tags": "#michelangelo #sculpture #florence",
+    "blurb": "A young shepherd who became a symbol of a city, carved from a marble block others had given up on.",
+    "synopsis": "Michelangelo carved David between 1501 and 1504, from a large block of marble that had been left over from an earlier project. The statue stands over five metres tall and is held by the Galleria dell’Accademia in Florence.",
+    "why": "A story about how a figure carved from an abandoned block came to symbolise a whole city.",
+    "body": [
+      "Michelangelo carved David between 1501 and 1504, from a huge block of marble that had been left over from an earlier, abandoned project.",
+      "The statue was first set up in the Piazza della Signoria in 1504, where it stood as a civic symbol of Florence and its independence.",
+      "In 1873 it was moved indoors to the Galleria dell’Accademia, and a replica now stands at the original site.",
+      "David shows how a single figure can carry the hopes and identity of a city across centuries."
+    ],
+    "src": "https://artsandculture.google.com/story/michelangelo-39-s-david-in-3d/dAWBjX-EWTtdYA?hl=en",
+    "srcName": "Google Arts & Culture"
+  },
+  {
+    "id": "monet-water-lilies",
+    "c": "art",
+    "title": "Monet’s Water Lilies: a pond that fills a room",
+    "short": "Water Lilies",
+    "meta": "4 min read",
+    "tags": "#monet #garden #impressionism",
+    "blurb": "Eight enormous panels of a garden pond, built into two oval rooms for visitors to walk through.",
+    "synopsis": "Claude Monet painted the Water Lilies series in his garden at Giverny. He gave the final large panels to the French State in 1922, and they have been shown at the Musée de l’Orangerie in Paris since 1927.",
+    "why": "A story about how a painter built a whole room around the feeling of a garden pond.",
+    "body": [
+      "Claude Monet painted the Water Lilies series in his garden at Giverny. The large panels show a pond of water lilies, reflections and sky.",
+      "The Musée de l’Orangerie explains that Monet gave the final large panels to the French State in 1922, and they have been displayed there since 1927, a few months after his death.",
+      "The museum shows eight of the large compositions in two oval rooms, each about two metres tall, so that visitors stand inside the water.",
+      "The Water Lilies show how a painter can make a visitor feel surrounded by light, water and time."
+    ],
+    "src": "https://www.musee-orangerie.fr/en/node/33",
+    "srcName": "Musée de l’Orangerie"
+  },
+  {
+    "id": "death-of-marat",
+    "c": "art",
+    "title": "David’s The Death of Marat: a revolution in one bath",
+    "short": "The Death of Marat",
+    "meta": "5 min read",
+    "tags": "#david #neoclassicism #revolution",
+    "blurb": "A revolutionary lies dead in his bath, and a painter turns a murder into a quiet, sacred scene.",
+    "synopsis": "Jacques-Louis David painted The Death of Marat in 1793, after the revolutionary journalist Jean-Paul Marat was murdered in his bath. The painting is held by the Royal Museums of Fine Arts of Belgium in Brussels.",
+    "why": "A story about how a painter turns a political murder into a monument of calm and sacrifice.",
+    "body": [
+      "Jacques-Louis David painted The Death of Marat in 1793. It shows the revolutionary Jean-Paul Marat, killed in his bath, with a letter in his hand.",
+      "The Royal Museums of Fine Arts of Belgium say they have owned the work since 1893, after it came to the museum through a bequest. Their exhibition page gives the painting its own focus.",
+      "The National Convention asked David to portray Marat, so the picture was created as a public and political statement.",
+      "The Death of Marat shows how a painter can make a violent event look calm, and make a man into a martyr."
+    ],
+    "src": "https://fine-arts-museum.be/en/exhibitions/the-death-of-marat",
+    "srcName": "Royal Museums of Fine Arts of Belgium"
+  },
+  {
+    "id": "matisse-woman-with-hat",
+    "c": "art",
+    "title": "Matisse’s Woman with a Hat: a painting that shocked Paris",
+    "short": "Woman with a Hat",
+    "meta": "4 min read",
+    "tags": "#matisse #fauvism #portrait",
+    "blurb": "A portrait of the artist's wife in a striped hat, in wild colours that shocked the first viewers.",
+    "synopsis": "Henri Matisse painted Woman with a Hat in 1905, a portrait of his wife, Amélie. Its bold, unnatural colours shocked the art world when it was first shown, and it now belongs to SFMOMA in San Francisco.",
+    "why": "A story about how a shocking painting became an icon of modern art.",
+    "body": [
+      "Henri Matisse painted Woman with a Hat in 1905, a portrait of his wife, Amélie, wearing a hat in a flat, bright setting.",
+      "SFMOMA describes the painting as the work that shocked the art world when Matisse first showed it, and the museum explains how it became a symbol of modern art.",
+      "The painting came to the museum through a bequest, and it was publicly shown in the United States for the first time at SFMOMA in 1936.",
+      "Woman with a Hat shows how a portrait can use colour as a daring statement, rather than as a copy of nature."
+    ],
+    "src": "https://www.sfmoma.org/artwork/91.161/",
+    "srcName": "SFMOMA"
   }
 ]
