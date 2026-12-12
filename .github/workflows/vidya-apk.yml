@@ -29,7 +29,13 @@ jobs:
           distribution: temurin
           java-version: 21
 
-      - uses: android-actions/setup-android@v3
+      - name: Install Android platform 37 (SDK is preinstalled on the runner)
+        run: |
+          SDKM=$(find "$ANDROID_HOME/cmdline-tools" -path '*/bin/sdkmanager' | head -1)
+          echo "Using $SDKM"
+          yes | "$SDKM" --sdk_root="$ANDROID_HOME" --licenses > /dev/null || true
+          "$SDKM" --sdk_root="$ANDROID_HOME" "platforms;android-37" "build-tools;37.0.0" > /dev/null
+          echo "sdk.dir=$ANDROID_HOME" > "$GITHUB_WORKSPACE/vidya-app/android/local.properties"
 
       - name: Build web bundle and sync Android project
         run: |
