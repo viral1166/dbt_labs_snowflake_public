@@ -2436,5 +2436,57 @@
     "tags": "#learning #maths #science",
     "src": "https://www.penguinrandomhouse.com/books/314056/a-mind-for-numbers-by-barbara-oakley-phd/",
     "srcName": "Penguin Random House"
+  },
+  {
+    "id": "mindset",
+    "c": "mind",
+    "title": "Mindset",
+    "author": "Carol S. Dweck",
+    "year": 2006,
+    "blurb": "Why believing your abilities can grow changes how you learn, work and handle setbacks.",
+    "synopsis": "Psychologist Carol Dweck describes two mindsets: a fixed mindset that sees ability as set in stone, and a growth mindset that sees it as something built through effort. Through research and stories, she shows how the belief we hold shapes our choices, our schools and our relationships.",
+    "five": [
+      "Dweck contrasts a fixed mindset with a growth mindset.",
+      "Research with students shows how praise can encourage or undermine effort.",
+      "People with a fixed mindset often avoid challenges to protect their image.",
+      "Stories from sport, business and school show growth mindsets in action.",
+      "The lesson is that the beliefs we hold about ourselves can be changed."
+    ],
+    "works": [
+      [
+        "Self-Theories",
+        "1999"
+      ]
+    ],
+    "why": "A clear, encouraging look at how the belief in growth changes what we can do.",
+    "tags": "#growth #psychology #learning",
+    "src": "https://www.penguinrandomhouse.com/books/44330/mindset-by-carol-s-dweck-phd/",
+    "srcName": "Penguin Random House"
+  },
+  {
+    "id": "through-my-eyes",
+    "c": "bias",
+    "title": "Through My Eyes",
+    "author": "Ruby Bridges",
+    "year": 1999,
+    "blurb": "A six-year-old girl's own account of walking into an all-white school in New Orleans in 1960.",
+    "synopsis": "Ruby Bridges tells, in her own words, what happened when she became the first Black child to integrate a white elementary school in New Orleans in 1960. Federal marshals escorted her to class, and she faced crowds and threats, but she kept going to school.",
+    "five": [
+      "Ruby describes her life in the early 1960s, before she started at school.",
+      "She explains the day federal marshals escorted her into William Frantz Elementary.",
+      "Crowds shouted and threatened her, and she was taken out of school by her family for a time.",
+      "She remembers the one teacher, Mrs Henry, who welcomed her.",
+      "The message is that one child's courage can help change a whole city."
+    ],
+    "works": [
+      [
+        "Ruby Bridges Goes to School",
+        "2009"
+      ]
+    ],
+    "why": "A brave true story, told by the child who lived it.",
+    "tags": "#courage #history #childhood",
+    "src": "https://clubs.scholastic.com/through-my-eyes/9780590546300-rco-us.html",
+    "srcName": "Scholastic"
   }
 ]
