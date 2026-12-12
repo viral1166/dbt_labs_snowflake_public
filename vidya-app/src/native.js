@@ -3,12 +3,18 @@ import { App } from "@capacitor/app";
 import { Capacitor } from "@capacitor/core";
 import { Filesystem, Directory, Encoding } from "@capacitor/filesystem";
 import { Share } from "@capacitor/share";
+import { Browser } from "@capacitor/browser";
 
 const native = Capacitor.isNativePlatform();
 
 window.VidyaNative = {
   onBack(handler) { if (native) App.addListener("backButton", handler); },
   exitApp() { if (native) App.exitApp(); },
+  // Opens a source page in the phone's browser (a Chrome tab, not inside the app).
+  async openLink(url) {
+    if (!native) { window.open(url, "_blank"); return; }
+    await Browser.open({ url });
+  },
   // Saves a .txt file to the phone's cache and opens the share sheet (Drive, email, WhatsApp, Files...).
   async shareText(name, text) {
     if (!native) {

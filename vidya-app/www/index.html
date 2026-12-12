@@ -102,43 +102,43 @@ const dot = c => `right:12%;top:18%;width:15%;aspect-ratio:1;background:${c};tra
 const wheel = c => `left:14%;bottom:22%;width:26%;aspect-ratio:1;border-radius:50%;border:4px solid ${c}`;
 
 const BOOKS = [
-  { id: "sacks", c: "mind", title: "The Man Who Mistook His Wife for a Hat", author: "Oliver Sacks", year: 1985, bg: "#0F766E", fg: "#fff", motif: ring("#fff"), tileBg: "#E6F2F0", tags: "#neurology #truestories #empathy",
+  { id: "sacks", src: "https://oliversacks.com/oliver-sacks-books/the-man-who-mistook-his-wife-for-a-hat", srcName: "Oliver Sacks official site", c: "mind", title: "The Man Who Mistook His Wife for a Hat", author: "Oliver Sacks", year: 1985, bg: "#0F766E", fg: "#fff", motif: ring("#fff"), tileBg: "#E6F2F0", tags: "#neurology #truestories #empathy",
     blurb: "A neurologist’s true stories of patients whose brains work in startling ways.",
     synopsis: "Neurologist Oliver Sacks tells the true stories of patients with unusual brain conditions: a music teacher who can no longer recognise faces, a former sailor who lives stuck in 1945. Each case is told with warmth and curiosity.",
     why: "Story-oriented psychology at its best: every chapter is a real person’s story, and together they show how the brain adapts to damage.",
     five: ["Neurologist Oliver Sacks tells true stories of patients whose brains work in startling ways.", "Dr P., a music teacher, can no longer recognise faces and mistakes his wife for a hat.", "Jimmie, a former sailor, lives stuck in 1945, unable to form new memories.", "Each case is told with warmth, treating patients as people, not diagnoses.", "You finish seeing perception and identity as fragile, adaptive and deeply human."],
     works: [["Awakenings", 1973], ["An Anthropologist on Mars", 1995], ["Musicophilia", 2007], ["Hallucinations", 2012]] },
-  { id: "humankind", c: "bias", title: "Humankind", author: "Rutger Bregman", year: 2019, bg: "#1E3A5F", fg: "#fff", motif: band("#F59E0B"), tileBg: "#E0E7EF", tags: "#history #humannature #bias",
+  { id: "humankind", src: "https://www.hachettebookgroup.com/titles/rutger-bregman/humankind/9780316418539/", srcName: "Little, Brown (Hachette)", c: "bias", title: "Humankind", author: "Rutger Bregman", year: 2019, bg: "#1E3A5F", fg: "#fff", motif: band("#F59E0B"), tileBg: "#E0E7EF", tags: "#history #humannature #bias",
     blurb: "A historian’s case that most people are, deep down, decent.",
     synopsis: "Bregman argues that most people are fundamentally decent. He revisits famous studies and stories, including the Stanford Prison Experiment and a real shipwreck of six Tongan boys, and shows how they were misread.",
     why: "Directly challenges the cynical bias that people are selfish at heart. It argues from history and evidence, not self-help advice.",
     five: ["Historian Rutger Bregman argues that most people are, deep down, decent.", "He re-examines the Stanford Prison Experiment and shows how it was steered.", "He tells the true story of six Tongan boys shipwrecked for over a year who cooperated rather than fought.", "He explores why news and power tend to reward a cynical view of human nature.", "You finish questioning your own assumptions about strangers."],
     works: [["Utopia for Realists", 2016], ["Moral Ambition", 2024]] },
-  { id: "ove", c: "funny", title: "A Man Called Ove", author: "Fredrik Backman", year: 2012, bg: "#FACC15", fg: "#111", motif: dot("#1D4ED8"), tileBg: "#FEF9E7", tags: "#funny #kindness #community",
+  { id: "ove", src: "https://www.simonandschuster.com/books/A-Man-Called-Ove/Fredrik-Backman/9781476738031", srcName: "Simon & Schuster", c: "funny", title: "A Man Called Ove", author: "Fredrik Backman", year: 2012, bg: "#FACC15", fg: "#111", motif: dot("#1D4ED8"), tileBg: "#FEF9E7", tags: "#funny #kindness #community",
     blurb: "A grumpy widower’s tidy, lonely life is upended by new neighbours.",
     synopsis: "Ove is a grumpy, grieving widower who lives by strict rules and patrols his street. When a chaotic young family moves in next door, his tidy, lonely routine is slowly and hilariously taken apart.",
     why: "Genuinely funny, with a clear moral about kindness, grief and community. Set in the present day and easy to read.",
     five: ["Ove, 59, is a grumpy widower who lives by rules and patrols his street.", "His orderly, lonely life is upended when a lively young family moves in next door.", "His pregnant neighbour Parvaneh simply refuses to be put off by his rudeness.", "Flashbacks reveal the love story and losses behind his gruff manner.", "A funny, moving reminder that small kindnesses can rescue a life."],
     works: [["My Grandmother Asked Me to Tell You She’s Sorry", 2013], ["Britt-Marie Was Here", 2014], ["Anxious People", 2019]] },
-  { id: "doidge", c: "mind", title: "The Brain That Changes Itself", author: "Norman Doidge", year: 2007, bg: "#155E75", fg: "#fff", motif: band("#67E8F9"), tileBg: "#E0F2F7", tags: "#neuroplasticity #brain",
+  { id: "doidge", src: "https://www.penguinrandomhouse.com/books/291041/the-brain-that-changes-itself-by-norman-doidge-md/", srcName: "Penguin Random House", c: "mind", title: "The Brain That Changes Itself", author: "Norman Doidge", year: 2007, bg: "#155E75", fg: "#fff", motif: band("#67E8F9"), tileBg: "#E0F2F7", tags: "#neuroplasticity #brain",
     blurb: "True stories from the frontier of neuroplasticity.",
     synopsis: "Psychiatrist Norman Doidge meets scientists and patients at the frontier of neuroplasticity: a woman who regains her balance, stroke survivors who relearn movement, and people who rewire habits of thought.",
     why: "The clearest book on neuroplasticity, told through real patient stories rather than theory.",
     five: ["Psychiatrist Norman Doidge meets scientists and patients at the frontier of neuroplasticity.", "A woman who lost her sense of balance regains it with the help of a sensory device.", "Stroke survivors relearn movement through intensive constraint-induced therapy.", "Each chapter is a true story of the adult brain rewiring itself.", "The message: what we practise and think physically reshapes the brain."],
     works: [["The Brain’s Way of Healing", 2015]] },
-  { id: "eleanor", c: "funny", title: "Eleanor Oliphant Is Completely Fine", author: "Gail Honeyman", year: 2017, bg: "#DB2777", fg: "#fff", motif: dot("#FDE68A"), tileBg: "#FCE7F3", tags: "#funny #loneliness #kindness",
+  { id: "eleanor", src: "https://penguinrandomhouse.com/books/540586/eleanor-oliphant-is-completely-fine-by-gail-honeyman", srcName: "Penguin Random House", c: "funny", title: "Eleanor Oliphant Is Completely Fine", author: "Gail Honeyman", year: 2017, bg: "#DB2777", fg: "#fff", motif: dot("#FDE68A"), tileBg: "#FCE7F3", tags: "#funny #loneliness #kindness",
     blurb: "A blunt, solitary woman is slowly opened up by an unlikely friendship.",
     synopsis: "Eleanor is blunt, solitary and runs her life on routine. After she and an IT colleague help an elderly man who collapses in the street, an unlikely friendship slowly opens her up.",
     why: "Dry, laugh-out-loud humour with a moral about loneliness and small kindnesses. It grows deeper than it first seems.",
     five: ["Eleanor works in an office, eats the same meals and talks to almost no one.", "She is blunt, literal and unintentionally very funny.", "She and Raymond, an IT colleague, help an elderly man who collapses in the street.", "That act of kindness pulls her into friendships she never expected.", "Beneath the humour is a moving story about loneliness and healing."],
     works: [], worksNote: "This was Gail Honeyman’s debut novel." },
-  { id: "factfulness", c: "bias", title: "Factfulness", author: "Hans Rosling", year: 2018, bg: "#F3F4F6", fg: "#111", motif: ring("#DC2626"), tileBg: "#FAFAFA", tags: "#data #bias #worldview",
+  { id: "factfulness", src: "https://gapminder.org/factfulness-book", srcName: "Gapminder (official book site)", c: "bias", title: "Factfulness", author: "Hans Rosling", year: 2018, bg: "#F3F4F6", fg: "#111", motif: ring("#DC2626"), tileBg: "#FAFAFA", tags: "#data #bias #worldview",
     blurb: "Ten instincts that make the world look worse than it is.",
     synopsis: "Rosling shows that most of us hold a darker, outdated picture of the world. He names ten instincts, such as fear and seeing everything as us-versus-them, and shows with data how they distort our view.",
     why: "A book about bias itself: it trains you to notice your own instincts, using data and stories rather than self-help steps.",
     five: ["Most people, experts included, hold a darker and outdated picture of the world.", "Hans Rosling, a doctor and statistician, tests audiences with simple fact questions.", "He names ten instincts, like fear and generalising, that distort our view.", "Stories from his medical work in Africa and Asia bring the data to life.", "You learn to check your instincts before trusting a dramatic headline."],
     works: [["How I Learned to Understand the World", 2019]] },
-  { id: "gottlieb", c: "mind", title: "Maybe You Should Talk to Someone", author: "Lori Gottlieb", year: 2019, bg: "#FDE68A", fg: "#111", motif: ring("#0F766E"), tileBg: "#FFFBEB", tags: "#therapy #emotions",
+  { id: "gottlieb", src: "https://www.publishersweekly.com/9781328662057", srcName: "Publishers Weekly", c: "mind", title: "Maybe You Should Talk to Someone", author: "Lori Gottlieb", year: 2019, bg: "#FDE68A", fg: "#111", motif: ring("#0F766E"), tileBg: "#FFFBEB", tags: "#therapy #emotions",
     blurb: "A therapist goes to therapy, alongside four of her own patients.",
     synopsis: "A therapist goes into therapy herself after a sudden breakup. Her sessions run alongside those of four very different patients, each learning how to sit with hard feelings and change.",
     why: "Emotional regulation shown through stories: you learn how therapy works by watching real-feeling people change.",
@@ -587,6 +587,7 @@ function vBook() {
   return `<div class="scr"><header class="hd" style="padding-left:6px"><button class="ib" data-act="back" aria-label="Back">${I.back(24)}</button><h1>Book</h1><button class="ib" data-act="share" data-id="${b.id}" aria-label="Send to ${P[other()].name}">${I.send(23)}</button></header>
 <div class="sc"><div style="padding:20px 18px 28px;display:flex;flex-direction:column;gap:18px">
 <div style="display:flex;gap:16px;align-items:flex-end">${coverHTML(b, "130px", "195px", 8, 16, "14px 12px")}<div style="display:flex;flex-direction:column;gap:8px"><span class="pill" style="background:${cat[1]};color:${cat[2]}">${esc(cat[0])}</span><h2 style="margin:0;font-size:20px;line-height:1.2">${esc(b.title)}</h2><div style="font-size:13px;color:var(--mut)">${esc(b.author)}</div><div style="font-size:13px;color:var(--mut)">Published ${b.year}</div></div></div>
+<button class="btn" data-act="source" data-id="${b.id}" style="width:100%">View source ↗ <span style="font-weight:400;color:var(--mut)">${esc(b.srcName || "")}</span></button>
 <div style="display:flex;gap:8px"><button class="btn" data-act="want" data-id="${b.id}" aria-pressed="${want}" style="flex:1;background:${want ? "#FFEDD5" : "var(--acc)"};color:${want ? "#9A3412" : "#fff"}">${want ? "On " + esc(P[S.me].name) + "’s list" : "Want to read"}</button><button class="btn" data-act="read" data-id="${b.id}" aria-pressed="${read}" style="flex:1;${read ? "background:#DCFCE7;color:#166534" : ""}">${read ? "Read" : "Mark as read"}</button></div>
 <div style="display:flex;align-items:center;border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin:0 -6px"><button class="ib" data-act="like" data-id="${b.id}" aria-pressed="${b.liked}" aria-label="${b.liked ? "Unlike" : "Like"}" style="color:${b.liked ? "#DC2626" : "currentColor"}">${I.heart(25, b.liked ? "#DC2626" : "none")}</button><button class="ib" data-act="save" data-id="${b.id}" aria-pressed="${b.saved}" aria-label="${b.saved ? "Remove from saved" : "Save"}">${I.save(24, b.saved ? "currentColor" : "none")}</button><span style="flex:1;font-size:12px;color:var(--mut)">${esc(b.social)}</span></div>
 <section><h3 style="margin:0 0 10px;font-size:15px">In five lines</h3><ol style="margin:0;padding-left:20px;display:flex;flex-direction:column;gap:6px">${b.five.map(l => `<li>${esc(l)}</li>`).join("")}</ol></section>
@@ -715,6 +716,7 @@ document.addEventListener("click", e => {
     case "mtext": UI.menuText = d.t; render(); break;
     case "mch": UI.menuCh = UI.menuCh === +d.c ? 0 : +d.c; render(); break;
     case "mverse": if (+d.c === 0) { UI.text = "isha"; UI.sheet = null; startLock(); render(); } else gotoVerse(+d.c, +d.v); break;
+    case "source": { const bk = BOOKS.find(x => x.id === d.id); if (bk && bk.src) { window.VidyaNative ? VidyaNative.openLink(bk.src) : window.open(bk.src, "_blank"); } break; }
     case "export": exportData(); break;
     case "ptab": UI.profTab = d.tab; render(); break;
     case "editbio": UI.editingBio = !UI.editingBio; UI.drafts.bio = (S.data.profiles[S.me] || {}).bio || ""; render(); break;
