@@ -511,5 +511,100 @@
     ],
     "src": "https://khm.at/en/object/327",
     "srcName": "Kunsthistorisches Museum Vienna"
+  },
+  {
+    "id": "van-gogh-bedroom",
+    "c": "art",
+    "title": "Van Gogh’s The Bedroom: a room to rest in",
+    "short": "The Bedroom",
+    "meta": "4 min read",
+    "tags": "#vangogh #home #postimpressionism",
+    "blurb": "Three versions of one bedroom, and what the simple room says about the artist's search for home.",
+    "synopsis": "Vincent van Gogh painted his bedroom in the Yellow House in Arles in 1888 and then made two copies in 1889. The Art Institute of Chicago holds the second version and calls it perhaps the most famous bedroom in Western art.",
+    "why": "A story about how a plain room can express the longing for rest, home and peace.",
+    "body": [
+      "Vincent van Gogh conceived his bedroom in the Yellow House in Arles in October 1888, a month after moving in. Almost a year later he made two more versions, and the Chicago painting is the second.",
+      "The Art Institute of Chicago holds the work in its Helen Birch Bartlett Memorial Collection. The museum describes it as perhaps the most famous depiction of a bedroom in Western art.",
+      "The 2016 exhibition Van Gogh’s Bedrooms, presented only in Chicago, brought the three paintings together with related works. The museum framed the show around his search for a sense of home.",
+      "The Bedroom shows how a simple, ordinary room can carry deep feelings about rest and belonging."
+    ],
+    "src": "https://www.artic.edu/artworks/28560",
+    "srcName": "Art Institute of Chicago"
+  },
+  {
+    "id": "sleeping-gypsy",
+    "c": "art",
+    "title": "Rousseau’s The Sleeping Gypsy: a lion in the moonlight",
+    "short": "The Sleeping Gypsy",
+    "meta": "4 min read",
+    "tags": "#rousseau #naive #dreams",
+    "blurb": "A sleeping woman, a lion that stops to look, and a desert under a full moon.",
+    "synopsis": "Henri Rousseau painted The Sleeping Gypsy in 1897. A lion stands over a sleeping woman in a moonlit desert, in a dreamlike scene that Rousseau painted without travelling to the places he showed.",
+    "why": "A story about a painter who never left France yet created one of the most dreamlike images of his age.",
+    "body": [
+      "Henri Rousseau painted The Sleeping Gypsy in 1897. It is oil on canvas, a large work showing a sleeping woman with a mandolin and a lion standing over her.",
+      "Wikipedia describes the scene as a lion musing over a sleeping woman on a moonlit night. The desert setting is unreal, as Rousseau had never travelled to the lands he depicted.",
+      "MoMA holds the painting and includes it in its provenance research project. Its ownership history includes several sales before it reached the museum.",
+      "The Sleeping Gypsy shows how a dream can be painted with calm, clear detail, and still feel strange."
+    ],
+    "src": "https://www.moma.org/collection/works/80172",
+    "srcName": "MoMA"
+  },
+  {
+    "id": "treachery-of-images",
+    "c": "art",
+    "title": "Magritte’s The Treachery of Images: this is not a pipe",
+    "short": "The Treachery of Images",
+    "meta": "4 min read",
+    "tags": "#magritte #surrealism #language",
+    "blurb": "A painted pipe with the words “this is not a pipe”, and a lesson about the difference between an image and its object.",
+    "synopsis": "René Magritte painted The Treachery of Images in 1929. Beneath a carefully drawn pipe he wrote “Ceci n’est pas une pipe”, which reminds the viewer that a picture of a thing is not the thing itself.",
+    "why": "A story about how a simple painted object can make us question what we think we see.",
+    "body": [
+      "René Magritte painted The Treachery of Images in 1929. It shows a pipe with the line “this is not a pipe” written beneath it in French.",
+      "LACMA’s collection record calls the painting a Magritte masterpiece and an icon of modern art. The museum bought it in 1978, with funds from the Mr. and Mrs. Preston Harrison Collection.",
+      "The work was the centrepiece of the 2006–07 exhibition Magritte and Contemporary Art: The Treachery of Images, which LACMA presented as a major show.",
+      "The painting shows how a picture can make us question the difference between an image and the thing it shows."
+    ],
+    "src": "https://collections.lacma.org/node/239578",
+    "srcName": "Los Angeles County Museum of Art"
+  },
+  {
+    "id": "judith-holofernes",
+    "c": "art",
+    "title": "Gentileschi’s Judith Slaying Holofernes: the painter’s own voice",
+    "short": "Judith Slaying Holofernes",
+    "meta": "5 min read",
+    "tags": "#gentileschi #baroque #heroines",
+    "blurb": "A woman beheads a tyrant in a bold Baroque painting, and critics read it as the painter's own fight.",
+    "synopsis": "Artemisia Gentileschi painted Judith Slaying Holofernes around 1620. It is her second telling of the biblical story, and she signed it. The painting is now in the Uffizi in Florence.",
+    "why": "A story about how a painter gives strength to a biblical heroine, and how her life is read into the work.",
+    "body": [
+      "Artemisia Gentileschi painted Judith Slaying Holofernes around 1620, and it is held by the Uffizi in Florence. It shows the moment Judith, with her maidservant, kills the Assyrian general.",
+      "Smarthistory notes that it is her second treatment of this subject, the earlier one being the Naples version. She signed the painting in the lower right corner.",
+      "Many historians link the painting to Gentileschi’s own life. Smartify notes that her early life has come to inform how many art historians read her work.",
+      "The painting shows how a biblical story can become a statement of courage, and how an artist can make her own voice heard."
+    ],
+    "src": "https://www.uffizi.it/en/artworks/judith-beheading-holofernes",
+    "srcName": "Uffizi Galleries"
+  },
+  {
+    "id": "childs-bath",
+    "c": "art",
+    "title": "Cassatt’s The Child’s Bath: a mother’s care",
+    "short": "The Child’s Bath",
+    "meta": "4 min read",
+    "tags": "#cassatt #motherhood #impressionism",
+    "blurb": "A mother bathes her child in a quiet, close moment that the painter made into a modern image.",
+    "synopsis": "Mary Cassatt painted The Child’s Bath in 1893, showing a mother and child in a moment of close, physical care. The Art Institute of Chicago has held it since 1910.",
+    "why": "A story about ordinary, everyday care, painted with clear and modern attention.",
+    "body": [
+      "Mary Cassatt painted The Child’s Bath in 1893. It is an oil on canvas about 100 by 66 centimetres, showing a mother and child in a close moment.",
+      "The Art Institute of Chicago bought the painting in 1910. The museum notes it was the first work by Cassatt to enter its collection, and it has been on view there since.",
+      "The painting is often read through the work of the mother. Art historian Griselda Pollock argues that the picture stresses the mother’s actions, unlike Cassatt’s earlier works.",
+      "The Child’s Bath shows how an everyday task can become a quiet and beautiful picture of care."
+    ],
+    "src": "https://www.artic.edu/artworks/111442/the-child-s-bath",
+    "srcName": "Art Institute of Chicago"
   }
 ]

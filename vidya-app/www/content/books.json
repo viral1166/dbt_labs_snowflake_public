@@ -998,5 +998,108 @@
     "tags": "#courage #science #hope",
     "src": "https://www.publishersweekly.com/9780061730320",
     "srcName": "Publishers Weekly (William Morrow)"
+  },
+  {
+    "id": "glass-castle",
+    "c": "bias",
+    "title": "The Glass Castle",
+    "author": "Jeannette Walls",
+    "year": 2005,
+    "blurb": "A memoir of a childhood with brilliant but unstable parents, and how the author found her own way out.",
+    "synopsis": "Jeannette Walls recalls growing up in poverty, moving from town to town with her parents and siblings. Her father's dreams and her mother's art shaped a childhood of hunger and hope, and she tells it without self-pity.",
+    "five": [
+      "The family moves often, and the children learn to fend for themselves.",
+      "Her father tells stories of a glass castle he will build, while the family goes hungry.",
+      "Jeannette learns to keep her dignity and to see her parents clearly.",
+      "She leaves home as a teenager and builds an independent life in New York.",
+      "The lesson is that a difficult childhood does not have to define the person who grows from it."
+    ],
+    "works": [],
+    "why": "A frank, moving memoir about resilience that never asks for pity.",
+    "tags": "#memoir #resilience #family",
+    "src": "https://www.simonandschuster.com/books/The-Glass-Castle/Jeannette-Walls/9780743247542",
+    "srcName": "Simon & Schuster (Scribner)"
+  },
+  {
+    "id": "charlottes-web",
+    "c": "funny",
+    "title": "Charlotte’s Web",
+    "author": "E. B. White",
+    "year": 1952,
+    "blurb": "A pig's friendship with a clever spider, who uses her words to save him.",
+    "synopsis": "Wilbur the pig is saved from slaughter by Fern, and then befriended by Charlotte, a barn spider. Charlotte writes words in her web that persuade the farmers Wilbur is special, while the barn full of animals learns about friendship and loss.",
+    "five": [
+      "Fern saves a runt pig named Wilbur from being killed on the farm.",
+      "Wilbur is lonely until Charlotte, a spider in the barn, becomes his friend.",
+      "Charlotte's written words in the web help save Wilbur from being killed.",
+      "The barn animals, from the goose to the rat, add humour and wisdom to the story.",
+      "The moral is that true friendship, kindness and honest care matter more than fame."
+    ],
+    "works": [
+      [
+        "Stuart Little",
+        "1945"
+      ]
+    ],
+    "why": "A warm, funny story that teaches friendship, honesty and the value of a life well lived.",
+    "tags": "#friendship #humour #kindness",
+    "src": "https://publishersweekly.com/9780060006983",
+    "srcName": "Publishers Weekly (HarperCollins)"
+  },
+  {
+    "id": "big-short",
+    "c": "bias",
+    "title": "The Big Short",
+    "author": "Michael Lewis",
+    "year": 2010,
+    "blurb": "A handful of outsiders saw the 2008 financial crash coming, and bet against the banks.",
+    "synopsis": "Michael Lewis follows a small group of investors who studied mortgage bonds and bet that the housing market would collapse. The book exposes the greed and failure inside the banks, and the people who warned them.",
+    "five": [
+      "A few investors notice that the housing bonds are far riskier than the banks claim.",
+      "They bet against the market, which seems a foolish idea to most people.",
+      "The banks and rating agencies ignore clear warnings.",
+      "Lewis shows how the crash hurt ordinary people while the insiders kept their jobs.",
+      "The lesson is that markets can fail when people stop asking hard questions."
+    ],
+    "works": [
+      [
+        "Moneyball",
+        "2003"
+      ],
+      [
+        "The Blind Side",
+        "2006"
+      ]
+    ],
+    "why": "A sharp, angry account of how a financial system was built to fail, told with clarity.",
+    "tags": "#finance #economics #courage",
+    "src": "https://wwnorton.co.uk/books/9780393072235-the-big-short",
+    "srcName": "W. W. Norton"
+  },
+  {
+    "id": "wild-strayed",
+    "c": "bias",
+    "title": "Wild",
+    "author": "Cheryl Strayed",
+    "year": 2012,
+    "blurb": "A young woman hikes over 1,000 miles alone on the Pacific Crest Trail to rebuild her life.",
+    "synopsis": "After her mother's death and the collapse of her marriage, Cheryl Strayed sets out to walk the Pacific Crest Trail. Alone on the trail, she faces hunger, pain and fear, and slowly finds her way back to herself.",
+    "five": [
+      "Cheryl is lost after her mother dies, and her life falls apart.",
+      "She plans a long hike with little experience and a heavy pack.",
+      "On the trail she faces hunger, blisters, weather and loneliness.",
+      "Her memories of her mother and past mistakes come back as she walks.",
+      "The lesson is that we can rebuild ourselves one step at a time."
+    ],
+    "works": [
+      [
+        "Tiny Beautiful Things",
+        "2012"
+      ]
+    ],
+    "why": "A raw, honest account of grief and courage that earns its hope.",
+    "tags": "#courage #grief #journey",
+    "src": "https://publishersweekly.com/9780307592736",
+    "srcName": "Publishers Weekly (Knopf)"
   }
 ]
