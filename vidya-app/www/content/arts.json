@@ -1195,5 +1195,81 @@
     ],
     "src": "https://artsandculture.google.com/asset/medusa/FAFPqU12CekL8Q",
     "srcName": "Google Arts & Culture"
+  },
+  {
+    "id": "mona-lisa",
+    "c": "art",
+    "title": "Mona Lisa: the smile that became a legend",
+    "short": "Mona Lisa",
+    "meta": "5 min read",
+    "tags": "#leonardo #renaissance #portrait",
+    "blurb": "A small portrait of a woman with a faint smile, which became the most famous painting in the world.",
+    "synopsis": "Leonardo da Vinci painted the Mona Lisa around 1503–1506, possibly continuing until about 1517. It shows Lisa Gherardini in a calm, layered landscape. The Louvre in Paris has held it for more than two centuries.",
+    "why": "A story about how a quiet portrait became a global icon.",
+    "body": [
+      "Leonardo da Vinci painted the Mona Lisa around 1503–1506, possibly continuing until about 1517. It is a portrait of Lisa Gherardini, wife of Francesco del Giocondo.",
+      "The Louvre’s own study of the painting describes its soft modelling and the distant landscape behind the sitter.",
+      "The work is on poplar wood, about 77 by 53 centimetres, and is in the Louvre’s permanent collection under the number INV 779.",
+      "Its fame grew over the centuries, and today it is one of the most visited works of art in the world."
+    ],
+    "src": "https://focus.louvre.fr/en/node/21",
+    "srcName": "Louvre"
+  },
+  {
+    "id": "hay-wain",
+    "c": "art",
+    "title": "The Hay Wain: a country scene that changed landscape painting",
+    "short": "The Hay Wain",
+    "meta": "4 min read",
+    "tags": "#constable #landscape #england",
+    "blurb": "A horse-drawn cart crosses a river in the English countryside, painted with everyday honesty.",
+    "synopsis": "John Constable painted The Hay Wain in 1821 in his London studio. It shows a cart crossing the River Stour at Flatford in Suffolk. The National Gallery holds the painting, which Henry Vaughan gave in 1886.",
+    "why": "A story about how a simple country scene became a turning point for English art.",
+    "body": [
+      "John Constable painted The Hay Wain in 1821, working in his London studio over about five months for the Royal Academy exhibition.",
+      "The painting shows a cart crossing the water, with a light sky and a fresh, living landscape.",
+      "A full-size oil sketch for the work is held by the Victoria and Albert Museum in London.",
+      "Henry Vaughan presented the painting to the National Gallery in 1886, and it remains one of the gallery’s best-loved landscapes."
+    ],
+    "src": "https://www.nationalgallery.org.uk/paintings/the-hay-wain",
+    "srcName": "The National Gallery"
+  },
+  {
+    "id": "botticelli-primavera",
+    "c": "art",
+    "title": "Botticelli’s Primavera: a garden where myth comes alive",
+    "short": "Primavera",
+    "meta": "5 min read",
+    "tags": "#botticelli #renaissance #myth",
+    "blurb": "A spring garden filled with figures from myth, painted in soft, flowing lines.",
+    "synopsis": "Sandro Botticelli painted Primavera around 1480. It is tempera on wood, about 207 by 319 centimetres, and the Uffizi in Florence holds it. The garden is filled with figures drawn from classical myth and literature.",
+    "why": "A story about a painting that still invites many different readings.",
+    "body": [
+      "Sandro Botticelli painted Primavera around 1480, in tempera on wood. The Uffizi in Florence holds the painting.",
+      "The figures draw on classical literature, including Ovid and Lucretius, but the painting does not illustrate one single story.",
+      "The meaning of the work is debated, and many scholars read it as an allegory of spring’s lush growth.",
+      "In June 2026 the Uffizi hung Primavera opposite The Birth of Venus for the first time, in refurbished Botticelli rooms."
+    ],
+    "src": "https://uffizi.it/en/artworks/botticelli-spring",
+    "srcName": "Uffizi"
+  },
+  {
+    "id": "gentileschi-judith",
+    "c": "art",
+    "title": "Artemisia Gentileschi’s Judith: the moment of decision",
+    "short": "Judith Beheading Holofernes",
+    "meta": "5 min read",
+    "tags": "#gentileschi #baroque #heroine",
+    "blurb": "A heroine acts at the very moment of decision, painted with force and no softening.",
+    "synopsis": "Artemisia Gentileschi painted Judith Beheading Holofernes around 1620. It shows the instant Judith kills the general Holofernes. The Uffizi in Florence holds the painting, which is her second version of the subject.",
+    "why": "A story about a painter who gave women's strength a hard, physical reality.",
+    "body": [
+      "Artemisia Gentileschi painted Judith Beheading Holofernes around 1620. The Uffizi’s own record describes it as showing the instant Holofernes dies at Judith’s hand.",
+      "Smarthistory notes that the artist signed the work in the lower right corner, and that it is her second version of the subject. The other version is in Naples.",
+      "Sources give different dates for the painting, and the Uffizi’s catalogue places it at about 1620.",
+      "The painting’s strength comes from its close, physical view of the violent act, which makes the viewer part of the scene."
+    ],
+    "src": "https://www.uffizi.it/en/artworks/judith-beheading-holofernes",
+    "srcName": "Uffizi"
   }
 ]

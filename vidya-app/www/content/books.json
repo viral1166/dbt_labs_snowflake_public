@@ -1778,5 +1778,103 @@
     "tags": "#writing #mindfulness #creativity",
     "src": "https://www.penguinrandomhouse.com/books/97395/bird-by-bird-by-anne-lamott/",
     "srcName": "Penguin Random House"
+  },
+  {
+    "id": "power-of-habit",
+    "c": "mind",
+    "title": "The Power of Habit",
+    "author": "Charles Duhigg",
+    "year": 2012,
+    "blurb": "Why habits work the way they do, and how small changes in a loop of cue, routine and reward can change a life.",
+    "synopsis": "Charles Duhigg explains how habits form in the brain and how they can be changed. Using stories from individuals, companies and social movements, he shows that habits follow a simple loop of cue, routine and reward.",
+    "five": [
+      "Duhigg describes the habit loop: a cue, a routine and a reward.",
+      "Stories from a swimmer, a company and a social movement show habits at work.",
+      "He explains how willpower can be trained by building new routines.",
+      "Organisations change when they can shift the habits of their people.",
+      "The lesson is that habits can be understood, and so can be changed."
+    ],
+    "works": [
+      [
+        "Smarter Faster Better",
+        "2016"
+      ],
+      [
+        "Supercommunicators",
+        "2024"
+      ]
+    ],
+    "why": "A clear, story-led way to understand the mind's automatic patterns.",
+    "tags": "#habits #psychology #change",
+    "src": "https://www.penguinrandomhouse.com/books/202855/the-power-of-habit-by-charles-duhigg",
+    "srcName": "Penguin Random House"
+  },
+  {
+    "id": "fantastic-mr-fox",
+    "c": "funny",
+    "title": "Fantastic Mr Fox",
+    "author": "Roald Dahl",
+    "year": 1970,
+    "blurb": "A clever fox outwits three cruel farmers, and the whole family ends up underground.",
+    "synopsis": "Mr Fox steals food from three nasty farmers, Boggis, Bunce and Bean, to feed his family. The farmers dig in to catch him, and the fox's cleverness and loyalty to his family carry the story.",
+    "five": [
+      "Mr Fox is a clever fox who wants to feed his family well.",
+      "Three greedy farmers, Boggis, Bunce and Bean, hate him and plan revenge.",
+      "The fox digs a tunnel and steals chickens, ducks and geese by night.",
+      "The farmers starve the family out, and the fox must use his wits to save them.",
+      "The funny story carries a moral: greed and cruelty are punished, and cleverness and care win."
+    ],
+    "works": [
+      [
+        "The Twits",
+        "1980"
+      ],
+      [
+        "The BFG",
+        "1982"
+      ],
+      [
+        "Matilda",
+        "1988"
+      ]
+    ],
+    "why": "A funny story with a moral that children and adults can both enjoy.",
+    "tags": "#funny #moral #classic",
+    "src": "https://www.penguin.co.uk/books/58691/fantastic-mr-fox-by-roald-dahl/9780241558355",
+    "srcName": "Puffin (Penguin UK)"
+  },
+  {
+    "id": "oh-the-places-youll-go",
+    "c": "bias",
+    "title": "Oh, the Places You’ll Go!",
+    "author": "Dr. Seuss",
+    "year": 1990,
+    "blurb": "A bright, hopeful picture book about setting out, facing hard days and finding your own way.",
+    "synopsis": "Dr. Seuss speaks directly to the reader about the journey of life. He is honest about the lonely, difficult stretches, but insists that the reader can still choose a direction and keep going.",
+    "five": [
+      "The book opens with a young reader setting off on a great adventure.",
+      "Seuss describes the places you will go and the choices you will face.",
+      "He admits that there will be lonely and difficult days along the way.",
+      "The message is that you are in charge of your own path.",
+      "It ends with a call to keep moving, because the next place is always there."
+    ],
+    "works": [
+      [
+        "Horton Hears a Who!",
+        "1954"
+      ],
+      [
+        "The Cat in the Hat",
+        "1957"
+      ],
+      [
+        "The Lorax",
+        "1971"
+      ]
+    ],
+    "why": "A gentle but firm push to keep going when life gets hard.",
+    "tags": "#inspiration #courage #picturebook",
+    "src": "https://www.penguinrandomhouse.com/books/43092/oh-the-places-youll-go-by-dr-seuss/9780679805274/",
+    "srcName": "Penguin Random House"
   }
 ]
