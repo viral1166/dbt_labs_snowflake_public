@@ -1,72 +1,592 @@
 [
-  { "id": "sapiens", "c": "bias", "title": "Sapiens: A Brief History of Humankind", "author": "Yuval Noah Harari", "year": 2014,
+  {
+    "id": "sapiens",
+    "c": "bias",
+    "title": "Sapiens: A Brief History of Humankind",
+    "author": "Yuval Noah Harari",
+    "year": 2014,
     "blurb": "How Homo sapiens came to rule the planet, told through myths, money and empires.",
     "synopsis": "Yuval Noah Harari traces the history of our species from the emergence of Homo sapiens to the present. He argues that our power comes from shared myths such as money, religion and nations, and asks what those myths have done to people and to other animals.",
-    "five": ["Humans were once one of several human species; ours survived partly through language and shared stories.", "Money, empires and nations exist because enough people believe in them together.", "The Agricultural Revolution made most people's lives harder even as it grew the population.", "Science and empire grew together, and both changed how the world sees itself.", "The book ends by asking whether we know what we want, and whether we are happy."],
-    "works": [["Homo Deus", 2016], ["21 Lessons for the 21st Century", 2018], ["Nexus", 2024]],
+    "five": [
+      "Humans were once one of several human species; ours survived partly through language and shared stories.",
+      "Money, empires and nations exist because enough people believe in them together.",
+      "The Agricultural Revolution made most people's lives harder even as it grew the population.",
+      "Science and empire grew together, and both changed how the world sees itself.",
+      "The book ends by asking whether we know what we want, and whether we are happy."
+    ],
+    "works": [
+      [
+        "Homo Deus",
+        2016
+      ],
+      [
+        "21 Lessons for the 21st Century",
+        2018
+      ],
+      [
+        "Nexus",
+        2024
+      ]
+    ],
     "why": "It challenges the idea that our current order is natural or inevitable, which is a strong corrective to everyday assumptions.",
-    "tags": "#history #humankind #perspective", "src": "https://www.publishersweekly.com/9780062316097", "srcName": "Publishers Weekly (Harper)" },
-  { "id": "guns", "c": "bias", "title": "Guns, Germs, and Steel", "author": "Jared Diamond", "year": 1997,
+    "tags": "#history #humankind #perspective",
+    "src": "https://www.publishersweekly.com/9780062316097",
+    "srcName": "Publishers Weekly (Harper)"
+  },
+  {
+    "id": "guns",
+    "c": "bias",
+    "title": "Guns, Germs, and Steel",
+    "author": "Jared Diamond",
+    "year": 1997,
     "blurb": "Why some societies came to dominate others, traced to geography rather than genes.",
     "synopsis": "Jared Diamond asks why Eurasian societies, not those of other continents, ended up with writing, technology and guns. He finds the answer in geography, plants and animals that could be domesticated, and the way those advantages spread.",
-    "five": ["Food production gave some societies surplus people and specialisation.", "Eurasia had more domesticable plants and animals, and its east-west axis helped ideas spread.", "Germs carried by Europeans devastated populations with no earlier exposure.", "Steel, writing and centralised states followed from those early advantages.", "Diamond argues the differences come from circumstances, not from the people themselves."],
-    "works": [["Collapse", 2005], ["The World Until Yesterday", 2012], ["The Third Chimpanzee", 1991]],
+    "five": [
+      "Food production gave some societies surplus people and specialisation.",
+      "Eurasia had more domesticable plants and animals, and its east-west axis helped ideas spread.",
+      "Germs carried by Europeans devastated populations with no earlier exposure.",
+      "Steel, writing and centralised states followed from those early advantages.",
+      "Diamond argues the differences come from circumstances, not from the people themselves."
+    ],
+    "works": [
+      [
+        "Collapse",
+        2005
+      ],
+      [
+        "The World Until Yesterday",
+        2012
+      ],
+      [
+        "The Third Chimpanzee",
+        1991
+      ]
+    ],
     "why": "It replaces the comfortable story of inherent superiority with a geographic explanation, which challenges a deep bias.",
-    "tags": "#history #geography #bias", "src": "https://www.publishersweekly.com/9780393038910", "srcName": "Publishers Weekly (W. W. Norton)" },
-  { "id": "better-angels", "c": "bias", "title": "The Better Angels of Our Nature", "author": "Steven Pinker", "year": 2011,
+    "tags": "#history #geography #bias",
+    "src": "https://www.publishersweekly.com/9780393038910",
+    "srcName": "Publishers Weekly (W. W. Norton)"
+  },
+  {
+    "id": "better-angels",
+    "c": "bias",
+    "title": "The Better Angels of Our Nature",
+    "author": "Steven Pinker",
+    "year": 2011,
     "blurb": "Why violence has declined over centuries, and why most people miss it.",
     "synopsis": "Steven Pinker documents a long decline in violence, from war and murder to cruelty as punishment. He examines the historical forces, including states, trade and reason, that he argues have driven it, and why our news and instincts make the world look more dangerous than it is.",
-    "five": ["Rates of homicide in Europe fell dramatically from the medieval period to today.", "Large wars and genocides have become less frequent, even as their totals can still be horrific.", "Six forces, including the Leviathan of the state and the growth of commerce, helped reduce violence.", "Our minds respond to vivid stories, which makes the present seem more violent than it is.", "Pinker argues that reason and empathy are worth trusting, though neither is guaranteed."],
-    "works": [["The Blank Slate", 2002], ["How the Mind Works", 1997], ["Enlightenment Now", 2018]],
+    "five": [
+      "Rates of homicide in Europe fell dramatically from the medieval period to today.",
+      "Large wars and genocides have become less frequent, even as their totals can still be horrific.",
+      "Six forces, including the Leviathan of the state and the growth of commerce, helped reduce violence.",
+      "Our minds respond to vivid stories, which makes the present seem more violent than it is.",
+      "Pinker argues that reason and empathy are worth trusting, though neither is guaranteed."
+    ],
+    "works": [
+      [
+        "The Blank Slate",
+        2002
+      ],
+      [
+        "How the Mind Works",
+        1997
+      ],
+      [
+        "Enlightenment Now",
+        2018
+      ]
+    ],
     "why": "It is a data-driven challenge to a gloomy default view, and it asks readers to check their assumptions against evidence.",
-    "tags": "#violence #history #evidence", "src": "https://www.publishersweekly.com/9780670022953", "srcName": "Publishers Weekly (Viking)" },
-  { "id": "thinking-fast-slow", "c": "bias", "title": "Thinking, Fast and Slow", "author": "Daniel Kahneman", "year": 2011,
+    "tags": "#violence #history #evidence",
+    "src": "https://www.publishersweekly.com/9780670022953",
+    "srcName": "Publishers Weekly (Viking)"
+  },
+  {
+    "id": "thinking-fast-slow",
+    "c": "bias",
+    "title": "Thinking, Fast and Slow",
+    "author": "Daniel Kahneman",
+    "year": 2011,
     "blurb": "Two systems in the mind, and the errors each one makes.",
     "synopsis": "Nobel laureate Daniel Kahneman describes two modes of thinking: a fast, intuitive System 1 and a slow, deliberate System 2. Through experiments, he shows how each shapes judgments, and how cognitive biases can mislead even careful people.",
-    "five": ["System 1 works quickly and automatically, and it is often right, but it can be systematically wrong.", "System 2 is effortful and lazy, so it often accepts the first answer it is given.", "Anchoring, availability and loss aversion shape decisions in predictable ways.", "Experts can be confident and wrong, especially where feedback is poor.", "Kahneman suggests ways to slow down judgment where the stakes are high."],
-    "works": [["Noise", 2021], ["Judgment under Uncertainty (ed.)", 1982]],
+    "five": [
+      "System 1 works quickly and automatically, and it is often right, but it can be systematically wrong.",
+      "System 2 is effortful and lazy, so it often accepts the first answer it is given.",
+      "Anchoring, availability and loss aversion shape decisions in predictable ways.",
+      "Experts can be confident and wrong, especially where feedback is poor.",
+      "Kahneman suggests ways to slow down judgment where the stakes are high."
+    ],
+    "works": [
+      [
+        "Noise",
+        2021
+      ],
+      [
+        "Judgment under Uncertainty (ed.)",
+        1982
+      ]
+    ],
     "why": "It turns the spotlight on the biases we all share, which is a direct challenge to our confidence in our own judgment.",
-    "tags": "#psychology #bias #decisions", "src": "https://www.penguin.co.uk/books/56314/thinking-fast-and-slow-by-kahneman-daniel/9780141033570", "srcName": "Penguin UK" },
-  { "id": "between-world-and-me", "c": "bias", "title": "Between the World and Me", "author": "Ta-Nehisi Coates", "year": 2015,
+    "tags": "#psychology #bias #decisions",
+    "src": "https://www.penguin.co.uk/books/56314/thinking-fast-and-slow-by-kahneman-daniel/9780141033570",
+    "srcName": "Penguin UK"
+  },
+  {
+    "id": "between-world-and-me",
+    "c": "bias",
+    "title": "Between the World and Me",
+    "author": "Ta-Nehisi Coates",
+    "year": 2015,
     "blurb": "A father's letter to his son about race, the body and America.",
     "synopsis": "Written as a letter to his teenage son, Ta-Nehisi Coates reflects on his own experience of fear and violence in Baltimore, and on the history that shaped it. He examines how America treats Black bodies, and what it means to live in a body that the world sees as a target.",
-    "five": ["Coates begins with a memory of fear and of learning to protect his body.", "He traces how race was built into American history, from slavery to the present.", "He challenges the idea of the American Dream as something that is available to everyone.", "He writes about the police, schools and neighbourhoods that shape a child's life.", "The letter ends with hope that his son will live in a body that is his own."],
-    "works": [["The Beautiful Struggle", 2008], ["We Were Eight Years in Power", 2017], ["The Water Dancer", 2019]],
+    "five": [
+      "Coates begins with a memory of fear and of learning to protect his body.",
+      "He traces how race was built into American history, from slavery to the present.",
+      "He challenges the idea of the American Dream as something that is available to everyone.",
+      "He writes about the police, schools and neighbourhoods that shape a child's life.",
+      "The letter ends with hope that his son will live in a body that is his own."
+    ],
+    "works": [
+      [
+        "The Beautiful Struggle",
+        2008
+      ],
+      [
+        "We Were Eight Years in Power",
+        2017
+      ],
+      [
+        "The Water Dancer",
+        2019
+      ]
+    ],
     "why": "It asks readers to see a familiar country through a different and uncomfortable lens, which is a strong challenge to comfortable assumptions.",
-    "tags": "#race #america #perspective", "src": "https://www.penguinrandomhouse.com/books/220290", "srcName": "Penguin Random House" },
-  { "id": "born-a-crime", "c": "bias", "title": "Born a Crime", "author": "Trevor Noah", "year": 2016,
+    "tags": "#race #america #perspective",
+    "src": "https://www.penguinrandomhouse.com/books/220290",
+    "srcName": "Penguin Random House"
+  },
+  {
+    "id": "born-a-crime",
+    "c": "bias",
+    "title": "Born a Crime",
+    "author": "Trevor Noah",
+    "year": 2016,
     "blurb": "Growing up mixed-race in apartheid and post-apartheid South Africa, with humour and courage.",
     "synopsis": "Trevor Noah tells the stories of his childhood in South Africa, born to a Black mother and a white Swiss father at a time when their relationship was illegal. Through funny, sometimes painful episodes, he shows how a family, a church and a country shaped him.",
-    "five": ["Noah's existence was itself illegal under apartheid's laws on mixed-race relationships.", "He learned to survive by being charming, quick and useful to the people around him.", "His mother's faith and determination shaped many of his choices.", "The stories show how racism and poverty work in everyday life, not only in headlines.", "Noah's humour carries serious lessons about identity, belonging and resilience."],
-    "works": [["Africa Is Not a Country", 2019]],
+    "five": [
+      "Noah's existence was itself illegal under apartheid's laws on mixed-race relationships.",
+      "He learned to survive by being charming, quick and useful to the people around him.",
+      "His mother's faith and determination shaped many of his choices.",
+      "The stories show how racism and poverty work in everyday life, not only in headlines.",
+      "Noah's humour carries serious lessons about identity, belonging and resilience."
+    ],
+    "works": [
+      [
+        "Africa Is Not a Country",
+        2019
+      ]
+    ],
     "why": "It challenges the way many people think about race and identity, told with humour rather than a lecture.",
-    "tags": "#southafrica #identity #humour", "src": "https://www.publishersweekly.com/9780399588174", "srcName": "Publishers Weekly (Spiegel & Grau)" },
-  { "id": "educated", "c": "bias", "title": "Educated", "author": "Tara Westover", "year": 2018,
+    "tags": "#southafrica #identity #humour",
+    "src": "https://www.publishersweekly.com/9780399588174",
+    "srcName": "Publishers Weekly (Spiegel & Grau)"
+  },
+  {
+    "id": "educated",
+    "c": "bias",
+    "title": "Educated",
+    "author": "Tara Westover",
+    "year": 2018,
     "blurb": "A woman raised without school finds education, and a cost she did not expect.",
     "synopsis": "Tara Westover grew up in a survivalist family in rural Idaho, never attending school. She taught herself enough to win a place at university, and then went on to study at Cambridge and Harvard. The memoir follows the family conflicts that came with leaving home.",
-    "five": ["Westover was not in school until she was seventeen and had no birth certificate for years.", "Learning mathematics and grammar on her own gave her a way out of her family's world.", "Her university years exposed gaps in her knowledge, and in her sense of self.", "Family loyalty and the pull of home make every step away painful.", "The memoir asks what education is for, and what it can cost."],
+    "five": [
+      "Westover was not in school until she was seventeen and had no birth certificate for years.",
+      "Learning mathematics and grammar on her own gave her a way out of her family's world.",
+      "Her university years exposed gaps in her knowledge, and in her sense of self.",
+      "Family loyalty and the pull of home make every step away painful.",
+      "The memoir asks what education is for, and what it can cost."
+    ],
     "works": [],
     "why": "It challenges the idea that education is simple or free of cost, and it shows how belief and family shape what we see as truth.",
-    "tags": "#memoir #education #family", "src": "https://penguinrandomhouse.com/books/550168/educated-by-tara-westover/", "srcName": "Penguin Random House" },
-  { "id": "henrietta-lacks", "c": "bias", "title": "The Immortal Life of Henrietta Lacks", "author": "Rebecca Skloot", "year": 2010,
+    "tags": "#memoir #education #family",
+    "src": "https://penguinrandomhouse.com/books/550168/educated-by-tara-westover/",
+    "srcName": "Penguin Random House"
+  },
+  {
+    "id": "henrietta-lacks",
+    "c": "bias",
+    "title": "The Immortal Life of Henrietta Lacks",
+    "author": "Rebecca Skloot",
+    "year": 2010,
     "blurb": "The woman whose cells changed medicine, and the family who never knew.",
     "synopsis": "In 1951 doctors took cells from Henrietta Lacks, a Black woman in Baltimore, without her knowledge. Her cells, known as HeLa, became one of the most important tools in medical research. Rebecca Skloot follows the Lacks family, who had no idea their mother's cells were being sold and studied.",
-    "five": ["Henrietta Lacks died of cancer in 1951, and her cells kept growing in laboratories.", "HeLa cells were used for polio vaccines, cancer research and many other discoveries.", "Her family did not know about the cells for decades, and never shared in the profits.", "Skloot shows how race, poverty and mistrust shaped who was asked for consent.", "The story raises lasting questions about medical ethics and who owns the body's parts."],
+    "five": [
+      "Henrietta Lacks died of cancer in 1951, and her cells kept growing in laboratories.",
+      "HeLa cells were used for polio vaccines, cancer research and many other discoveries.",
+      "Her family did not know about the cells for decades, and never shared in the profits.",
+      "Skloot shows how race, poverty and mistrust shaped who was asked for consent.",
+      "The story raises lasting questions about medical ethics and who owns the body's parts."
+    ],
     "works": [],
     "why": "It challenges the comfortable belief that science is always fair, and it shows how bias can operate inside the most respected institutions.",
-    "tags": "#science #ethics #bias", "src": "https://www.penguinrandomhouse.com/books/168191/the-immortal-life-of-henrietta-lacks-by-rebecca-skloot/9781400052189/", "srcName": "Penguin Random House" },
-  { "id": "why-we-sleep", "c": "mind", "title": "Why We Sleep", "author": "Matthew Walker", "year": 2017,
+    "tags": "#science #ethics #bias",
+    "src": "https://www.penguinrandomhouse.com/books/168191/the-immortal-life-of-henrietta-lacks-by-rebecca-skloot/9781400052189/",
+    "srcName": "Penguin Random House"
+  },
+  {
+    "id": "why-we-sleep",
+    "c": "mind",
+    "title": "Why We Sleep",
+    "author": "Matthew Walker",
+    "year": 2017,
     "blurb": "What sleep does for memory, mood and the body, and why we get too little.",
     "synopsis": "Neuroscientist Matthew Walker explains what happens in the brain while we sleep, and why sleep matters for memory, emotions and health. He describes how modern life cuts sleep short, and offers practical ideas for better rest.",
-    "five": ["Sleep helps the brain store and organise memories, especially emotional ones.", "During dreaming sleep the brain processes feelings in a way that reduces their intensity.", "Even small losses of sleep change mood, focus and the body's immune response.", "Most adults in industrial societies get less sleep than they need.", "Walker offers habits, such as a regular schedule and a cool dark room, that support better sleep."],
+    "five": [
+      "Sleep helps the brain store and organise memories, especially emotional ones.",
+      "During dreaming sleep the brain processes feelings in a way that reduces their intensity.",
+      "Even small losses of sleep change mood, focus and the body's immune response.",
+      "Most adults in industrial societies get less sleep than they need.",
+      "Walker offers habits, such as a regular schedule and a cool dark room, that support better sleep."
+    ],
     "works": [],
     "why": "It turns a daily experience into a clear account of how the brain works, which makes sense of feelings most people have had.",
-    "tags": "#neuroscience #sleep #memory", "src": "https://www.simonandschuster.com/books/Why-We-Sleep/Matthew-Walker/9781501144318", "srcName": "Simon & Schuster" },
-  { "id": "body-keeps-score", "c": "mind", "title": "The Body Keeps the Score", "author": "Bessel van der Kolk", "year": 2014,
+    "tags": "#neuroscience #sleep #memory",
+    "src": "https://www.simonandschuster.com/books/Why-We-Sleep/Matthew-Walker/9781501144318",
+    "srcName": "Simon & Schuster"
+  },
+  {
+    "id": "body-keeps-score",
+    "c": "mind",
+    "title": "The Body Keeps the Score",
+    "author": "Bessel van der Kolk",
+    "year": 2014,
     "blurb": "How trauma lives in the body, and the approaches that help the brain heal.",
     "synopsis": "Psychiatrist Bessel van der Kolk explains how traumatic experiences change the brain and body, often long after the event. He describes the treatments he has seen work, from talking therapies to yoga, theatre and neurofeedback, which help survivors feel safe in their own bodies again.",
-    "five": ["Trauma changes how the brain processes danger, sometimes leaving the body on alert.", "Many survivors feel numb, cut off or easily overwhelmed, and they may not connect this to the past.", "Naming feelings and sensing the body can help people regain control.", "Approaches such as yoga, theatre and neurofeedback have helped many patients.", "Van der Kolk argues that healing needs safety, connection and a sense of agency."],
-    "works": [["Traumatic Stress (ed.)", 1996]],
+    "five": [
+      "Trauma changes how the brain processes danger, sometimes leaving the body on alert.",
+      "Many survivors feel numb, cut off or easily overwhelmed, and they may not connect this to the past.",
+      "Naming feelings and sensing the body can help people regain control.",
+      "Approaches such as yoga, theatre and neurofeedback have helped many patients.",
+      "Van der Kolk argues that healing needs safety, connection and a sense of agency."
+    ],
+    "works": [
+      [
+        "Traumatic Stress (ed.)",
+        1996
+      ]
+    ],
     "why": "It explains emotional regulation through the body and brain, and it shows that recovery is possible with the right support.",
-    "tags": "#trauma #brain #emotion", "src": "https://www.penguin.co.uk/books/259420/the-body-keeps-the-score/9780141978611", "srcName": "Penguin UK" }
+    "tags": "#trauma #brain #emotion",
+    "src": "https://www.penguin.co.uk/books/259420/the-body-keeps-the-score/9780141978611",
+    "srcName": "Penguin UK"
+  },
+  {
+    "id": "half-the-sky",
+    "c": "bias",
+    "title": "Half the Sky",
+    "author": "Nicholas Kristof and Sheryl WuDunn",
+    "year": 2009,
+    "blurb": "Violence and neglect against women and girls, and the people turning it around.",
+    "synopsis": "Pulitzer Prize-winning journalists Nicholas Kristof and Sheryl WuDunn document how women and girls around the world suffer from sex trafficking, maternal death and denied education. They also show how small, practical interventions, often led by local women, have changed lives.",
+    "five": [
+      "Millions of girls are bought, sold or denied schooling because of their sex, not their ability.",
+      "Maternal death is a leading killer of women in poor countries, and it is largely preventable.",
+      "Microfinance and education for girls have lifted families out of poverty.",
+      "The authors show that the causes are cultural and economic, which means they can be changed.",
+      "Their stories ask readers to look at injustice they might have overlooked."
+    ],
+    "works": [
+      [
+        "A Path Appears",
+        2014
+      ]
+    ],
+    "why": "It challenges the assumption that gender injustice is simply someone else's problem, and it shows what action can do.",
+    "tags": "#women #globalhealth #change",
+    "src": "https://www.publishersweekly.com/9780307267146",
+    "srcName": "Publishers Weekly (Knopf)"
+  },
+  {
+    "id": "quiet",
+    "c": "bias",
+    "title": "Quiet: The Power of Introverts",
+    "author": "Susan Cain",
+    "year": 2012,
+    "blurb": "Why introverts are undervalued, and what a world built for them could look like.",
+    "synopsis": "Susan Cain argues that Western culture has favoured extroversion since the early twentieth century, in schools, offices and public life. She draws on psychology and the stories of introverted leaders and creators to show what the quiet temperament contributes.",
+    "five": [
+      "Roughly a third to a half of people are introverts, and they are often overlooked.",
+      "Modern offices and schools reward talking quickly and working in groups.",
+      "Introverts tend to think deeply and can outperform extroverts in some settings.",
+      "Cain shows that temperament is partly biological and partly shaped by upbringing.",
+      "She suggests ways for introverts and extroverts to work together, and to value both."
+    ],
+    "works": [],
+    "why": "It challenges the bias that confident talking is the only route to success, and it makes room for a different kind of strength.",
+    "tags": "#personality #workplace #bias",
+    "src": "https://www.penguinrandomhouse.com/books/193560/quiet-by-susan-cain/9780307352156/",
+    "srcName": "Penguin Random House"
+  },
+  {
+    "id": "caste",
+    "c": "bias",
+    "title": "Caste: The Origins of Our Discontents",
+    "author": "Isabel Wilkerson",
+    "year": 2020,
+    "blurb": "A hidden system of rank, examined in India, Nazi Germany and the United States.",
+    "synopsis": "Isabel Wilkerson argues that caste, a rigid hierarchy based on birth, shapes societies beyond the ones that call themselves castes. She compares India, Nazi Germany and the United States, and identifies eight pillars that uphold such systems, from heritable status to fear of violence.",
+    "five": [
+      "Caste is a hierarchy that is ranked by birth and is hard to escape.",
+      "Wilkerson identifies eight pillars, including divine will, heritability and enforced inequality.",
+      "In America, racial hierarchy has operated much as caste does in India.",
+      "Ordinary people maintain these systems through daily habits and silent acceptance.",
+      "Wilkerson argues that naming the system is the first step to dismantling it."
+    ],
+    "works": [
+      [
+        "The Warmth of Other Suns",
+        2010
+      ]
+    ],
+    "why": "It challenges the way we explain inequality, showing that hierarchy is a structure as well as a matter of individual prejudice.",
+    "tags": "#inequality #history #perspective",
+    "src": "https://www.publishersweekly.com/9780593230251",
+    "srcName": "Publishers Weekly (Random House)"
+  },
+  {
+    "id": "hillbilly-elegy",
+    "c": "bias",
+    "title": "Hillbilly Elegy",
+    "author": "J. D. Vance",
+    "year": 2016,
+    "blurb": "A memoir of a white working-class family in Ohio and Kentucky, and what it cost them.",
+    "synopsis": "J. D. Vance grew up in Middletown, Ohio, and in Jackson, Kentucky, with a grandmother who raised him and a mother who struggled with addiction. He describes the culture of his community, its pride and its chaos, and how he eventually made his way to Yale Law School.",
+    "five": [
+      "Vance grew up among families who moved north for work and then struggled when the jobs left.",
+      "His grandmother, a fierce and difficult figure, gave him stability.",
+      "His mother's addictions and a parade of unstable relationships shaped his childhood.",
+      "The Marines and a supportive family helped him find discipline and a way forward.",
+      "He argues that his community's problems are partly cultural and need honest discussion."
+    ],
+    "works": [],
+    "why": "It challenges common stories about class and poverty, and it asks readers to listen to people they might dismiss.",
+    "tags": "#memoir #class #family",
+    "src": "https://publishersweekly.com/9780062300546",
+    "srcName": "Publishers Weekly (Harper)"
+  },
+  {
+    "id": "freakonomics",
+    "c": "bias",
+    "title": "Freakonomics",
+    "author": "Steven D. Levitt and Stephen J. Dubner",
+    "year": 2005,
+    "blurb": "Economics applied to unexpected questions, from cheating teachers to baby names.",
+    "synopsis": "Economist Steven Levitt and journalist Stephen Dubner use data to ask unusual questions: why do drug dealers live with their mothers, what do names predict, and what really caused the crime drop? The book shows how incentives drive behaviour, often in surprising ways.",
+    "five": [
+      "People respond to incentives, and those incentives often explain behaviour better than morals do.",
+      "Data can reveal cheating, such as teachers changing test answers, that is hidden from view.",
+      "Names and parenting have less effect on children's success than many people assume.",
+      "Crime rates fell for several reasons, and one surprising factor was legalised abortion.",
+      "The authors ask readers to question the stories that conventional wisdom tells them."
+    ],
+    "works": [
+      [
+        "SuperFreakonomics",
+        2009
+      ],
+      [
+        "Think Like a Freak",
+        2014
+      ]
+    ],
+    "why": "It challenges the assumption that the obvious explanation is the right one, and it shows the value of looking at evidence.",
+    "tags": "#economics #data #perspective",
+    "src": "https://www.penguin.co.uk/books/55117/freakonomics-by-levitt-stephen-j-dubner-and-steven-d/9781837312962",
+    "srcName": "Penguin UK"
+  },
+  {
+    "id": "enlightenment-now",
+    "c": "bias",
+    "title": "Enlightenment Now",
+    "author": "Steven Pinker",
+    "year": 2018,
+    "blurb": "The evidence that life has improved, and why reason and science deserve credit.",
+    "synopsis": "Steven Pinker makes the case that health, wealth, safety and freedom have improved dramatically across most of the world. He defends reason, science and humanism against the pessimism that often dominates the news, while acknowledging real threats.",
+    "five": [
+      "Child mortality, extreme poverty and hunger have fallen sharply in the last two centuries.",
+      "Pinker argues that reason and science produced most of this progress.",
+      "People tend to overestimate how bad things are, because bad news is more vivid.",
+      "He examines threats such as nuclear weapons, climate change and inequality honestly.",
+      "The book is a call to keep using evidence to improve life, not to give up on progress."
+    ],
+    "works": [
+      [
+        "The Better Angels of Our Nature",
+        2011
+      ]
+    ],
+    "why": "It challenges a gloomy default view with data, which asks readers to check their assumptions against evidence.",
+    "tags": "#progress #reason #evidence",
+    "src": "https://publishersweekly.com/9780525427575",
+    "srcName": "Publishers Weekly (Viking)"
+  },
+  {
+    "id": "incognito",
+    "c": "mind",
+    "title": "Incognito: The Secret Lives of the Brain",
+    "author": "David Eagleman",
+    "year": 2011,
+    "blurb": "Most of what the brain does happens out of sight, and it shapes what we think we choose.",
+    "synopsis": "Neuroscientist David Eagleman describes the brain as a team of specialised systems, most of which work without our awareness. He explores how these systems shape perception, decisions, memory and behaviour, and what this means for questions of free will and responsibility.",
+    "five": [
+      "Most brain processing happens unconsciously, and our conscious mind is only a small part of the team.",
+      "The brain builds a story of the world from partial information, and it fills in the gaps.",
+      "Decisions can be made before we feel we have chosen them.",
+      "Brain injuries and disorders can change personality and moral judgment.",
+      "Eagleman argues that understanding the brain should change how we think about responsibility."
+    ],
+    "works": [
+      [
+        "The Brain: The Story of You",
+        2015
+      ],
+      [
+        "Sum: Forty Tales from the Afterlives",
+        2009
+      ]
+    ],
+    "why": "It shows that the mind we trust is partly hidden, which challenges our confidence in our own choices.",
+    "tags": "#neuroscience #mind #perception",
+    "src": "https://penguinrandomhouse.com/books/44457/incognito-by-david-eagleman",
+    "srcName": "Penguin Random House"
+  },
+  {
+    "id": "phantoms-in-the-brain",
+    "c": "mind",
+    "title": "Phantoms in the Brain",
+    "author": "V. S. Ramachandran and Sandra Blakeslee",
+    "year": 1998,
+    "blurb": "Strange brain cases, from phantom limbs to synaesthesia, that reveal how we perceive ourselves.",
+    "synopsis": "Neuroscientist V. S. Ramachandran tells the stories of patients with unusual brain conditions. Phantom limbs, a split sense of self and seeing colour in numbers show how the brain constructs body image, perception and identity.",
+    "five": [
+      "Patients with amputated limbs can still feel them, and some can be helped by mirror therapy.",
+      "Damage to particular brain areas can split a person's sense of self in surprising ways.",
+      "Some people experience numbers or letters in colour, which shows how senses blend.",
+      "The brain constructs much of what we experience, rather than simply recording it.",
+      "Ramachandran argues that studying odd cases can reveal how the normal mind works."
+    ],
+    "works": [
+      [
+        "The Tell-Tale Brain",
+        2011
+      ]
+    ],
+    "why": "Its vivid cases turn abstract neuroscience into stories, which helps readers understand how their own minds are built.",
+    "tags": "#neuroscience #cases #perception",
+    "src": "https://4thestate.co.uk/?p=9422",
+    "srcName": "4th Estate (HarperCollins UK)"
+  },
+  {
+    "id": "anthropologist-on-mars",
+    "c": "mind",
+    "title": "An Anthropologist on Mars",
+    "author": "Oliver Sacks",
+    "year": 1995,
+    "blurb": "Seven stories of people whose brains change how they see the world, and themselves.",
+    "synopsis": "Oliver Sacks presents seven case studies of people with neurological conditions. Their experiences of autism, blindness restored, and a surgeon with Tourette's challenge what it means to be normal, and show how identity is tied to the brain.",
+    "five": [
+      "A man who regained sight in adulthood had to learn to see the world all over again.",
+      "A surgeon with Tourette's found his condition shaped his skill and his life.",
+      "Autistic people can see the world in ways that are rich and different.",
+      "Sacks writes with empathy, treating each person as a whole human being.",
+      "The stories suggest that identity is closely linked to how the brain perceives."
+    ],
+    "works": [
+      [
+        "Musicophilia",
+        2007
+      ],
+      [
+        "Hallucinations",
+        2012
+      ]
+    ],
+    "why": "It challenges what we call normal, and it helps readers see difference as part of human variety.",
+    "tags": "#neurology #identity #empathy",
+    "src": "https://www.oliversacks.com/oliver-sacks-books/an-anthropologist-on-mars/",
+    "srcName": "Oliver Sacks official site"
+  },
+  {
+    "id": "flow",
+    "c": "mind",
+    "title": "Flow: The Psychology of Optimal Experience",
+    "author": "Mihaly Csikszentmihalyi",
+    "year": 1990,
+    "blurb": "The state of total absorption, and how to build more of it into work and life.",
+    "synopsis": "Psychologist Mihaly Csikszentmihalyi studied people who are completely absorbed in what they do, such as surgeons, climbers and chess players. He describes flow as the feeling of meeting a challenge that matches one's skill, and explains how it contributes to a satisfying life.",
+    "five": [
+      "Flow happens when a challenge matches the skill we bring to it.",
+      "People report their best experiences during absorbing activities, not during idle time.",
+      "Clear goals and quick feedback make flow more likely.",
+      "Flow can be found in work, hobbies and relationships.",
+      "Csikszentmihalyi argues that building flow into daily life is a path to well-being."
+    ],
+    "works": [
+      [
+        "Creativity: Flow and the Psychology of Discovery and Invention",
+        1996
+      ]
+    ],
+    "why": "It turns the question of what makes life satisfying into careful research rather than advice.",
+    "tags": "#psychology #happiness #focus",
+    "src": "https://www.penguin.co.uk/books/346351/flow/9781846046957",
+    "srcName": "Penguin UK"
+  },
+  {
+    "id": "curious-incident",
+    "c": "funny",
+    "title": "The Curious Incident of the Dog in the Night-Time",
+    "author": "Mark Haddon",
+    "year": 2003,
+    "blurb": "A teenager who solves a neighbour's mystery, and learns a lot about kindness along the way.",
+    "synopsis": "Christopher Boone, a fifteen-year-old with autism, finds his neighbour's dog dead and decides to investigate. Narrated in his own logical voice, the story is funny and touching, and shows how honesty, loyalty and courage can matter more than social rules.",
+    "five": [
+      "Christopher is precise, literal and very funny, and he hates being touched.",
+      "He sets out to solve the death of Wellington, the neighbour's dog, like a detective.",
+      "The investigation uncovers painful secrets in his family and in the neighbourhood.",
+      "Christopher's journey takes him to London, which is far beyond what he has ever done alone.",
+      "The moral is about honesty, loyalty and the courage to face hard truths."
+    ],
+    "works": [
+      [
+        "The Red House",
+        2004
+      ]
+    ],
+    "why": "It is funny without mocking, and it teaches empathy by letting the reader see the world from a different mind.",
+    "tags": "#humour #empathy #mystery",
+    "src": "https://www.penguin.co.uk/books/324869/the-curious-incident-of-the-dog-in-the-night-time-by-mark-haddon/9781782953463",
+    "srcName": "Penguin UK"
+  },
+  {
+    "id": "holes",
+    "c": "funny",
+    "title": "Holes",
+    "author": "Louis Sachar",
+    "year": 1998,
+    "blurb": "A boy wrongly sent to a desert camp to dig holes, and the old family curse that links him to the place.",
+    "synopsis": "Stanley Yelnats is sent to Camp Green Lake for a crime he did not commit. Each day the boys dig holes in the dry desert, supposedly to build character. Stanley discovers why, through a family curse, a friendship and an old mystery that reaches back over a century.",
+    "five": [
+      "Stanley is innocent, but he is sent to a camp where the warden has her own reasons for digging.",
+      "The boys dig a hole every day, and the digging hides a deeper search.",
+      "Stanley's friendship with Zero, a boy who cannot read well, grows into loyalty.",
+      "The story moves between present-day camp life and a tale from over a century ago.",
+      "The moral is that fate can be changed by friendship, courage and telling the truth."
+    ],
+    "works": [],
+    "why": "It mixes humour and mystery with a moral about friendship and fairness, which suits a story for all ages.",
+    "tags": "#humour #friendship #mystery",
+    "src": "https://us.macmillan.com/books/9780374312640/holes",
+    "srcName": "Macmillan (Farrar, Straus and Giroux)"
+  }
 ]

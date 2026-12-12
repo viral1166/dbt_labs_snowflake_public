@@ -1,1 +1,230 @@
-[]
+[
+  {
+    "id": "starry-night",
+    "c": "art",
+    "title": "Van Gogh’s Starry Night, painted from a window",
+    "short": "Starry Night",
+    "meta": "5 min read",
+    "tags": "#vangogh #postimpressionism #mental-health",
+    "blurb": "A view from an asylum window became one of the most famous paintings in the world.",
+    "synopsis": "In June 1889 Vincent van Gogh painted The Starry Night while staying at the Saint-Paul-de-Mausole asylum near Saint-Rémy. Its swirling sky came from memory and emotion as much as from what he could see.",
+    "why": "An art story about how a painter's inner life can shape what he sees, and how an inward view can reach millions.",
+    "body": [
+      "In June 1889 Vincent van Gogh was staying at the Saint-Paul-de-Mausole asylum near Saint-Rémy, in southern France, where he had checked himself in after a breakdown. From his window he painted the view of the countryside before sunrise.",
+      "The painting is not a simple record. MoMA's learning pages note that the village is not a view he could have seen from his window, and that its steeple looks more like those of his native Holland than of France. The swirling sky is closer to what he had seen in astronomical images of nebulae than to a real night sky.",
+      "The cypress in the foreground is often read as a bridge between earth and sky, between life and death. Van Gogh painted the scene from memory, imagination and feeling, which is one reason it looks so unlike a camera's view.",
+      "The painting went on to shape the Expressionists who followed. It shows that an artist can make something intensely personal, and that people everywhere can recognise it."
+    ],
+    "src": "https://www.moma.org/learn/moma_learning/vincent-van-gogh-the-starry-night-1889/",
+    "srcName": "MoMA Learning"
+  },
+  {
+    "id": "kahlo-self-portraits",
+    "c": "art",
+    "title": "Frida Kahlo painted herself, again and again",
+    "short": "Kahlo’s self-portraits",
+    "meta": "5 min read",
+    "tags": "#fridakahlo #selfportrait #mexico",
+    "blurb": "Why one painter made herself her favourite subject.",
+    "synopsis": "Frida Kahlo painted dozens of self-portraits, and they make up a large share of her small body of work. Through them she tells the story of her injuries, her marriage to Diego Rivera and her Mexican identity.",
+    "why": "An art story about making art out of pain and identity, and about a woman who refused to be looked at only as someone else's wife.",
+    "body": [
+      "Frida Kahlo was injured in a bus accident as a teenager and spent much of her life in pain. She began painting while bedridden, and her self-portraits became her central subject.",
+      "Smarthistory notes that more than a third of the easel paintings she made are self-portraits. In them she presents her own face and body with frankness, often showing her injuries, her unusual eyebrows and the traditional Mexican dress she wore.",
+      "The Two Fridas, painted in 1939, is linked to her divorce from the painter Diego Rivera, and to her mixed heritage. Kahlo said she painted self-portraits because she was so often alone, and because she was the person she knew best.",
+      "Her work is now recognised as a bold claim about identity, beauty and the body, and it still challenges viewers who expect a painter to be quiet about her own life."
+    ],
+    "src": "https://smarthistory.org/frida-kahlo-introduction",
+    "srcName": "Smarthistory"
+  },
+  {
+    "id": "great-wave",
+    "c": "art",
+    "title": "The Great Wave: the colour behind a Japanese icon",
+    "short": "The Great Wave",
+    "meta": "5 min read",
+    "tags": "#hokusai #ukiyoe #prussianblue",
+    "blurb": "Science has shown how a print made in 1831 gets its famous blue.",
+    "synopsis": "Hokusai’s print The Great Wave off Kanagawa was made in the early 1830s as part of Thirty-six Views of Mount Fuji. Modern scientific study of its colour and printing shows how the woodcutters and printers worked together to create its depth.",
+    "why": "An art story about how a famous image was a team effort, and how careful study can reveal the craft behind it.",
+    "body": [
+      "Katsushika Hokusai made The Great Wave off Kanagawa as part of a series of prints of Mount Fuji. The series was advertised around the New Year of 1831, when the new pigment Prussian blue was becoming available in Japan.",
+      "The Met’s essay on the print reports that scientists found the printers did not simply replace the traditional indigo with Prussian blue. Instead they mixed the two, and layered the colours, to make a blue that was deep and bright. A 3-D scan also showed how areas printed more times sit at different heights, which adds depth to the wave.",
+      "Hokusai designed the image, but woodcutters and printers carried it out, and most of their names are lost. The Met notes that Hokusai is the only one of the contributors whose name is known.",
+      "The print is now one of the most recognised images in the world. Its story shows that an icon can be the result of collaboration, chemistry and careful printing."
+    ],
+    "src": "https://www.metmuseum.org/essays/hokusai-great-wave",
+    "srcName": "The Met (essay)"
+  },
+  {
+    "id": "pearl-earring",
+    "c": "art",
+    "title": "Vermeer’s Girl with a Pearl Earring is not a portrait",
+    "short": "The Girl with a Pearl Earring",
+    "meta": "5 min read",
+    "tags": "#vermeer #dutchart #tronie",
+    "blurb": "A painting of an imagined figure, and what its recent study revealed.",
+    "synopsis": "Johannes Vermeer painted the Girl with a Pearl Earring around 1665. It is a tronie, a painting of an imagined figure rather than a portrait of a real person. A technical study between 2018 and 2020 revealed details, including eyelashes and eyebrows, that had faded over time.",
+    "why": "An art story about the difference between a face and a character, and about how science can reveal what time has hidden.",
+    "body": [
+      "Johannes Vermeer painted the Girl with a Pearl Earring around 1665, and it has hung in the Mauritshuis in The Hague since the museum received it as a bequest in 1903.",
+      "The Mauritshuis explains that it is a tronie, a study of an imagined figure, and not a portrait of a real sitter. The museum’s researchers concluded that the painting shows too few distinctive features to be a likeness.",
+      "Between 2018 and 2020 an international team studied the painting with modern methods. They found that the girl once had eyelashes and eyebrows that had faded over time.",
+      "The painting’s fame grew through reproductions, and it inspired Tracy Chevalier’s novel and the film that followed. It shows how a quiet study of light and expression can become a world-famous image."
+    ],
+    "src": "https://mauritshuis.nl/en/our-collection/stories/the-girl-our-most-famous-painting",
+    "srcName": "Mauritshuis"
+  },
+  {
+    "id": "mughal-painting",
+    "c": "art",
+    "title": "Mughal painting: the artists of the emperors",
+    "short": "Mughal painting",
+    "meta": "6 min read",
+    "tags": "#mughal #india #miniature",
+    "blurb": "How royal painting workshops in India blended Persian and Indian traditions.",
+    "synopsis": "Under the Mughal emperors, painting workshops produced illustrated books and portraits that mixed Persian, Indian and European elements. The Met’s essays trace how the style grew under Akbar and became more personal under Jahangir.",
+    "why": "An art story about patronage, collaboration and how one court’s style spread to others across India.",
+    "body": [
+      "The Mughal emperor Akbar was the first great patron of illustrated manuscripts in the Mughal court. The artists who worked for him included Persians, Indian Muslims and Hindus, and their collaboration helped create a distinctly Mughal style.",
+      "The Met’s essay on the period after 1600 describes how Jahangir valued the individual artist. Signed works show named masters, such as Bishan Das and Manohar, emerging as personalities in their own right.",
+      "The Met links the decline of the workshops partly to a reduction in the number of artists under later emperors. Many artists moved to regional courts in Rajasthan, Lucknow and Murshidabad, and brought their skills with them.",
+      "Mughal painting shows how royal patronage can shape art, and how artists can carry an inheritance from one court to another."
+    ],
+    "src": "https://www.metmuseum.org/essays/the-art-of-the-mughals-after-1600",
+    "srcName": "The Met (Heilbrunn Timeline)"
+  },
+  {
+    "id": "rothko-red",
+    "c": "art",
+    "title": "Rothko’s colour fields are meant to be stood before",
+    "short": "Rothko’s colour fields",
+    "meta": "5 min read",
+    "tags": "#rothko #colorfield #abstract",
+    "blurb": "Why a few rectangles of colour can ask so much of a viewer.",
+    "synopsis": "Mark Rothko made large paintings of soft-edged rectangles of colour from about 1949 to 1970. Tate’s essays on his work describe the Seagram murals and paintings such as Red on Maroon as objects of contemplation.",
+    "why": "An art story about slowing down, and about how an artist can aim at a feeling rather than a picture.",
+    "body": [
+      "Mark Rothko became known for paintings of large, soft-edged rectangles of colour. He worked in this way from around 1949 until 1970, and his canvases were often very large so that they filled the viewer’s field of vision.",
+      "Tate’s display of nine of the Seagram murals in one room is designed to encourage contemplation. Rothko himself saw the paintings as objects of meaning, rather than decoration.",
+      "Philip Shaw’s essay in Tate’s The Art of the Sublime looks at the simplicity of form and the dark colour scheme of works such as Red on Maroon, which Rothko completed in 1959.",
+      "Rothko’s work asks us to stand still and look for a long time. It shows that a painting can be about the experience of looking, not only about what it depicts."
+    ],
+    "src": "https://www.tate.org.uk/art/research/group/2030134?project=3",
+    "srcName": "Tate (The Art of the Sublime)"
+  },
+  {
+    "id": "kusama-dots",
+    "c": "art",
+    "title": "Yayoi Kusama and the polka dots from a childhood vision",
+    "short": "Kusama’s polka dots",
+    "meta": "4 min read",
+    "tags": "#kusama #pop #polkadots",
+    "blurb": "How a childhood hallucination became one of the most recognisable styles in contemporary art.",
+    "synopsis": "Yayoi Kusama says she began seeing fields of dots as a child, and she has spent her career painting and building them. Her polka dots, which she calls infinity nets, turn a personal vision into an immersive experience.",
+    "why": "An art story about turning a private fear into a public language, and about how an artist can make difficulty visible.",
+    "body": [
+      "Tate’s page for children recounts that Kusama, as a little girl, had a vision of flowers in a field that seemed to speak to her. Sotheby’s also notes that she linked her polka dots to a hallucination she had as a child.",
+      "Kusama has described her art as a survival mechanism. Many of her works cover surfaces, objects and rooms with repeated dots, which she calls infinity nets.",
+      "Her later work includes large installations, where the viewer is surrounded by dots and mirrors. She also founded a self-styled church and called herself the High Priestess of Polka Dots, according to Smithsonian magazine.",
+      "Kusama’s work shows how an artist can take a private experience and make it something the whole world can enter."
+    ],
+    "src": "https://www.tate.org.uk/kids/artists/who-yayoi-kusama",
+    "srcName": "Tate Kids"
+  },
+  {
+    "id": "klimt-kiss",
+    "c": "art",
+    "title": "Klimt’s The Kiss and its gold",
+    "short": "The Kiss",
+    "meta": "5 min read",
+    "tags": "#klimt #vienna #secession",
+    "blurb": "A Vienna painting that brought gold leaf into the modern age.",
+    "synopsis": "Gustav Klimt began The Kiss around 1907 and first showed it in Vienna in 1908. The painting, held at the Belvedere, combines oil with gold leaf and draws on Klimt’s visits to medieval mosaics in Ravenna.",
+    "why": "An art story about how an artist can borrow from the past to make something new, and about the power of a single image.",
+    "body": [
+      "Gustav Klimt probably began The Kiss around 1907. The Belvedere notes that the earlier version of the painting had shorter legs for the couple, and a more elaborate flower meadow.",
+      "The painting was first shown in 1908 at the Kunstschau exhibition in Vienna. The Imperial and Royal Department for Culture and Education bought it, which was a notable acquisition of one of Klimt’s works.",
+      "Klimt’s use of gold leaf may have been inspired by his trips to Venice and Ravenna in 1903, where he saw medieval gold mosaics. The Belvedere says his father, a gold engraver, may have sparked his interest, though this can only be speculated.",
+      "The two figures are often debated, and Klimt himself made no statement about who they were. That openness is part of why the painting has remained so popular."
+    ],
+    "src": "https://artsandculture.google.com/story/zQURmESPplFKJQ",
+    "srcName": "Belvedere (Google Arts & Culture)"
+  },
+  {
+    "id": "madhubani",
+    "c": "art",
+    "title": "Madhubani painting: art on the walls of Mithila",
+    "short": "Madhubani painting",
+    "meta": "5 min read",
+    "tags": "#madhubani #mithila #india",
+    "blurb": "The women’s wall paintings of Bihar, which moved to paper only in recent decades.",
+    "synopsis": "Madhubani, or Mithila, painting comes from the Mithila region of Bihar. It was made by women on the walls and floors of their homes, and it moved to paper in the second half of the twentieth century.",
+    "why": "An art story about women’s craft, about what is lost when an art is made for a season, and what is gained when it travels.",
+    "body": [
+      "Madhubani painting is traditionally made by women in the Mithila region of Bihar. They painted devotional images on the walls and floors of their homes, knowing that monsoon rains or a fresh coat would erase them.",
+      "The art was first documented by the British colonial officer William Archer, who saw the paintings after an earthquake in 1934. Sources differ on how old the tradition is, and the dating remains approximate.",
+      "It was only in the second half of the twentieth century that the art moved to paper and into the global market. Today it is handed down from mother to daughter, and it is popular in Japan, Germany, France and the United States.",
+      "Madhubani shows how a folk art can keep its roots while changing its form."
+    ],
+    "src": "https://worldhistory.org/article/1527",
+    "srcName": "World History Encyclopedia"
+  },
+  {
+    "id": "guernica",
+    "c": "art",
+    "title": "Guernica: Picasso’s answer to a bombing",
+    "short": "Guernica",
+    "meta": "6 min read",
+    "tags": "#picasso #guernica #antiwar",
+    "blurb": "The mural the Spanish Republic commissioned, painted after the bombing of a Basque town.",
+    "synopsis": "In 1937 the Spanish Republican government commissioned Pablo Picasso to paint a mural for its pavilion at the Paris World’s Fair. He responded to the bombing of the Basque town of Guernica, and the painting is now in the Reina Sofía in Madrid.",
+    "why": "An art story about how an artist answers a news event, and how a painting can become a lasting statement against war.",
+    "body": [
+      "In January 1937 the Spanish Republican government commissioned Picasso to create a large mural for its pavilion at the Paris World’s Fair. He was living in Paris at the time.",
+      "The painting responds to the bombing of Guernica on 26 April 1937. The Reina Sofía notes that German warplanes of the Condor Legion bombed the town for about two hours.",
+      "Picasso’s companion, the photographer Dora Maar, documented the progress of the painting, which makes it one of the best recorded works of its time. Picasso finished it in June 1937.",
+      "The painting is now in the Reina Sofía in Madrid, and it is still regarded by many critics as one of the most powerful anti-war paintings ever made."
+    ],
+    "src": "https://museoreinasofia.es/en/collections/artwork/guernica-0",
+    "srcName": "Museo Reina Sofía"
+  },
+  {
+    "id": "warli",
+    "c": "art",
+    "title": "Warli painting: village life in white lines",
+    "short": "Warli painting",
+    "meta": "4 min read",
+    "tags": "#warli #maharashtra #tribalart",
+    "blurb": "A tribal art of simple white lines, and a modern revival led by one family.",
+    "synopsis": "Warli painting is made by the Warli people of the North Sahyadri Range in Maharashtra. It uses simple white shapes on a dark background to show village life, nature and ritual.",
+    "why": "An art story about how a tradition with ancient roots can be revived by one artist’s choice to paint for art rather than ritual.",
+    "body": [
+      "Warli painting comes from the Warli people of the North Sahyadri Range in Maharashtra. It is made with simple white lines and geometric shapes on a dark background, often showing village life, farming and dance.",
+      "Sources disagree on its age. Some date the style to the 10th century, while others suggest its roots go back thousands of years. Its history was not widely documented until recently.",
+      "In the 1970s Jivya Soma Mashe and his son Balu Mashe began to paint for artistic reasons, rather than only for ritual, according to Exotic India. Jivya Mashe later received the Padma Shri, India’s civilian honour.",
+      "Warli art shows how a tradition can move from village walls to gallery walls without losing its character."
+    ],
+    "src": "https://incredibleindia.gov.in/en/maharashtra/the-enduring-tribal-artistry-of-maharashtra-warli-paintings",
+    "srcName": "Incredible India (Ministry of Tourism)"
+  },
+  {
+    "id": "basquiat-notebooks",
+    "c": "art",
+    "title": "Basquiat’s notebooks: poetry before the paintings",
+    "short": "Basquiat’s notebooks",
+    "meta": "5 min read",
+    "tags": "#basquiat #neoexpressionism #notebooks",
+    "blurb": "The Brooklyn Museum’s notebook show, and why the words matter as much as the images.",
+    "synopsis": "Jean-Michel Basquiat began as a graffiti writer in New York and filled notebooks with poetry, sketches and observations. The Brooklyn Museum’s show The Unknown Notebooks presented those pages as a key to his work.",
+    "why": "An art story about how a painter’s private writing can explain his public images, and why art begins before the canvas.",
+    "body": [
+      "Jean-Michel Basquiat began his career as a graffiti writer in New York as a teenager. He later made paintings that combine words, symbols and figures in a raw, energetic way.",
+      "The Brooklyn Museum’s show Basquiat: The Unknown Notebooks, curated by Dieter Buchhart, presented pages of poetry, sketches and personal observations. The museum notes that Basquiat was a Junior Member of the museum as a child.",
+      "The notebooks show that his paintings grew from words as much as from images. Reading them is a way to see how he thought about race, history and the body.",
+      "Basquiat’s work is a reminder that a painting can have a private life before it reaches the public."
+    ],
+    "src": "https://brooklynmuseum.org/exhibitions/basquiat_notebooks",
+    "srcName": "Brooklyn Museum"
+  }
+]
