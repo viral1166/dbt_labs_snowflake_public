@@ -1430,5 +1430,89 @@
     "tags": "#fable #friendship #wisdom",
     "src": "https://www.penguin.co.uk/books/57300/the-little-prince-by-saint-exupery-antoine-de/9780141185620",
     "srcName": "Penguin UK"
+  },
+  {
+    "id": "green-eggs-and-ham",
+    "c": "funny",
+    "title": "Green Eggs and Ham",
+    "author": "Dr. Seuss",
+    "year": 1960,
+    "blurb": "A stubborn creature refuses green eggs and ham, until he tries them and finds out what he has been missing.",
+    "synopsis": "Sam-I-Am keeps offering green eggs and ham to a grumpy friend in many places and in many ways. The friend refuses every time, until a surprise changes his mind.",
+    "five": [
+      "Sam-I-Am offers green eggs and ham to a friend who says he will not try them.",
+      "The friend refuses in a house, a car, a train and in the rain.",
+      "Each refusal is funnier than the last, using only a small set of words.",
+      "At last the friend tries the green eggs and ham, and he likes them.",
+      "The moral is that you should try new things before you decide you do not like them."
+    ],
+    "works": [],
+    "why": "A funny, bouncy rhyme that teaches children to be open to new things.",
+    "tags": "#humour #picturebook #openness",
+    "src": "https://www.penguinrandomhouse.com/books/43017/green-eggs-and-ham-by-dr-seuss/9780739339336/",
+    "srcName": "Penguin Random House (Beginner Books)"
+  },
+  {
+    "id": "where-the-wild-things-are",
+    "c": "funny",
+    "title": "Where the Wild Things Are",
+    "author": "Maurice Sendak",
+    "year": 1963,
+    "blurb": "A boy sent to bed in a wolf suit sails to a land of wild monsters, and learns that he can go home.",
+    "synopsis": "Max is sent to his room without supper after playing mischief in a wolf suit. His bedroom becomes a forest and then an ocean, and he sails to the land where the Wild Things live.",
+    "five": [
+      "Max is sent to bed without supper after causing trouble at home.",
+      "His room turns into a forest, and he sails across an ocean to a land of monsters.",
+      "Max becomes their king, and they have a wild rumpus together.",
+      "He grows lonely for home and smells his supper, so he sails back.",
+      "The lesson is that home is where you are loved, even when you feel wild."
+    ],
+    "works": [],
+    "why": "A short, bold picture book about anger, imagination and coming home.",
+    "tags": "#imagination #picturebook #family",
+    "src": "https://www.penguin.co.uk/books/100/1000793/where-the-wild-things-are/9780370007724.html",
+    "srcName": "Penguin UK"
+  },
+  {
+    "id": "grinch-stole-christmas",
+    "c": "funny",
+    "title": "How the Grinch Stole Christmas!",
+    "author": "Dr. Seuss",
+    "year": 1957,
+    "blurb": "A grumpy creature who hates Christmas steals the holiday from the Whos of Whoville, and discovers its heart.",
+    "synopsis": "The Grinch lives on a mountain above Whoville and hates the holiday noise. He plans to steal every present and decoration, but on Christmas morning the Whos sing anyway.",
+    "five": [
+      "The Grinch hates Christmas and lives high above the cheerful town of Whoville.",
+      "He plans a heist to steal every present, tree and decoration.",
+      "On Christmas morning the Whos gather and sing, even without their presents.",
+      "The Grinch's heart grows three sizes, and he joins the feast.",
+      "The moral is that Christmas is about kindness and togetherness, not things."
+    ],
+    "works": [],
+    "why": "A funny, warm story whose moral about kindness has lasted for generations.",
+    "tags": "#humour #christmas #kindness",
+    "src": "https://www.penguinrandomhouse.com/books/43047/how-the-grinch-stole-christmas-by-dr-seuss/hardcover/",
+    "srcName": "Penguin Random House (Random House)"
+  },
+  {
+    "id": "brain-on-fire",
+    "c": "mind",
+    "title": "Brain on Fire",
+    "author": "Susannah Cahalan",
+    "year": 2012,
+    "blurb": "A young reporter's memoir of a rare brain illness that left her unable to recognise herself, and her recovery.",
+    "synopsis": "Susannah Cahalan, a New York Post reporter, develops a rare form of encephalitis that causes paranoia, seizures and memory loss. The memoir follows her hospital stay and her long road back.",
+    "five": [
+      "Susannah becomes confused, paranoid and unable to speak, with no clear cause.",
+      "Doctors struggle to diagnose the illness, and her family stays close.",
+      "Her memories of the month are patchy, so she rebuilds them through notes and interviews.",
+      "The book explains how the brain can be attacked by the immune system.",
+      "The lesson is that the mind is fragile, and recovery takes patience and support."
+    ],
+    "works": [],
+    "why": "A gripping, honest account of illness and identity that shows the brain from the inside.",
+    "tags": "#neuroscience #memoir #resilience",
+    "src": "https://www.simonandschuster.ca/books/9781451621396",
+    "srcName": "Simon & Schuster Canada (Free Press)"
   }
 ]

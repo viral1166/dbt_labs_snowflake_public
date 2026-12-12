@@ -891,5 +891,81 @@
     ],
     "src": "https://bluepoles.nga.gov.au/artwork/blue-poles/",
     "srcName": "National Gallery of Australia"
+  },
+  {
+    "id": "van-gogh-sunflowers",
+    "c": "art",
+    "title": "Van Gogh’s Sunflowers: yellow in a vase",
+    "short": "Sunflowers",
+    "meta": "4 min read",
+    "tags": "#vangogh #still-life #yellow",
+    "blurb": "A vase of sunflowers, painted in thick yellow paint, that became one of the most loved still lifes.",
+    "synopsis": "Vincent van Gogh painted Sunflowers in 1888 in Arles, as a series of vases of flowers. The National Gallery in London bought its version in 1924, with help from the Courtauld Fund.",
+    "why": "A story about how a simple bunch of flowers can express a painter's love of colour and light.",
+    "body": [
+      "Vincent van Gogh painted Sunflowers in 1888 in Arles, and made several versions of the subject. The National Gallery in London explains its painting was sent to his brother Theo in 1889.",
+      "The gallery bought the picture in 1924, with help from the Courtauld Fund, which was set up to buy modern works. The painting came directly from the artist’s family.",
+      "Van Gogh painted the flowers in thick, bright yellows and shades of gold, which makes them seem to glow against a plain background.",
+      "Sunflowers shows how a simple subject can carry the full force of a painter’s feelings about colour."
+    ],
+    "src": "https://www.nationalgallery.org.uk/paintings/vincent-van-gogh-sunflowers",
+    "srcName": "National Gallery London"
+  },
+  {
+    "id": "manet-olympia",
+    "c": "art",
+    "title": "Manet’s Olympia: a woman who looks back",
+    "short": "Olympia",
+    "meta": "5 min read",
+    "tags": "#manet #nude #scandal",
+    "blurb": "A reclining nude who looks straight at the viewer, and a painting that shocked the Paris Salon.",
+    "synopsis": "Édouard Manet painted Olympia in 1863. It shows a reclining nude who looks directly at the viewer, and it was attacked at the 1865 Salon. The Musée d’Orsay in Paris holds it now.",
+    "why": "A story about how a painting that shocked its first audience became a landmark of modern art.",
+    "body": [
+      "Édouard Manet painted Olympia in 1863. It is oil on canvas, about 130 by 190 centimetres, showing a reclining nude with a black servant and a cat.",
+      "Critics attacked the painting at the 1865 Salon, because it broke with the classical nude. Émile Zola defended Manet’s honesty in it.",
+      "The French state acquired the painting in 1890, after a public subscription organised by Claude Monet. It now hangs at the Musée d’Orsay in Paris.",
+      "Olympia shows how a painter can use a familiar subject to challenge the way the world looks at women."
+    ],
+    "src": "https://artsandculture.google.com/asset/olympia/ywFEI4rxgCSO1Q",
+    "srcName": "Google Arts & Culture (Musée d’Orsay)"
+  },
+  {
+    "id": "monet-impression-sunrise",
+    "c": "art",
+    "title": "Monet’s Impression, Sunrise: the port that named a movement",
+    "short": "Impression, Sunrise",
+    "meta": "4 min read",
+    "tags": "#monet #impressionism #havre",
+    "blurb": "A misty harbour at dawn, and a sketch that gave a whole movement its name.",
+    "synopsis": "Claude Monet painted Impression, Sunrise in 1872, showing the port of Le Havre at dawn. The painting is credited with inspiring the name of the Impressionist movement, and it is held by the Musée Marmottan Monet in Paris.",
+    "why": "A story about a quick look at a harbour that changed how art was seen.",
+    "body": [
+      "Claude Monet painted Impression, Sunrise in 1872. It shows the port of Le Havre, his home town, at dawn, with boats and mist over the water.",
+      "The painting is credited with giving the Impressionist movement its name, after a critic mocked it as a mere impression.",
+      "The painting was stolen from the Musée Marmottan Monet in 1985, and it was recovered and returned in 1990.",
+      "Impression, Sunrise shows how a quick glance at light and water can change the way a whole generation paints."
+    ],
+    "src": "https://marmottan.fr/en/notice/4014",
+    "srcName": "Musée Marmottan Monet"
+  },
+  {
+    "id": "lady-with-an-ermine",
+    "c": "art",
+    "title": "Leonardo’s Lady with an Ermine: a secret smile",
+    "short": "Lady with an Ermine",
+    "meta": "4 min read",
+    "tags": "#leonardo #portrait #renaissance",
+    "blurb": "A young woman holds a white ermine, turning her head in a pose that Leonardo made famous.",
+    "synopsis": "Leonardo da Vinci painted Lady with an Ermine around 1489–91, a portrait of a young woman with a white ermine. It now hangs in the Czartoryski Museum in Kraków, Poland.",
+    "why": "A story about a portrait that survived war and theft, and still holds its quiet mystery.",
+    "body": [
+      "Leonardo da Vinci painted Lady with an Ermine around 1489–91. It shows a young woman turning her head as she holds a white ermine.",
+      "Prince Adam Jerzy Czartoryski bought the painting in Italy around 1799–1800, and it became part of the Czartoryski collection in Poland.",
+      "During the Second World War the painting was looted by German forces. It was returned after the war, and the Czartoryski Museum reopened in 2019 with the portrait in a room of its own.",
+      "Lady with an Ermine shows how a single portrait can carry a whole history, and still keep its quiet smile."
+    ],
+    "src": "https://mnk.pl/en/collections/lady-with-an-ermine/",
+    "srcName": "National Museum in Kraków"
   }
 ]
