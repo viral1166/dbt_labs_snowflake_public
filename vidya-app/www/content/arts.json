@@ -1689,5 +1689,62 @@
     ],
     "src": "https://www.moma.org/collection/works/79487",
     "srcName": "MoMA"
+  },
+  {
+    "id": "degas-bellelli-family",
+    "c": "art",
+    "title": "Degas’s The Bellelli Family: a family divided in one room",
+    "short": "The Bellelli Family",
+    "meta": "5 min read",
+    "tags": "#degas #family #portrait",
+    "blurb": "A mother, father and two daughters stand in a room, each held apart by mood and space.",
+    "synopsis": "Edgar Degas painted The Bellelli Family in the late 1850s and 1860s. It shows his aunt, her husband Baron Gennaro Bellelli, and their two daughters. The Musée d'Orsay in Paris holds the painting, which measures 200 by 253 centimetres.",
+    "why": "A story about a family portrait that quietly shows the tensions inside it.",
+    "body": [
+      "Edgar Degas painted The Bellelli Family in the late 1850s and 1860s, a large portrait of his aunt, her husband and their two daughters.",
+      "The family members are placed apart from each other, and the tension in the room is part of the painting's power.",
+      "The Musée d'Orsay holds the painting, which measures about 200 by 253 centimetres.",
+      "Degas painted the family as a study of relationships, showing emotion through space, posture and gaze."
+    ],
+    "src": "https://www.musee-orsay.fr/fr/oeuvres/9998",
+    "srcName": "Musée d’Orsay"
+  },
+  {
+    "id": "schiele-raised-bare-shoulder",
+    "c": "art",
+    "title": "Schiele’s Self-Portrait with Raised Bare Shoulder: a small, intense face",
+    "short": "Raised Bare Shoulder",
+    "meta": "4 min read",
+    "tags": "#schiele #expressionism #selfportrait",
+    "blurb": "A young painter stares out from a small panel, his face and shoulder pushed close to the edge of the frame.",
+    "synopsis": "Egon Schiele painted Self-Portrait with Raised Bare Shoulder in 1912. The small oil on wood panel is held by the Leopold Museum in Vienna. Its tight cropping and direct stare make it one of his most striking self-portraits.",
+    "why": "A story about a young painter who used his own body as a tool for raw honesty.",
+    "body": [
+      "Egon Schiele painted Self-Portrait with Raised Bare Shoulder in 1912, a small work of about 42 by 34 centimetres.",
+      "The figure seems to push up from the bottom edge of the panel, and the head and hair are cut off by the top and right edges.",
+      "The Leopold Museum in Vienna holds the painting, which was given to the museum's foundation in 1994.",
+      "Schiele made many small, intense self-portraits, which used the body to express feeling rather than to flatter."
+    ],
+    "src": "https://onlinecollection.leopoldmuseum.org/en/object/652-self-portrait-with-raised-bare-shoulder",
+    "srcName": "Leopold Museum"
+  },
+  {
+    "id": "vuillard-public-gardens",
+    "c": "art",
+    "title": "Vuillard’s Public Gardens: children at play in a Paris park",
+    "short": "Public Gardens",
+    "meta": "4 min read",
+    "tags": "#vuillard #nabis #decorative",
+    "blurb": "Children, nannies and gardens fill a set of tall panels, painted with soft colour and pattern.",
+    "synopsis": "Édouard Vuillard painted the Public Gardens panels in 1894 for Alexandre Natanson's Paris mansion. The nine panels were later separated, and five are now at the Musée d'Orsay in Paris. The scenes show children and adults in Paris parks.",
+    "why": "A story about art made to live inside a home, and how its pieces were scattered.",
+    "body": [
+      "Édouard Vuillard painted the Public Gardens panels in 1894, commissioned by Alexandre Natanson for his mansion in Paris.",
+      "The nine panels were designed as a single decorative set, showing people in Paris parks.",
+      "The set was broken up after a sale in 1929, and the panels went to different institutions and owners.",
+      "The Musée d'Orsay now holds five of the panels, displayed together around a corner of the room as planned."
+    ],
+    "src": "https://www.musee-orsay.fr/fr/oeuvres/8284",
+    "srcName": "Musée d’Orsay"
   }
 ]

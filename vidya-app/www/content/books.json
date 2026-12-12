@@ -2346,5 +2346,35 @@
     "tags": "#funny #courage #picturebook",
     "src": "https://www.panmacmillan.com/authors/julia-donaldson/the-snail-and-the-whale/9781509812523",
     "srcName": "Pan Macmillan"
+  },
+  {
+    "id": "tiger-who-came-to-tea",
+    "c": "funny",
+    "title": "The Tiger Who Came to Tea",
+    "author": "Judith Kerr",
+    "year": 1968,
+    "blurb": "A tiger knocks at the door at teatime, and drinks, eats and drinks everything in the house.",
+    "synopsis": "Sophie and her mother are about to have tea when a tiger knocks on the door. He is polite, hungry and very thirsty, and he eats and drinks his way through the whole kitchen. The funny, gentle story shows how an ordinary day can change in an instant.",
+    "five": [
+      "Sophie and her mother are getting ready for tea when the doorbell rings.",
+      "A large, polite tiger has come to call, and he is very hungry.",
+      "He eats all the food and drinks all the water in the house.",
+      "When Sophie's father comes home, the family must start all over again.",
+      "The story is funny and warm, a good reminder that unexpected visitors can bring fun."
+    ],
+    "works": [
+      [
+        "Mog the Forgetful Cat",
+        "1970"
+      ],
+      [
+        "When Hitler Stole Pink Rabbit",
+        "1971"
+      ]
+    ],
+    "why": "A short, funny picture book that makes ordinary life feel like an adventure.",
+    "tags": "#funny #picturebook #family",
+    "src": "https://collins.co.uk/products/9780007215997",
+    "srcName": "HarperCollins Children's Books (UK)"
   }
 ]
