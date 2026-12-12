@@ -682,5 +682,119 @@
     ],
     "src": "https://www.nga.gov/artworks/1236-woman-holding-balance",
     "srcName": "National Gallery of Art"
+  },
+  {
+    "id": "matisse-dance",
+    "c": "art",
+    "title": "Matisse’s Dance (I): a study for a larger dance",
+    "short": "Dance (I)",
+    "meta": "4 min read",
+    "tags": "#matisse #fauvism #dance",
+    "blurb": "Five bodies circling in a bright, bare world, and the study that led to a famous commission.",
+    "synopsis": "Henri Matisse painted Dance (I) in 1909 as a study for a commission from the Russian collector Sergei Shchukin. The final panels, Dance and Music, are now in the Hermitage in St. Petersburg.",
+    "why": "A story about how an artist makes a bold study that leads to a monumental work.",
+    "body": [
+      "Henri Matisse painted Dance (I) in Paris in 1909. It is an oil on canvas, one of the large studies he made for a commission from the Russian collector Sergei Shchukin.",
+      "MoMA’s collection page records the painting’s history, including its path through the Pierre Matisse Gallery to Nelson A. Rockefeller in 1963.",
+      "The final work and its pendant, Music, were completed in 1910 and are now in the Hermitage Museum in St. Petersburg.",
+      "The painting shows how a study can be as powerful as the finished work, with its simple colours and circling figures."
+    ],
+    "src": "https://www.moma.org/collection/works/79124",
+    "srcName": "MoMA"
+  },
+  {
+    "id": "rodin-thinker",
+    "c": "art",
+    "title": "Rodin’s The Thinker: a figure who sits and thinks",
+    "short": "The Thinker",
+    "meta": "4 min read",
+    "tags": "#rodin #sculpture #thought",
+    "blurb": "A seated figure, chin on hand, who became the world's symbol of thinking.",
+    "synopsis": "Auguste Rodin's The Thinker began as part of The Gates of Hell. The Musée Rodin in Paris holds a bronze cast, and the figure has become a symbol of thought across the world.",
+    "why": "A story about a sculpture that began as a small part of a larger work and became a symbol of the human mind.",
+    "body": [
+      "Auguste Rodin's The Thinker began as a figure in his large work The Gates of Hell, based on Dante's Divine Comedy.",
+      "The Musée Rodin in Paris records its garden cast as a gift to the City of Paris, which was installed outside the Panthéon in 1906. Many casts of the figure now stand in museums around the world.",
+      "The figure's pose, with chin on hand and body tense, has become a universal image of deep thought.",
+      "The Thinker shows how a sculpture can turn a single moment of thought into an image for all people."
+    ],
+    "src": "https://www.musee-rodin.fr/en/musee/collections/oeuvres/penseur-meudon",
+    "srcName": "Musée Rodin"
+  },
+  {
+    "id": "hockney-bigger-splash",
+    "c": "art",
+    "title": "Hockney’s A Bigger Splash: the silent splash",
+    "short": "A Bigger Splash",
+    "meta": "4 min read",
+    "tags": "#hockney #pop #california",
+    "blurb": "A diving board, a white splash and an empty pool, painted in the calm of Los Angeles.",
+    "synopsis": "David Hockney painted A Bigger Splash in 1967, after a trip to California. The painting shows a modern house, a diving board and a splash in an empty swimming pool, with no one in sight.",
+    "why": "A story about a quiet, still moment that asks what has just happened.",
+    "body": [
+      "David Hockney painted A Bigger Splash in 1967. It is acrylic on cotton duck canvas, a medium that was relatively new at the time.",
+      "Tate’s explainer notes that Hockney spent about two weeks on the splash, working from a photograph and using small brushes.",
+      "The painting shows a modern house, a diving board and a white splash in an empty pool. The person who made the splash is not shown.",
+      "A Bigger Splash shows how a painting can hold a moment of action and silence in the same frame."
+    ],
+    "src": "https://www.tate.org.uk/art/artworks/hockney-a-bigger-splash-t03254/understanding-david-hockneys-bigger-splash",
+    "srcName": "Tate"
+  },
+  {
+    "id": "arnolfini-portrait",
+    "c": "art",
+    "title": "Van Eyck’s Arnolfini Portrait: a signature on the wall",
+    "short": "The Arnolfini Portrait",
+    "meta": "5 min read",
+    "tags": "#vaneyck #flemish #oilpaint",
+    "blurb": "A couple in a room with a mirror, a dog and a signature that says the painter was there.",
+    "synopsis": "Jan van Eyck painted the Arnolfini Portrait in 1434. It shows a merchant and his wife in a room, and the inscription above the mirror reads Johannes de eyck fuit hic, “Jan van Eyck was here”.",
+    "why": "A story about how a painting can invite close reading and still hold secrets.",
+    "body": [
+      "Jan van Eyck painted the Arnolfini Portrait in 1434. The National Gallery in London describes it as probably showing Giovanni di Nicolao Arnolfini, an Italian merchant in Bruges, and his wife.",
+      "The painting is oil on oak, and the gallery notes it was one of the earliest in Western Europe to show the realism of oil paint in people and objects.",
+      "The inscription above the mirror says in Latin, “Johannes de eyck fuit hic”, which the gallery translates as “Jan van Eyck has been here”.",
+      "The Arnolfini Portrait shows how a small room can hold a whole world of detail, and a painter's signature can be part of the story."
+    ],
+    "src": "https://www.nationalgallery.org.uk/paintings/jan-van-eyck-the-arnolfini-portrait",
+    "srcName": "National Gallery London"
+  },
+  {
+    "id": "rain-steam-speed",
+    "c": "art",
+    "title": "Turner’s Rain, Steam and Speed: a train in the storm",
+    "short": "Rain, Steam and Speed",
+    "meta": "4 min read",
+    "tags": "#turner #romantic #railway",
+    "blurb": "A steam engine rushes across a bridge through rain, a painting of modern speed made with wild light.",
+    "synopsis": "J. M. W. Turner painted Rain, Steam and Speed in 1844. It shows a steam train crossing the Maidenhead Railway Bridge through rain, and it is one of the first great images of the railway age.",
+    "why": "A story about how an artist finds beauty in a machine and in the storm that surrounds it.",
+    "body": [
+      "J. M. W. Turner painted Rain, Steam and Speed – The Great Western Railway in 1844. It shows a steam engine crossing the Maidenhead Railway Bridge in the rain.",
+      "The National Gallery explains that the painting came to the gallery through the Turner Bequest in 1856.",
+      "A gallery essay argues that Turner did not reject modern life. He often painted new forms of transport, and he saw both the train and the bridge as worthy subjects.",
+      "The painting shows how a storm and a machine can be seen together, as a single rush of light and speed."
+    ],
+    "src": "https://www.nationalgallery.org.uk/paintings/joseph-mallord-william-turner-rain-steam-and-speed-the-great-western-railway",
+    "srcName": "National Gallery London"
+  },
+  {
+    "id": "birth-of-venus",
+    "c": "art",
+    "title": "Botticelli’s The Birth of Venus: a goddess on a shell",
+    "short": "The Birth of Venus",
+    "meta": "5 min read",
+    "tags": "#botticelli #renaissance #mythology",
+    "blurb": "A goddess arrives on a scallop shell, carried by the wind, in one of the most famous images of the Renaissance.",
+    "synopsis": "Sandro Botticelli painted The Birth of Venus around 1483–85, showing the goddess arriving on the shore of Cyprus on a scallop shell. It is held in the Uffizi in Florence.",
+    "why": "A story about a painting of beauty that reinvented the classical myth for its time.",
+    "body": [
+      "Sandro Botticelli painted The Birth of Venus around 1483–85. It is tempera on canvas, about 172 by 278 centimetres, and it hangs in the Uffizi in Florence.",
+      "The Uffizi describes the scene as the goddess arriving on Cyprus, not being born there. Venus stands on a scallop shell, blown to shore by the winds.",
+      "Google Arts & Culture notes the painting was probably commissioned by a member of the Medici family, and Vasari described the subject in 1550.",
+      "The Birth of Venus shows how a classical myth can be painted as a vision of grace and renewal."
+    ],
+    "src": "https://uffizi.it/en/artworks/birth-of-venus",
+    "srcName": "Uffizi Galleries"
   }
 ]

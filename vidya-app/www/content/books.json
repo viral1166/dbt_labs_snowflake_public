@@ -1211,5 +1211,130 @@
     "tags": "#nature #patience #hope",
     "src": "https://www.penguin.co.uk/books/374210/the-man-who-planted-trees-by-giono-jean/9781860461170",
     "srcName": "Penguin UK (Harvill Press)"
+  },
+  {
+    "id": "lost-city-of-z",
+    "c": "bias",
+    "title": "The Lost City of Z",
+    "author": "David Grann",
+    "year": 2009,
+    "blurb": "A British explorer's 1925 search for a lost Amazon city, and the writer who followed his trail a century later.",
+    "synopsis": "David Grann follows the story of Percy Fawcett, a British explorer who vanished in the Amazon in 1925 while searching for a legendary city. Grann travels into the jungle himself and reconstructs the obsession that drove Fawcett.",
+    "five": [
+      "Fawcett searches the Amazon for a lost city he believes is real.",
+      "His expeditions are lost to disease, hunger and hostile conditions.",
+      "Grann retraces Fawcett's route and meets people who still remember the stories.",
+      "The book asks why explorers risk everything for a dream.",
+      "The lesson is that obsession can lead to discovery, but it can also cost everything."
+    ],
+    "works": [],
+    "why": "A gripping true adventure that asks hard questions about ambition and the cost of exploration.",
+    "tags": "#adventure #history #courage",
+    "src": "https://penguinrandomhouse.com/books/70475/the-lost-city-of-z-by-david-grann",
+    "srcName": "Penguin Random House (Doubleday)"
+  },
+  {
+    "id": "into-the-wild",
+    "c": "bias",
+    "title": "Into the Wild",
+    "author": "Jon Krakauer",
+    "year": 1996,
+    "blurb": "The true story of Chris McCandless, a young man who went into the Alaskan wilderness and did not come back.",
+    "synopsis": "Jon Krakauer tells the story of Chris McCandless, who gave away his savings and walked into the Alaskan bush in 1992. Krakauer pieces together the young man's journey, his letters and the reasons behind his choices.",
+    "five": [
+      "Chris McCandless gives away his money and cuts ties with his family.",
+      "He travels across America before heading north to Alaska.",
+      "In the wilderness he lives alone and keeps a journal of his experiences.",
+      "Krakauer, who once faced his own risks in the mountains, reflects on McCandless's choices.",
+      "The lesson is that the search for freedom must be balanced with respect for one's limits."
+    ],
+    "works": [
+      [
+        "Under the Banner of Heaven",
+        "2003"
+      ]
+    ],
+    "why": "A haunting, sympathetic portrait of a young idealist and the limits of the wild.",
+    "tags": "#adventure #courage #nature",
+    "src": "https://www.publishersweekly.com/9780679428503",
+    "srcName": "Publishers Weekly (Villard, Anchor)"
+  },
+  {
+    "id": "man-who-mistook-wife-hat",
+    "c": "mind",
+    "title": "The Man Who Mistook His Wife for a Hat",
+    "author": "Oliver Sacks",
+    "year": 1985,
+    "blurb": "Clinical tales of people whose brains work in strange and beautiful ways, from lost memory to lost sight.",
+    "synopsis": "Oliver Sacks describes patients who have lost, changed or gained extraordinary abilities through neurological conditions. The stories show how much the brain shapes the self and the world we see.",
+    "five": [
+      "A man with a severe memory condition cannot recognise faces, even his wife's.",
+      "Sacks describes patients with visual agnosia, who can see but cannot make sense of what they see.",
+      "Some stories show people who have lost and then found parts of themselves through music or movement.",
+      "Sacks writes with compassion and curiosity about each patient as a person.",
+      "The lesson is that the brain is not a simple machine, and every mind is unique."
+    ],
+    "works": [
+      [
+        "Musicophilia",
+        "2007"
+      ]
+    ],
+    "why": "A tender, fascinating set of clinical tales that shows neuroscience through human stories.",
+    "tags": "#neuroscience #brain #compassion",
+    "src": "https://penguinrandomhouse.com/books/727418/the-man-who-mistook-his-wife-for-a-hat/",
+    "srcName": "Penguin Random House"
+  },
+  {
+    "id": "mr-poppers-penguins",
+    "c": "funny",
+    "title": "Mr. Popper’s Penguins",
+    "author": "Richard and Florence Atwater",
+    "year": 1938,
+    "blurb": "A house painter who loves Antarctica receives a penguin, then a whole colony, and turns his home upside down.",
+    "synopsis": "Mr. Popper, a house painter in Stillwater, dreams of the polar regions. A gift of a penguin named Captain Cook starts a chain of events that brings more penguins, a family crisis and a travelling show.",
+    "five": [
+      "Mr. Popper dreams of Antarctica and collects books about penguins.",
+      "A penguin is delivered to his house, and he struggles to keep it cool.",
+      "The penguins multiply, and the household is turned upside down.",
+      "Mr. Popper takes the penguins on tour, and the penguins become famous.",
+      "The moral is that kindness, patience and imagination can change a family's life."
+    ],
+    "works": [
+      [
+        "The Popper Penguin Rescue!",
+        "2024"
+      ]
+    ],
+    "why": "A warm, very funny story about imagination and family that is still loved by children.",
+    "tags": "#humour #family #imagination",
+    "src": "https://www.hachettebookgroup.com/titles/florence-atwater/mr-poppers-penguins/9780316058438/",
+    "srcName": "Hachette Book Group (Little, Brown Young Readers)"
+  },
+  {
+    "id": "the-gruffalo",
+    "c": "funny",
+    "title": "The Gruffalo",
+    "author": "Julia Donaldson",
+    "year": 1999,
+    "blurb": "A clever mouse walks through the deep dark wood, and uses his wits to outsmart the scariest creature there.",
+    "synopsis": "A mouse goes for a walk in the woods, and meets a fox, an owl and a snake, each of whom wants to eat him. He invents a fearsome monster called the Gruffalo, which then appears in the wood.",
+    "five": [
+      "A mouse invents a monster to scare off the animals who want to eat him.",
+      "The fox, the owl and the snake each try to catch him, and each is put off.",
+      "The Gruffalo he imagined appears, and the mouse must think quickly.",
+      "The rhyme and the illustrations make the tale delightful for young readers.",
+      "The lesson is that cleverness and courage can overcome bigger creatures."
+    ],
+    "works": [
+      [
+        "The Gruffalo’s Child",
+        "2004"
+      ]
+    ],
+    "why": "A funny, clever rhyme about wit and courage that works for every age.",
+    "tags": "#humour #cleverness #courage",
+    "src": "https://www.panmacmillan.com/authors/julia-donaldson/the-gruffalo/9781509830398",
+    "srcName": "Pan Macmillan"
   }
 ]
