@@ -1,0 +1,60 @@
+name: Build Vidya APK
+
+on:
+  push:
+    branches: [main, claude/beautiful-rubin-gh5cgb]
+    paths: ["vidya-app/**", ".github/workflows/vidya-apk.yml"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  apk:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: vidya-app
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+          cache-dependency-path: vidya-app/package-lock.json
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 21
+
+      - uses: android-actions/setup-android@v3
+
+      - name: Build web bundle and sync Android project
+        run: |
+          npm ci
+          npm run build
+          npx cap sync android
+
+      - name: Build APK (phones and tablets, Android 8.0+)
+        working-directory: vidya-app/android
+        run: |
+          chmod +x gradlew
+          ./gradlew assembleDebug --no-daemon
+
+      - name: Copy APK
+        run: cp vidya-app/android/app/build/outputs/apk/debug/app-debug.apk Vidya.apk
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Vidya-apk
+          path: Vidya.apk
+
+      - name: Publish release for easy phone download
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: vidya-build-${{ github.run_number }}
+          name: Vidya build ${{ github.run_number }}
+          make_latest: false
+          files: Vidya.apk
