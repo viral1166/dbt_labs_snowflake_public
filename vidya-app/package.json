@@ -1,0 +1,21 @@
+{
+  "name": "vidya",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Vidya - private learning app, on-phone storage with text export",
+  "scripts": {
+    "build": "esbuild src/native.js --bundle --minify --format=iife --target=es2020 --outfile=www/native.js"
+  },
+  "dependencies": {
+    "@capacitor/android": "^9.2.0",
+    "@capacitor/app": "^9.0.2",
+    "@capacitor/browser": "^9.0.2",
+    "@capacitor/core": "^9.2.0",
+    "@capacitor/filesystem": "^9.0.0",
+    "@capacitor/share": "^9.0.2"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^9.2.0",
+    "esbuild": "^0.28.2"
+  }
+}

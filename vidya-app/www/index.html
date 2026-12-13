@@ -1,0 +1,853 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<script src="native.js"></script>
+<title>Vidya</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@700&family=Noto+Serif+Devanagari:wght@500&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0f0f0f);--ink:light-dark(#111,#f2f2f2);--mut:light-dark(#5c5c5c,#a8a8a8);--line:light-dark(#ececec,#262626);--soft:light-dark(#f1f1f1,#1f1f1f);--card:light-dark(#fafafa,#171717);--acc:#C2410C;--ved:light-dark(#9A3412,#FDBA74);--vedbg:light-dark(#FFF7ED,#2a1a10)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 Inter,system-ui,sans-serif;overflow:hidden}
+button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer;text-align:left}
+button:disabled{cursor:not-allowed;opacity:.38}
+button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+input{font:inherit;font-size:16px;color:var(--ink)}
+#app{height:100dvh;padding-top:env(safe-area-inset-top);padding-bottom:env(safe-area-inset-bottom);max-width:520px;margin:0 auto;display:flex;flex-direction:column;position:relative;background:var(--bg);border-inline:1px solid var(--line)}
+@media (min-width:600px){#app{max-width:760px}.nav{max-width:760px}}
+.scr{flex:1;display:flex;flex-direction:column;min-height:0}
+.hd{height:56px;flex:none;display:flex;align-items:center;gap:4px;padding:0 6px 0 14px;border-bottom:1px solid var(--line)}
+.hd h1{margin:0;font-size:17px;flex:1}
+.logo{font:700 26px 'Space Grotesk',Inter,sans-serif;letter-spacing:-.5px}
+.ib{width:44px;height:44px;display:flex;align-items:center;justify-content:center;flex:none;border-radius:10px;position:relative}
+.sc{flex:1;overflow-y:auto;min-height:0;-webkit-overflow-scrolling:touch}
+.chips{display:flex;gap:8px;overflow-x:auto;padding:2px 0}
+.chip{flex:none;height:36px;padding:0 14px;border-radius:999px;font-size:13px;font-weight:600;background:var(--soft)}
+.chip.on{background:var(--ink);color:var(--bg)}
+.btn{height:44px;border-radius:10px;font-size:14px;font-weight:600;display:flex;align-items:center;justify-content:center;gap:8px;text-align:center;padding:0 14px;background:var(--soft)}
+.btn.pri{background:var(--acc);color:#fff}
+.av{border-radius:50%;color:#fff;font-weight:700;display:inline-flex;align-items:center;justify-content:center;flex:none}
+.fld{flex:1;height:44px;border:1px solid var(--line);background:var(--bg);border-radius:22px;padding:0 16px}
+.nav{height:60px;flex:none;border-top:1px solid var(--line);display:flex;justify-content:space-around;align-items:center;background:var(--bg)}
+.nav button{width:52px;height:50px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;color:var(--mut)}
+.nav button.on{color:var(--ink)}
+.nav .dot{width:4px;height:4px;border-radius:2px}
+.nav button.on .dot{background:currentColor}
+.post{border-bottom:1px solid var(--line);padding-bottom:14px}
+.ph{display:flex;align-items:center;gap:10px;padding:10px 14px}
+.ph b{display:block;font-size:13px}.ph small{display:block;font-size:11px;color:var(--mut)}
+.acts{display:flex;align-items:center;padding:2px 4px}
+.cap{padding:0 14px;font-size:14px;line-height:1.45}
+.lnk{color:var(--mut);font-size:13px;min-height:28px}
+.tags{color:light-dark(#1E3A8A,#93C5FD);font-size:13px}
+.cover{position:relative;display:flex;flex-direction:column;justify-content:space-between;box-shadow:0 10px 24px rgba(0,0,0,.25);border-radius:3px 6px 6px 3px;overflow:hidden}
+.cover .au{text-transform:uppercase;letter-spacing:1.5px;font-weight:600}
+.cover .ti{font-weight:700;line-height:1.15}
+.ill{position:relative;overflow:hidden}
+.ill span{position:absolute}
+.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2px}
+.tile{height:190px;position:relative;overflow:hidden;width:100%}
+.tile .lab{left:0;right:0;bottom:0;padding:8px;background:rgba(0,0,0,.62);color:#fff}
+.pill{align-self:flex-start;font-size:11px;font-weight:600;padding:4px 10px;border-radius:999px}
+.ok{display:inline-flex;align-items:center;gap:4px;font-size:11px;font-weight:600;color:#166534;background:#DCFCE7;padding:4px 8px;border-radius:999px}
+.sec h3{margin:0 0 6px;font-size:13px;color:var(--ved);text-transform:uppercase;letter-spacing:1px}
+.sa{font-family:'Noto Serif Devanagari',serif;font-size:19px;line-height:1.8;white-space:pre-line;margin:0 0 10px;color:light-dark(#431407,#FED7AA)}
+.tr{font-size:13px;font-style:italic;white-space:pre-line;margin:0;color:light-dark(#7C2D12,#FDBA74)}
+.lock{display:flex;align-items:center;gap:10px;padding:8px 14px;background:var(--vedbg);color:var(--ved);font-size:13px;font-weight:600;border-bottom:1px solid var(--line)}
+.lock i{flex:1;height:4px;border-radius:2px;background:light-dark(#FED7AA,#4a2a14);overflow:hidden;font-style:normal}
+.lock i b{display:block;height:100%;background:var(--ved)}
+.vgrid{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:6px;padding:4px 0 12px}
+.vgrid button{height:40px;border-radius:8px;background:var(--soft);font-size:13px;font-weight:600;text-align:center;position:relative}
+.vgrid button.cur{background:var(--ved);color:var(--bg)}
+.vgrid button.star::after{content:"";position:absolute;top:5px;right:5px;width:6px;height:6px;border-radius:3px;background:var(--acc)}
+.chrow{width:100%;display:flex;gap:12px;align-items:center;padding:10px 4px;border-bottom:1px solid var(--line)}
+.chnum{width:36px;height:36px;border-radius:50%;background:var(--vedbg);color:var(--ved);display:flex;align-items:center;justify-content:center;font-weight:700;flex:none}
+.sheet{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:flex-end;z-index:5}
+.scrim{position:absolute;inset:0;background:rgba(0,0,0,.45)}
+.panel{position:relative;max-height:86%;display:flex;flex-direction:column;background:var(--bg);border-radius:20px 20px 0 0}
+.panel .top{display:flex;align-items:center;padding:6px 6px 6px 18px;border-bottom:1px solid var(--line)}
+.panel .top h2{margin:0;flex:1;font-size:15px}
+.toast{position:absolute;left:50%;top:66px;transform:translateX(-50%);background:#111;color:#fff;font-size:13px;padding:10px 16px;border-radius:999px;white-space:nowrap;z-index:9;box-shadow:0 6px 20px rgba(0,0,0,.25)}
+.banner{flex:none;padding:8px 14px;font-size:12px;background:light-dark(#FEF3C7,#3a2e0a);color:light-dark(#78350F,#FDE68A)}
+.bub{max-width:78%;padding:10px 14px;border-radius:18px;font-size:14px;line-height:1.4;white-space:pre-wrap;overflow-wrap:anywhere}
+.row{display:flex;align-items:center;gap:12px;padding:10px 16px;border-bottom:1px solid var(--line);width:100%}
+.thumb{width:44px;height:56px;flex:none;border-radius:4px;font-size:8px;font-weight:700;padding:4px;overflow:hidden;line-height:1.2}
+.empty{padding:32px 24px;text-align:center;color:var(--mut);font-size:14px;margin:0}
+.daily{background:#111;color:#fff}
+@media (prefers-reduced-motion:no-preference){.panel{animation:up .18s ease-out}@keyframes up{from{transform:translateY(30px);opacity:.6}}}
+</style>
+</head>
+<body>
+<div id="app"><div style="margin:auto;text-align:center"><div class="logo">Vidya</div><p style="color:#777;font-size:14px">Opening…</p></div></div>
+<script>
+{
+const P = {
+  viral: { name: "Viral", initial: "V", color: "#C2410C" },
+  ankita: { name: "Ankita", initial: "A", color: "#0F766E" }
+};
+const CATS = {
+  bias: ["Challenging bias", "#DBEAFE", "#1E3A8A", "#1E3A5F", "Bias"],
+  mind: ["Mind & brain", "#CCFBF1", "#115E59", "#0F766E", "Mind"],
+  funny: ["Funny, with a moral", "#FEF9C3", "#854D0E", "#A16207", "Fun"],
+  art: ["Art", "#EDE9FE", "#5B21B6", "#7C3AED", "Art"],
+  vedic: ["Vedic", "#FFEDD5", "#9A3412", "#9A3412", "Ved"],
+  exercise: ["Exercises", "#DCFCE7", "#166534", "#15803D", "Fit"]
+};
+const ring = c => `right:10%;top:16%;width:26%;aspect-ratio:1;border-radius:50%;border:2px solid ${c}`;
+const band = c => `left:0;right:0;top:24%;height:4%;background:${c}`;
+const dot = c => `right:12%;top:18%;width:15%;aspect-ratio:1;background:${c};transform:rotate(45deg)`;
+const wheel = c => `left:14%;bottom:22%;width:26%;aspect-ratio:1;border-radius:50%;border:4px solid ${c}`;
+
+const BOOKS = [
+  { id: "sacks", src: "https://oliversacks.com/oliver-sacks-books/the-man-who-mistook-his-wife-for-a-hat", srcName: "Oliver Sacks official site", c: "mind", title: "The Man Who Mistook His Wife for a Hat", author: "Oliver Sacks", year: 1985, bg: "#0F766E", fg: "#fff", motif: ring("#fff"), tileBg: "#E6F2F0", tags: "#neurology #truestories #empathy",
+    blurb: "A neurologist’s true stories of patients whose brains work in startling ways.",
+    synopsis: "Neurologist Oliver Sacks tells the true stories of patients with unusual brain conditions: a music teacher who can no longer recognise faces, a former sailor who lives stuck in 1945. Each case is told with warmth and curiosity.",
+    why: "Story-oriented psychology at its best: every chapter is a real person’s story, and together they show how the brain adapts to damage.",
+    five: ["Neurologist Oliver Sacks tells true stories of patients whose brains work in startling ways.", "Dr P., a music teacher, can no longer recognise faces and mistakes his wife for a hat.", "Jimmie, a former sailor, lives stuck in 1945, unable to form new memories.", "Each case is told with warmth, treating patients as people, not diagnoses.", "You finish seeing perception and identity as fragile, adaptive and deeply human."],
+    works: [["Awakenings", 1973], ["An Anthropologist on Mars", 1995], ["Musicophilia", 2007], ["Hallucinations", 2012]] },
+  { id: "humankind", src: "https://www.hachettebookgroup.com/titles/rutger-bregman/humankind/9780316418539/", srcName: "Little, Brown (Hachette)", c: "bias", title: "Humankind", author: "Rutger Bregman", year: 2019, bg: "#1E3A5F", fg: "#fff", motif: band("#F59E0B"), tileBg: "#E0E7EF", tags: "#history #humannature #bias",
+    blurb: "A historian’s case that most people are, deep down, decent.",
+    synopsis: "Bregman argues that most people are fundamentally decent. He revisits famous studies and stories, including the Stanford Prison Experiment and a real shipwreck of six Tongan boys, and shows how they were misread.",
+    why: "Directly challenges the cynical bias that people are selfish at heart. It argues from history and evidence, not self-help advice.",
+    five: ["Historian Rutger Bregman argues that most people are, deep down, decent.", "He re-examines the Stanford Prison Experiment and shows how it was steered.", "He tells the true story of six Tongan boys shipwrecked for over a year who cooperated rather than fought.", "He explores why news and power tend to reward a cynical view of human nature.", "You finish questioning your own assumptions about strangers."],
+    works: [["Utopia for Realists", 2016], ["Moral Ambition", 2024]] },
+  { id: "ove", src: "https://www.simonandschuster.com/books/A-Man-Called-Ove/Fredrik-Backman/9781476738031", srcName: "Simon & Schuster", c: "funny", title: "A Man Called Ove", author: "Fredrik Backman", year: 2012, bg: "#FACC15", fg: "#111", motif: dot("#1D4ED8"), tileBg: "#FEF9E7", tags: "#funny #kindness #community",
+    blurb: "A grumpy widower’s tidy, lonely life is upended by new neighbours.",
+    synopsis: "Ove is a grumpy, grieving widower who lives by strict rules and patrols his street. When a chaotic young family moves in next door, his tidy, lonely routine is slowly and hilariously taken apart.",
+    why: "Genuinely funny, with a clear moral about kindness, grief and community. Set in the present day and easy to read.",
+    five: ["Ove, 59, is a grumpy widower who lives by rules and patrols his street.", "His orderly, lonely life is upended when a lively young family moves in next door.", "His pregnant neighbour Parvaneh simply refuses to be put off by his rudeness.", "Flashbacks reveal the love story and losses behind his gruff manner.", "A funny, moving reminder that small kindnesses can rescue a life."],
+    works: [["My Grandmother Asked Me to Tell You She’s Sorry", 2013], ["Britt-Marie Was Here", 2014], ["Anxious People", 2019]] },
+  { id: "doidge", src: "https://www.penguinrandomhouse.com/books/291041/the-brain-that-changes-itself-by-norman-doidge-md/", srcName: "Penguin Random House", c: "mind", title: "The Brain That Changes Itself", author: "Norman Doidge", year: 2007, bg: "#155E75", fg: "#fff", motif: band("#67E8F9"), tileBg: "#E0F2F7", tags: "#neuroplasticity #brain",
+    blurb: "True stories from the frontier of neuroplasticity.",
+    synopsis: "Psychiatrist Norman Doidge meets scientists and patients at the frontier of neuroplasticity: a woman who regains her balance, stroke survivors who relearn movement, and people who rewire habits of thought.",
+    why: "The clearest book on neuroplasticity, told through real patient stories rather than theory.",
+    five: ["Psychiatrist Norman Doidge meets scientists and patients at the frontier of neuroplasticity.", "A woman who lost her sense of balance regains it with the help of a sensory device.", "Stroke survivors relearn movement through intensive constraint-induced therapy.", "Each chapter is a true story of the adult brain rewiring itself.", "The message: what we practise and think physically reshapes the brain."],
+    works: [["The Brain’s Way of Healing", 2015]] },
+  { id: "eleanor", src: "https://penguinrandomhouse.com/books/540586/eleanor-oliphant-is-completely-fine-by-gail-honeyman", srcName: "Penguin Random House", c: "funny", title: "Eleanor Oliphant Is Completely Fine", author: "Gail Honeyman", year: 2017, bg: "#DB2777", fg: "#fff", motif: dot("#FDE68A"), tileBg: "#FCE7F3", tags: "#funny #loneliness #kindness",
+    blurb: "A blunt, solitary woman is slowly opened up by an unlikely friendship.",
+    synopsis: "Eleanor is blunt, solitary and runs her life on routine. After she and an IT colleague help an elderly man who collapses in the street, an unlikely friendship slowly opens her up.",
+    why: "Dry, laugh-out-loud humour with a moral about loneliness and small kindnesses. It grows deeper than it first seems.",
+    five: ["Eleanor works in an office, eats the same meals and talks to almost no one.", "She is blunt, literal and unintentionally very funny.", "She and Raymond, an IT colleague, help an elderly man who collapses in the street.", "That act of kindness pulls her into friendships she never expected.", "Beneath the humour is a moving story about loneliness and healing."],
+    works: [], worksNote: "This was Gail Honeyman’s debut novel." },
+  { id: "factfulness", src: "https://gapminder.org/factfulness-book", srcName: "Gapminder (official book site)", c: "bias", title: "Factfulness", author: "Hans Rosling", year: 2018, bg: "#F3F4F6", fg: "#111", motif: ring("#DC2626"), tileBg: "#FAFAFA", tags: "#data #bias #worldview",
+    blurb: "Ten instincts that make the world look worse than it is.",
+    synopsis: "Rosling shows that most of us hold a darker, outdated picture of the world. He names ten instincts, such as fear and seeing everything as us-versus-them, and shows with data how they distort our view.",
+    why: "A book about bias itself: it trains you to notice your own instincts, using data and stories rather than self-help steps.",
+    five: ["Most people, experts included, hold a darker and outdated picture of the world.", "Hans Rosling, a doctor and statistician, tests audiences with simple fact questions.", "He names ten instincts, like fear and generalising, that distort our view.", "Stories from his medical work in Africa and Asia bring the data to life.", "You learn to check your instincts before trusting a dramatic headline."],
+    works: [["How I Learned to Understand the World", 2019]] },
+  { id: "gottlieb", src: "https://www.publishersweekly.com/9781328662057", srcName: "Publishers Weekly", c: "mind", title: "Maybe You Should Talk to Someone", author: "Lori Gottlieb", year: 2019, bg: "#FDE68A", fg: "#111", motif: ring("#0F766E"), tileBg: "#FFFBEB", tags: "#therapy #emotions",
+    blurb: "A therapist goes to therapy, alongside four of her own patients.",
+    synopsis: "A therapist goes into therapy herself after a sudden breakup. Her sessions run alongside those of four very different patients, each learning how to sit with hard feelings and change.",
+    why: "Emotional regulation shown through stories: you learn how therapy works by watching real-feeling people change.",
+    five: ["Therapist Lori Gottlieb is blindsided by a breakup and starts seeing a therapist herself.", "Her sessions with Wendell run alongside those of four of her own patients.", "They include a self-absorbed TV producer and a newlywed facing a terminal diagnosis.", "Each story shows how people avoid, then face, painful feelings.", "You come away understanding how change actually happens in therapy."],
+    works: [["Marry Him", 2010]] }
+];
+const ARTS = [
+  { id: "monet", src: "https://www.metmuseum.org/art/collection/search/437122", srcName: "The Met collection", c: "art", title: "Why Monet painted the same haystacks 25 times", short: "Monet’s haystacks", meta: "4 min read", sky: "#F4C27A", ground: "#7A8B3A", sun: "#F97316", thumbBg: "#B45309", tags: "#impressionism #light #monet",
+    obj: "left:12%;bottom:26%;width:38%;height:30%;background:#B45309;border-radius:50% 50% 8% 8% / 70% 70% 8% 8%",
+    blurb: "He worked on several canvases at once, switching as the light changed.",
+    synopsis: "In 1890–91 Claude Monet painted the stacks of wheat near his home in Giverny again and again, working on several canvases at once and switching as the light changed through the day and the seasons.",
+    why: "An art story about how great artists see: the subject was never the hay, it was light and time.",
+    body: ["In 1890, Claude Monet began painting the stacks of wheat that stood in a field next to his home in Giverny, in northern France.", "He set up several canvases at once and switched between them as the light shifted, sometimes after only minutes. Over 1890–91 he made about 25 of them, in summer haze, autumn sun and winter frost.", "When 15 were shown together in Paris in 1891, they were a great success. Viewers realised the real subject was not the hay at all, but light, colour and the passing of time."] },
+  { id: "varma", src: "https://artsandculture.google.com/story/LgWhb6TmLZfoIw", srcName: "Google Arts & Culture", c: "art", title: "Raja Ravi Varma’s printing press", short: "Ravi Varma’s press", meta: "6 min read", sky: "#C4B5FD", ground: "#4C1D95", sun: "#FDE68A", thumbBg: "#4C1D95", tags: "#indianart #ravivarma",
+    obj: "left:12%;bottom:26%;width:28%;height:38%;background:#7C3AED;border:3px solid #FDE68A",
+    blurb: "How one painter put art of the epics into ordinary homes.",
+    synopsis: "In 1894 the painter Raja Ravi Varma set up a lithographic press near Bombay. Prints of his paintings of gods and epics became affordable, and for the first time ordinary homes could hang such art.",
+    why: "An Indian art story about how art reached everyday people, and how one artist shaped how millions imagine the epics.",
+    body: ["Raja Ravi Varma (1848–1906) was famous for painting Hindu gods and scenes from the epics in a realistic style influenced by European oil painting.", "In 1894 he set up a lithographic press in Ghatkopar, near Bombay, later moving it to Malavli near Lonavala. It turned his paintings into cheap colour prints.", "For the first time, ordinary families could hang images of Lakshmi, Saraswati or Shakuntala at home. Many of the faces we picture for these figures still trace back to his prints."] },
+  { id: "kalamkari", src: "https://sahapedia.org/kalamkari-introduction", srcName: "Sahapedia", c: "art", title: "How Kalamkari got its name", short: "Kalamkari", meta: "5 min read", sky: "#E7E5E4", ground: "#3F3F46", sun: "#B91C1C", thumbBg: "#3F3F46", tags: "#kalamkari #textiles",
+    obj: "left:18%;bottom:22%;width:4%;height:44%;background:#78350F;transform:rotate(-25deg)",
+    blurb: "Pen-work: epic scenes drawn freehand on cloth with a bamboo pen.",
+    synopsis: "Kalamkari means pen-work: qalam for pen and kari for craft. Artists in Andhra Pradesh draw epic scenes freehand on cloth with a bamboo pen and fill them with natural dyes.",
+    why: "A living Indian art tradition that ties craft to the epics you read in the scripture section.",
+    body: ["Kalamkari takes its name from Persian: qalam, meaning pen, and kari, meaning craftsmanship.", "In the Srikalahasti style from Andhra Pradesh, artists draw freehand on cotton with a bamboo pen, then fill the outlines with natural dyes from plants and minerals.", "Temple hangings show scenes from the Ramayana and Mahabharata, so each cloth works like a painted storybook."] }
+];
+const CHAPTERS = [
+  ["Arjuna Vishada Yoga", "Arjuna’s despair", "On the battlefield Arjuna sees his own family on both sides and collapses in grief."],
+  ["Sankhya Yoga", "The yoga of knowledge", "Krishna teaches the undying self and introduces action without attachment."],
+  ["Karma Yoga", "The yoga of action", "Why action cannot be avoided, and how selfless work frees rather than binds."],
+  ["Jnana Karma Sannyasa Yoga", "Knowledge and renouncing action", "Krishna’s divine births, and the wisdom that burns away karma."],
+  ["Karma Sannyasa Yoga", "Renunciation of action", "Renouncing and acting become one path when the ego lets go."],
+  ["Dhyana Yoga", "Meditation", "How to sit, steady the mind and lift yourself by yourself."],
+  ["Jnana Vijnana Yoga", "Knowledge and realisation", "Krishna as the source of all nature, and the kinds of seekers."],
+  ["Akshara Brahma Yoga", "The imperishable", "What to hold in mind at the end of life, and the cycles of creation."],
+  ["Raja Vidya Raja Guhya Yoga", "The royal secret", "Devotion: even a leaf offered with love is accepted."],
+  ["Vibhuti Yoga", "Divine glories", "Krishna names the excellences of the world as his own manifestations."],
+  ["Vishvarupa Darshana Yoga", "The cosmic form", "Arjuna is shown Krishna’s universal form and is overwhelmed."],
+  ["Bhakti Yoga", "Devotion", "The qualities of the devotee who is dear to Krishna."],
+  ["Kshetra Kshetrajna Vibhaga Yoga", "The field and its knower", "The body, the witnessing self, and nature."],
+  ["Gunatraya Vibhaga Yoga", "The three gunas", "Sattva, rajas and tamas, and how each binds us."],
+  ["Purushottama Yoga", "The supreme person", "The upside-down tree of life and the highest self."],
+  ["Daivasura Sampad Vibhaga Yoga", "Divine and demonic traits", "The qualities that free us and the qualities that bind."],
+  ["Shraddhatraya Vibhaga Yoga", "Three kinds of faith", "How faith, food, sacrifice and giving reflect the gunas."],
+  ["Moksha Sannyasa Yoga", "Liberation through renunciation", "A summary of the whole teaching, ending in surrender."]
+];
+const CUR = {
+  "1-1": { title: "What happened at Kurukshetra?", plain: "On the field of dharma, at Kurukshetra, my sons and the sons of Pandu gathered, eager to fight. What did they do, Sanjaya?",
+    exp: ["The Gita opens not with Krishna but with the blind king Dhritarashtra, asking his minister Sanjaya, who has been granted divine sight, to describe the battle.", "Notice the words ‘my sons’ and ‘the sons of Pandu’. The king’s attachment already splits one family into ‘mine’ and ‘theirs’, the very mindset the Gita will take apart."],
+    daily: "Watch for moments when you sort people into ‘mine’ and ‘theirs’; that split often drives the conflict." },
+  "2-14": { title: "Pleasure and pain come and go", plain: "Contact of the senses with their objects brings cold and heat, pleasure and pain. They come and go and do not last; bear them patiently, O Bharata.",
+    exp: ["This is Krishna’s first practical advice to Arjuna. Sensations and moods arrive and leave like seasons.", "Titiksha, patient endurance, is not suppression. It is letting feelings pass without letting them make your decisions."],
+    daily: "When a harsh comment or a big compliment lands, remind yourself that both will fade, and decide calmly." },
+  "2-20": { title: "The self is never born and never dies", plain: "It is never born and never dies. It did not come into being and will not cease to be. Unborn, eternal, ancient, it is not killed when the body is killed.",
+    exp: ["Krishna answers Arjuna’s grief by pointing to what cannot be lost: the atman, the true self, distinct from the body.", "This is the ground of the whole teaching: if your deepest self is untouched by gain and loss, you can act with courage and calm."],
+    daily: "In a moment of fear about losing something, ask what part of you would remain no matter what." },
+  "2-47": { title: "Act, but let go of the fruit", plain: "You have a right to your actions alone, never to their fruits. Do not let the fruit of action be your motive, and do not be attached to inaction.",
+    exp: ["Arjuna is frozen on the battlefield, afraid of what his actions will lead to. Krishna separates two things: the effort, which is ours, and the outcome, which depends on many forces beyond us.", "The last line matters: letting go of results is not permission to do nothing. This idea becomes karma yoga, explored fully in Chapter 3."],
+    daily: "Prepare fully for the interview, the exam, the conversation. Then judge the day by how well you showed up, not by the verdict." },
+  "2-48": { title: "Evenness of mind is yoga", plain: "Established in yoga, do your work, giving up attachment, O Dhananjaya. Be the same in success and failure; this evenness of mind is called yoga.",
+    exp: ["Right after 2.47, Krishna gives a definition: yoga is samatvam, evenness of mind. It is not a pose but a way of meeting results.", "Success and failure will both come. The skill is to keep acting fully while staying steady either way."],
+    daily: "Before a big task, decide what doing it well looks like, separate from how it turns out." },
+  "3-35": { title: "Better your own path, imperfectly", plain: "Better your own dharma done imperfectly than another’s done well. Even death in your own dharma is better; another’s dharma is full of fear.",
+    exp: ["Arjuna is tempted to abandon his role as a warrior. Krishna says a path that is truly yours, even walked clumsily, is better than copying someone else’s.", "Svadharma is the duty that fits your nature and situation. Living someone else’s life brings inner conflict and fear."],
+    daily: "When comparing your choices with others’, ask what fits your own nature, not what looks impressive." },
+  "4-7": { title: "Whenever dharma declines", plain: "Whenever dharma declines and adharma rises, O Bharata, I bring myself forth.",
+    exp: ["Krishna reveals that he is not only Arjuna’s charioteer but the divine, taking form whenever righteousness weakens.", "It is a promise of renewal: no age is so dark that goodness cannot return."],
+    daily: "When things seem to be going wrong everywhere, look for one place where you can restore a little fairness yourself." },
+  "4-8": { title: "To protect the good", plain: "To protect the good, to end wrongdoing and to re-establish dharma, I come into being age after age.",
+    exp: ["This completes 4.7 and says why the divine appears: to protect, to correct and to restore balance.", "Many read it inwardly too: the divine wakes in us whenever we choose to stand up for what is right."],
+    daily: "Protect, correct, restore: a simple test for how to respond when you see something unfair." },
+  "6-5": { title: "Lift yourself by yourself", plain: "Lift yourself up by your own self; do not let yourself sink. The self alone is your friend, and the self alone is your enemy.",
+    exp: ["In the chapter on meditation, Krishna places responsibility squarely on us: no one else can raise our mind for us.", "The same mind that drags us down with doubt and habit becomes our greatest ally when trained, an idea close to modern neuroplasticity."],
+    daily: "Talk to yourself the way a good friend would, especially after a setback." },
+  "9-26": { title: "A leaf, a flower, a fruit, water", plain: "Whoever offers me with devotion a leaf, a flower, a fruit or water, that loving offering from a pure heart I accept.",
+    exp: ["Krishna says the size of an offering does not matter; the love behind it does.", "This opens devotion to everyone, rich or poor. The simplest act, done with a full heart, becomes worship."],
+    daily: "Do one small thing today, a cup of tea or a note, with your full attention and love." },
+  "18-66": { title: "Let go and take refuge in me", plain: "Give up all dharmas and take refuge in me alone. I will free you from all sins; do not grieve.",
+    exp: ["Near the very end, after every path has been explained, Krishna offers the simplest one: complete surrender.", "Many teachers call this the Gita’s final word. It is not giving up effort, but letting go of the anxiety of carrying everything alone."],
+    daily: "When you have done all you can, consciously hand over the outcome and let the worry go." }
+};
+const ISHA = { id: "isha-1", type: "verse", c: "vedic", text: "isha", title: "All this is pervaded by the divine", short: "Isha Upanishad 1", source: "Isha Upanishad", meta: "Verse 1",
+  sky: "#FFEDD5", ground: "#7C2D12", sun: "#F59E0B", thumbBg: "#7C2D12", tags: "#upanishads #renunciation",
+  obj: "left:20%;bottom:30%;width:7%;height:20%;background:#F59E0B;border-radius:50% 50% 20% 20%",
+  sa: "ईशा वास्यमिदं सर्वं यत्किञ्च जगत्यां जगत् ।\nतेन त्यक्तेन भुञ्जीथा मा गृधः कस्यस्विद्धनम् ॥",
+  tr: "īśā vāsyam idaṁ sarvaṁ yat kiñca jagatyāṁ jagat\ntena tyaktena bhuñjīthā mā gṛdhaḥ kasya svid dhanam",
+  plain: "All this, whatever moves in this moving world, is pervaded by the Lord. Enjoy it by letting go; do not covet anyone’s wealth.",
+  exp: ["Isha means the Lord. The verse sees everything, from people to possessions, as filled with the same divine presence, so nothing is truly ours to grab.", "Its middle line is the key: enjoy through renunciation. Gandhi said that if all the Upanishads were lost and only this verse survived, its essence would live on."],
+  daily: "Enjoy what you have without clutching it. Notice the urge to compare with what others own, and let it pass.",
+  blurb: "Enjoy the world by letting go; do not covet what belongs to others.",
+  synopsis: "The opening verse says that everything in this moving world is pervaded by the divine. So enjoy the world by letting go, and do not covet what belongs to others.",
+  why: "One of the shortest and most loved Upanishads; its first verse is often called the summary of the whole." };
+const VPAL = [["#FED7AA", "#9A3412", "#FB923C", "#431407"], ["#DCFCE7", "#166534", "#FB923C", "#14532D"], ["#DBEAFE", "#1E3A8A", "#FBBF24", "#1E3A8A"], ["#FCE7F3", "#9D174D", "#F59E0B", "#831843"], ["#E0E7FF", "#3730A3", "#FDE68A", "#312E81"], ["#FEF3C7", "#92400E", "#EA580C", "#78350F"]];
+const FEED = ["sacks", "monet", "bg-2-47", "humankind", "varma", "ove", "isha-1", "doidge", "bg-6-5", "kalamkari", "eleanor", "bg-2-48", "factfulness", "gottlieb", "bg-9-26", "bg-2-14", "bg-18-66"];
+const DAILY = ["bg-2-47", "sacks", "monet", "isha-1", "bg-6-5", "ove", "humankind", "bg-4-7"];
+const LOCK_MS = 30000;
+
+const CAT = {};
+BOOKS.forEach(b => { CAT[b.id] = Object.assign({ type: "book", source: "Book · " + CATS[b.c][0], short: b.title, meta: b.author + " · " + b.year, thumbBg: b.bg, thumbFg: b.fg }, b); });
+ARTS.forEach(a => { CAT[a.id] = Object.assign({ type: "art", source: "Art story", thumbFg: "#fff" }, a); });
+CAT[ISHA.id] = Object.assign({ thumbFg: "#fff" }, ISHA);
+
+/* ---------- books and art from content files (pull down on Home to refresh) ---------- */
+const CONTENT_REMOTE = "https://raw.githubusercontent.com/viral1166/dbt_labs_snowflake_public/claude/beautiful-rubin-gh5cgb/vidya-app/content/";
+const COVER_STYLES = [ring, band, dot];
+const COVER_COLORS = [["#0F766E", "#fff", "#E6F2F0"], ["#1E3A5F", "#fff", "#E8EEF6"], ["#7C2D12", "#fff", "#F7EBE4"], ["#4C1D95", "#fff", "#EEE9FB"], ["#854D0E", "#fff", "#FBF3DA"], ["#111827", "#fff", "#EEF0F3"]];
+const ART_SCENES = [
+  { sky: "#F4C27A", ground: "#7A8B3A", sun: "#F97316", thumbBg: "#B45309", obj: "left:12%;bottom:26%;width:38%;height:30%;background:#B45309;border-radius:50% 50% 8% 8% / 70% 70% 8% 8%" },
+  { sky: "#C4B5FD", ground: "#4C1D95", sun: "#FDE68A", thumbBg: "#4C1D95", obj: "left:12%;bottom:26%;width:28%;height:38%;background:#7C3AED;border:3px solid #FDE68A" },
+  { sky: "#BFDBFE", ground: "#1E3A8A", sun: "#FDE047", thumbBg: "#1E3A8A", obj: "left:20%;bottom:30%;width:7%;height:20%;background:#FDE047;border-radius:50% 50% 20% 20%" },
+  { sky: "#FECACA", ground: "#7F1D1D", sun: "#FCA5A5", thumbBg: "#7F1D1D", obj: "right:16%;bottom:28%;width:22%;height:34%;background:#FCA5A5;border-radius:50% 50% 8% 8%" },
+  { sky: "#D9F99D", ground: "#365314", sun: "#FDE68A", thumbBg: "#365314", obj: "left:30%;bottom:26%;width:30%;height:22%;background:#65A30D;border-radius:10px" }
+];
+// Adds or updates books and art entries. Built-in items are never replaced because content ids differ.
+function applyContent(books, arts, exercises, base) {
+  (books || []).forEach((raw, i) => {
+    if (!raw || !raw.id || !raw.title || !CATS[raw.c] || raw.c === "art") return;
+    const pal = COVER_COLORS[i % COVER_COLORS.length];
+    const b = Object.assign({ type: "book", bg: pal[0], fg: pal[1], tileBg: pal[2], motif: COVER_STYLES[i % 3](pal[1]), five: [], works: [], tags: "", why: "", blurb: "" }, raw);
+    const idx = BOOKS.findIndex(x => x.id === b.id);
+    if (idx >= 0) BOOKS[idx] = b; else { BOOKS.push(b); FEED.push(b.id); }
+    CAT[b.id] = Object.assign({ type: "book", source: "Book · " + CATS[b.c][0], short: b.title, meta: b.author + " · " + b.year, thumbBg: b.bg, thumbFg: b.fg }, b);
+  });
+  (arts || []).forEach((raw, i) => {
+    if (!raw || !raw.id || !raw.title) return;
+    const sc = ART_SCENES[i % ART_SCENES.length];
+    const a = Object.assign({ type: "art", sky: sc.sky, ground: sc.ground, sun: sc.sun, thumbBg: sc.thumbBg, obj: sc.obj, tags: "", why: "", blurb: "", synopsis: "", body: [], meta: "", short: raw.title }, raw, { c: "art" });
+    const idx = ARTS.findIndex(x => x.id === a.id);
+    if (idx >= 0) ARTS[idx] = a; else { ARTS.push(a); FEED.push(a.id); }
+    CAT[a.id] = Object.assign({ type: "art", source: "Art story", thumbFg: "#fff" }, a);
+  });
+  (exercises || []).forEach((raw, i) => {
+    if (!raw || !raw.id || !raw.title) return;
+    const sc = ART_SCENES[i % ART_SCENES.length];
+    const images = (raw.images || []).map(p => (base || "") + p);
+    const e = Object.assign({ type: "exercise", sky: sc.sky, ground: sc.ground, sun: sc.sun, thumbBg: sc.thumbBg, obj: sc.obj, tags: "", why: "", blurb: "", synopsis: "", body: [], meta: "", short: raw.title, source: "Exercise" }, raw, { c: "exercise", images, thumbFg: "#fff" });
+    const idx = ARTS.findIndex(x => x.id === e.id);
+    if (idx >= 0) ARTS[idx] = e; else { ARTS.push(e); FEED.push(e.id); }
+    CAT[e.id] = Object.assign({}, e);
+  });
+}
+async function loadContentFrom(base) {
+  const get = async f => { const r = await fetch(base + f, { cache: "no-store" }); if (!r.ok) throw new Error(f + " " + r.status); return r.json(); };
+  const [books, arts] = await Promise.all([get("books.json"), get("arts.json")]);
+  const exercises = await get("exercises.json").catch(() => []);
+  applyContent(books, arts, exercises, base);
+  return { books: books.length, arts: arts.length + exercises.length };
+}
+let refreshing = false;
+async function refreshContent() {
+  if (refreshing) return;
+  refreshing = true; flash("Refreshing books and art…");
+  try { const n = await loadContentFrom(CONTENT_REMOTE); flash("Up to date: " + n.books + " books, " + n.arts + " art stories"); }
+  catch (e) {
+    try { const n = await loadContentFrom("content/"); flash("Offline: showing saved books and art (" + n.books + " books, " + n.arts + " stories)"); }
+    catch (e2) { flash("Couldn’t refresh. Check your connection."); }
+  }
+  refreshing = false; render();
+}
+// Pull down on Home (at the top of the feed) to refresh books and art. Only that feed is affected.
+let pullStart = null, pullDist = 0;
+document.addEventListener("touchstart", e => {
+  const sc = document.querySelector(".sc");
+  pullStart = UI.screen === "home" && sc && sc.scrollTop <= 0 && !refreshing ? e.touches[0].clientY : null; pullDist = 0;
+}, { passive: true });
+document.addEventListener("touchmove", e => { if (pullStart != null) pullDist = e.touches[0].clientY - pullStart; }, { passive: true });
+document.addEventListener("touchend", () => { const go2 = pullStart != null && pullDist > 80; pullStart = null; pullDist = 0; if (go2) refreshContent(); }, { passive: true });
+
+const S = { me: "viral", mode: "connecting", canWrite: true, stale: false, gita: null, gitaErr: false,
+  data: { marks: {}, comments: {}, messages: {}, profiles: {}, explanations: {} } };
+const UI = { screen: "home", from: "home", sheet: null, sheetItem: null, cat: "all", dailyIdx: 0, text: "gita", ch: 2, v: 47,
+  menuText: "gita", menuCh: 2, openId: "sacks", profTab: "liked", act: "both", toast: "", drafts: {}, lockUntil: 0, editingBio: false, explaining: false };
+let db = null, sample = null, toastT = 0, lockT = 0, lastKey = "", lastChatN = 0;
+const vcache = {};
+
+const esc = s => String(s == null ? "" : s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+const other = () => (S.me === "viral" ? "ankita" : "viral");
+const ago = ts => { const d = (Date.now() - ts) / 1000; if (d < 60) return "just now"; if (d < 3600) return Math.floor(d / 60) + "m ago"; if (d < 86400) return Math.floor(d / 3600) + "h ago"; return Math.floor(d / 86400) + "d ago"; };
+const day = ts => { try { return new Date(ts).toLocaleDateString("en-GB", { day: "numeric", month: "short" }); } catch (e) { return ""; } };
+const gv = (c, v) => (S.gita ? S.gita[c + "-" + v] : null);
+const chLen = c => (S.gita ? S.gitaLens[c] : [47, 72, 43, 42, 29, 47, 30, 28, 34, 42, 55, 20, 35, 27, 20, 24, 28, 78][c - 1]);
+
+function verseItem(c, v) {
+  const id = "bg-" + c + "-" + v;
+  const k = c + "-" + v, cur = CUR[k], g = gv(c, v), pal = VPAL[(c - 1) % VPAL.length];
+  const en = g ? g.en : "";
+  return { id, type: "verse", c: "vedic", text: "gita", ch: c, v, title: cur ? cur.title : "Gita " + c + "." + v, short: "Gita " + c + "." + v,
+    source: "Bhagavad Gita", meta: "Chapter " + c + " · Verse " + v, sky: pal[0], ground: pal[1], sun: pal[2], thumbBg: pal[1], thumbFg: "#fff",
+    obj: wheel(pal[3]), tags: "#gita #chapter" + c,
+    blurb: cur ? cur.plain : (en.split(/(?<=[.;?!])\s/)[0] || "Chapter " + c + ", verse " + v + "."),
+    synopsis: cur ? cur.plain : (en || CHAPTERS[c - 1][2]),
+    why: "From Chapter " + c + ", " + CHAPTERS[c - 1][1] + ": " + CHAPTERS[c - 1][2] };
+}
+function item(id) {
+  if (CAT[id]) return CAT[id];
+  const m = /^bg-(\d+)-(\d+)$/.exec(id || "");
+  if (m) { const k = id + (S.gita ? "+" : ""); return vcache[k] || (vcache[k] = verseItem(+m[1], +m[2])); }
+  return null;
+}
+const mk = (kind, who, id) => kind + "." + who + "." + id;
+const has = (kind, who, id) => !!S.data.marks[mk(kind, who, id)];
+const marksOf = (kind, who) => Object.values(S.data.marks).filter(m => m && m.kind === kind && m.by === who).sort((a, b) => b.at - a.at);
+const commentsOn = id => Object.values(S.data.comments).filter(c => c && c.item === id).sort((a, b) => a.at - b.at);
+
+/* ---------- storage ---------- */
+function saveLocal() { if (S.mode !== "local") return; try { localStorage.setItem("vidya-local-v1", JSON.stringify({ me: S.me, data: S.data })); } catch (e) {} }
+function loadLocal() { try { const s = JSON.parse(localStorage.getItem("vidya-local-v1") || "null"); if (s) { S.data = Object.assign(S.data, s.data || {}); S.me = s.me || "viral"; } } catch (e) {} }
+function onWriteErr(e) {
+  const code = e && e.code;
+  if (code === "invalid_argument") { S.canWrite = false; flash("You can read but not save. Ask Viral to make you an Editor."); }
+  else if (code === "quota_exceeded") flash("Storage is full. Ask Claude to tidy old messages.");
+  else flash("Couldn’t save. Check your connection.");
+  render();
+}
+async function put(col, id, body) {
+  if (!S.canWrite) { flash("You can read but not save. Ask Viral to make you an Editor."); return; }
+  S.data[col] = Object.assign({}, S.data[col], { [id]: body });
+  render();
+  if (db) { try { await db.collection(col).doc(id).set(body); } catch (e) { onWriteErr(e); } } else saveLocal();
+}
+async function del(col, id) {
+  if (!S.canWrite) { flash("You can read but not save. Ask Viral to make you an Editor."); return; }
+  const next = Object.assign({}, S.data[col]); delete next[id]; S.data[col] = next;
+  render();
+  if (db) { try { await db.collection(col).doc(id).delete(); } catch (e) { onWriteErr(e); } } else saveLocal();
+}
+const newId = () => Date.now().toString(36) + Math.random().toString(36).slice(2, 7);
+
+/* ---------- actions ---------- */
+function flash(msg) { UI.toast = msg; clearTimeout(toastT); toastT = setTimeout(() => { UI.toast = ""; render(); }, 2000); render(); }
+function toggle(kind, id, msgOn, msgOff) {
+  const key = mk(kind, S.me, id);
+  if (S.data.marks[key]) { del("marks", key); if (msgOff) flash(msgOff); }
+  else { put("marks", key, { kind, by: S.me, item: id, at: Date.now() }); if (msgOn) flash(msgOn); }
+}
+function leaveChat() {
+  if (UI.screen === "chat" && db !== undefined) markChatRead();
+}
+function markChatRead() {
+  const prof = S.data.profiles[S.me] || {};
+  const newest = Object.values(S.data.messages).filter(m => m && m.from === other()).reduce((a, m) => Math.max(a, m.at), 0);
+  if (newest > (prof.lastRead || 0)) put("profiles", S.me, Object.assign({}, prof, { lastRead: Date.now() }));
+}
+function go(screen, extra) {
+  if (UI.screen === "chat" && screen !== "chat") markChatRead();
+  const from = UI.screen === screen ? UI.from : UI.screen;
+  Object.assign(UI, { screen, from, sheet: null }, extra || {});
+  if (screen === "scripture") startLock();
+  if (screen === "chat") { markChatRead(); lastChatN = -1; }
+  render();
+}
+function openItem(id) {
+  const it = item(id); if (!it) return;
+  if (it.type === "book") go("book", { openId: id });
+  else if (it.type === "art" || it.type === "exercise") go("article", { openId: id });
+  else if (it.text === "isha") go("scripture", { text: "isha" });
+  else go("scripture", { text: "gita", ch: it.ch, v: it.v });
+}
+function startLock() {
+  UI.lockUntil = Date.now() + LOCK_MS;
+  clearInterval(lockT);
+  lockT = setInterval(() => {
+    const left = UI.lockUntil - Date.now();
+    if (left <= 0 || UI.screen !== "scripture") { clearInterval(lockT); UI.lockUntil = 0; render(); return; }
+    const n = document.getElementById("lockN"), b = document.getElementById("lockB");
+    if (n) n.textContent = Math.ceil(left / 1000) + "s";
+    if (b) b.style.width = (100 - (left / LOCK_MS) * 100).toFixed(1) + "%";
+  }, 250);
+}
+const locked = () => UI.screen === "scripture" && Date.now() < UI.lockUntil;
+function exportText() {
+  const nm = id => P[id] ? P[id].name : id;
+  const ttl = id => { const it = item(id); return it ? it.title : id; };
+  const dt = t => { try { return new Date(t).toLocaleString("en-GB", { dateStyle: "medium", timeStyle: "short" }); } catch (e) { return ""; } };
+  const L = ["VIDYA EXPORT", "Exported " + dt(Date.now()), "This phone only. Each person's entries are listed separately.", ""];
+  [["like", "Liked"], ["save", "Saved"], ["read", "Marked as read"], ["want", "Want to read"]].forEach(([k, label]) => {
+    L.push("== " + label.toUpperCase() + " ==");
+    ["viral", "ankita"].forEach(w => {
+      const list = marksOf(k, w);
+      L.push(nm(w) + " (" + list.length + ")");
+      list.forEach(m => L.push("  - " + ttl(m.item) + "  [" + dt(m.at) + "]"));
+    });
+    L.push("");
+  });
+  L.push("== COMMENTS ==");
+  Object.values(S.data.comments).filter(Boolean).sort((a, b) => a.at - b.at).forEach(c => {
+    L.push("[" + dt(c.at) + "] " + nm(c.by) + " on " + ttl(c.item)); L.push("  " + c.text); L.push("");
+  });
+  L.push("== MESSAGES ==");
+  Object.values(S.data.messages).filter(Boolean).sort((a, b) => a.at - b.at).forEach(m => {
+    L.push("[" + dt(m.at) + "] " + nm(m.from) + (m.item ? " shared " + ttl(m.item) : "") + ":"); L.push("  " + m.text); L.push("");
+  });
+  L.push("== NOTES ==");
+  ["viral", "ankita"].forEach(w => { const b = (S.data.profiles[w] || {}).bio; if (b) L.push(nm(w) + ": " + b); });
+  return L.join("\n") + "\n";
+}
+async function exportData() {
+  const name = "vidya-export-" + new Date().toISOString().slice(0, 10) + ".txt";
+  try { await window.VidyaNative.shareText(name, exportText()); flash("Export ready"); }
+  catch (e) { flash("Couldn’t export"); }
+}
+function gotoVerse(c, v) { UI.text = "gita"; UI.ch = c; UI.v = v; UI.sheet = null; startLock(); render(); const sc = document.querySelector(".sc"); if (sc) sc.scrollTop = 0; }
+function stepVerse(d) {
+  if (UI.text !== "gita") return;
+  let c = UI.ch, v = UI.v + d;
+  if (v < 1) { c = c > 1 ? c - 1 : 18; v = chLen(c); }
+  else if (v > chLen(c)) { c = c < 18 ? c + 1 : 1; v = 1; }
+  gotoVerse(c, v);
+}
+async function explain() {
+  const c = UI.ch, v = UI.v, g = gv(c, v); if (!g || UI.explaining) return;
+  if (!sample) { try { sample = typeof claude !== "undefined" ? await claude.use("sample") : null; } catch (e) { sample = null; } }
+  if (!sample) { flash("Explanations aren’t available here."); return; }
+  UI.explaining = true; render();
+  const prompt = "You explain Bhagavad Gita verses to a curious modern couple learning on their own. Verse " + c + "." + v + " (Chapter " + c + ", " + CHAPTERS[c - 1][0] + ").\nSanskrit: " + g.sa + "\nTransliteration: " + g.tr + "\nTranslation (Shri Purohit Swami): " + g.en +
+    "\nReply with JSON only: {\"plain\": one-sentence plain-English meaning, \"exp\": [two short paragraphs: context in the dialogue, then the core idea], \"daily\": one practical sentence for daily life}. Be accurate to traditional readings, warm and clear, no Sanskrit beyond key terms.";
+  try {
+    const r = await sample(prompt, { modelTier: "default" });
+    const t = (r && r.text) || "";
+    const j = JSON.parse(t.slice(t.indexOf("{"), t.lastIndexOf("}") + 1));
+    if (!Array.isArray(j.exp)) throw new Error("shape");
+    await put("explanations", "bg-" + c + "-" + v, { plain: String(j.plain || ""), exp: j.exp.slice(0, 3).map(String), daily: String(j.daily || ""), by: S.me, at: Date.now() });
+  } catch (e) {
+    flash(e && e.code === "rate_limited" ? "Too many requests. Try again in a minute." : e && e.code === "not_granted" ? "Explanations need permission." : "Couldn’t get an explanation. Try again.");
+  }
+  UI.explaining = false; render();
+}
+
+/* ---------- icons ---------- */
+const sv = (p, s = 26, f = "none", w = 1.8) => `<svg aria-hidden="true" width="${s}" height="${s}" viewBox="0 0 24 24" fill="${f}" stroke="currentColor" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round">${p}</svg>`;
+const I = {
+  heart: (s, f) => sv('<path d="M12 20s-7-4.5-9-9a4.8 4.8 0 0 1 9-3 4.8 4.8 0 0 1 9 3c-2 4.5-9 9-9 9z"/>', s, f),
+  chat: s => sv('<path d="M21 12a8.5 8.5 0 0 1-12.5 7.5L3 21l1.5-5.5A8.5 8.5 0 1 1 21 12z"/>', s),
+  send: s => sv('<path d="M22 3 10 14M22 3l-7 18-5-7-7-5z"/>', s),
+  save: (s, f) => sv('<path d="M6 3h12v18l-6-4-6 4z"/>', s, f),
+  home: s => sv('<path d="M3 10.5 12 3l9 7.5V21h-6v-6H9v6H3z"/>', s),
+  search: s => sv('<circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/>', s),
+  play: s => sv('<rect x="3" y="3" width="18" height="18" rx="4"/><path d="m10 8.5 5.5 3.5-5.5 3.5z"/>', s),
+  book: s => sv('<path d="M2 5h7a3 3 0 0 1 3 3v12a2 2 0 0 0-2-2H2zM22 5h-7a3 3 0 0 0-3 3v12a2 2 0 0 1 2-2h8z"/>', s),
+  back: s => sv('<path d="M15 5l-7 7 7 7"/>', s, "none", 2),
+  list: s => sv('<path d="M8 6h13M8 12h13M8 18h13M3.5 6h.01M3.5 12h.01M3.5 18h.01"/>', s, "none", 2),
+  x: s => sv('<path d="M6 6l12 12M18 6 6 18"/>', s, "none", 2),
+  up: s => sv('<path d="M6 15l6-6 6 6"/>', s, "none", 2.2),
+  down: s => sv('<path d="M6 9l6 6 6-6"/>', s, "none", 2.2),
+  menu: s => sv('<path d="M4 7h16M4 12h16M4 17h16"/>', s),
+  check: s => sv('<path d="m5 12 5 5 9-10"/>', s, "none", 3),
+  spark: s => sv('<path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5 18 18M6 18l2.5-2.5M15.5 8.5 18 6"/>', s)
+};
+const av = (who, s, fs) => `<span class="av" style="width:${s}px;height:${s}px;font-size:${fs}px;background:${P[who].color}">${P[who].initial}</span>`;
+
+/* ---------- pieces ---------- */
+function deco(it) {
+  const me = S.me, o = other();
+  const liked = has("like", me, it.id), saved = has("save", me, it.id);
+  const oL = has("like", o, it.id), oS = has("save", o, it.id);
+  const n = commentsOn(it.id).length, on = P[o].name;
+  return Object.assign({}, it, { liked, saved,
+    social: oL && oS ? on + " liked and saved this" : oL ? "Liked by " + on : oS ? "Saved by " + on : "",
+    commentLabel: n ? "View " + (n === 1 ? "1 comment" : "all " + n + " comments") : "Add a comment", n });
+}
+function coverHTML(it, w, h, au, ti, pad) {
+  return `<span class="cover" style="width:${w};height:${h};padding:${pad};background:${it.bg};color:${it.fg}"><span class="au" style="font-size:${au}px">${esc(it.author)}</span><span class="ti" style="font-size:${ti}px">${esc(it.title)}</span><span style="position:absolute;${it.motif}"></span></span>`;
+}
+function illHTML(it, h, label) {
+  if (it.images && it.images.length) return `<span class="ill" role="img" aria-label="${esc("Picture for " + (it.short || it.title))}" style="display:block;position:relative;height:${h};background:#fff"><img src="${esc(it.images[0])}" alt="" loading="lazy" style="position:absolute;inset:0;width:100%;height:100%;object-fit:contain">${label || ""}</span>`;
+  return `<span class="ill" role="img" aria-label="${esc("Illustration for " + (it.short || it.title))}" style="display:block;height:${h};background:${it.sky}"><span style="left:0;right:0;bottom:0;height:34%;background:${it.ground}"></span><span style="width:22%;aspect-ratio:1;border-radius:50%;right:10%;top:12%;background:${it.sun}"></span><span style="${it.obj}"></span>${label || ""}</span>`;
+}
+function visual(it, big) {
+  if (it.type === "book") return big
+    ? `<span style="display:flex;height:360px;background:${it.tileBg};align-items:center;justify-content:center">${coverHTML(it, "192px", "288px", 10, 22, "20px 16px")}</span>`
+    : coverHTML(it, "84px", "126px", 6, 10, "8px 7px");
+  return big ? illHTML(it, "300px") : `<span style="width:104px;height:104px;flex:none;border-radius:10px;overflow:hidden;display:block">${illHTML(it, "104px")}</span>`;
+}
+function actionsRow(d, dark) {
+  const lc = d.liked ? (dark ? "#F87171" : "#DC2626") : "currentColor";
+  return `<button class="ib" data-act="like" data-id="${d.id}" aria-pressed="${d.liked}" aria-label="${d.liked ? "Unlike" : "Like"}" style="color:${lc}">${I.heart(26, d.liked ? lc : "none")}</button>
+<button class="ib" data-act="comment" data-id="${d.id}" aria-label="Comments">${I.chat(25)}</button>
+<button class="ib" data-act="share" data-id="${d.id}" aria-label="Send to ${P[other()].name}">${I.send(25)}</button>
+<button class="ib" data-act="save" data-id="${d.id}" aria-pressed="${d.saved}" aria-label="${d.saved ? "Remove from saved" : "Save"}" style="margin-left:auto">${I.save(25, d.saved ? "currentColor" : "none")}</button>`;
+}
+function thumb(it) { return `<span class="thumb" style="background:${it.thumbBg};color:${it.thumbFg || "#fff"}">${esc(it.short)}</span>`; }
+function unread() {
+  const lr = (S.data.profiles[S.me] || {}).lastRead || 0;
+  return Object.values(S.data.messages).filter(m => m && m.from === other() && m.at > lr).length;
+}
+
+/* ---------- screens ---------- */
+function vHome() {
+  const o = other(), u = unread();
+  const stories = [["bias", "Mindset", "Bias", "#1E3A5F", "#fff"], ["mind", "Mind", "Brain", "#0F766E", "#fff"], ["funny", "Laugh", "Funny", "#FACC15", "#111"], ["art", "Art", "Art", "#7C3AED", "#fff"], ["exercise", "Fitness", "Fit", "#15803D", "#fff"], ["vedic", "Gita", "Gita", "#9A3412", "#fff"], ["picks", P[o].name + "’s picks", P[o].initial, P[o].color, "#fff"]];
+  return `<div class="scr"><header class="hd"><span class="logo" style="flex:1">Vidya</span>
+<button class="ib" data-act="go" data-to="activity" aria-label="Activity and liked history">${I.heart(26)}</button>
+<button class="ib" data-act="go" data-to="chat" aria-label="${u ? "Messages, " + u + " unread" : "Messages with " + P[o].name}">${I.send(26)}${u ? `<span style="position:absolute;top:4px;right:2px;min-width:18px;height:18px;border-radius:9px;background:#DC2626;color:#fff;font-size:11px;font-weight:700;display:flex;align-items:center;justify-content:center;padding:0 4px">${u}</span>` : ""}</button></header>
+${banner()}<div class="sc"><nav aria-label="Topics" style="display:flex;gap:14px;padding:12px 14px;overflow-x:auto;border-bottom:1px solid var(--line)">
+${stories.map(([k, l, s, bg, fg]) => `<button data-act="story" data-cat="${k}" style="display:flex;flex-direction:column;align-items:center;gap:6px;width:68px;flex:none"><span style="width:62px;height:62px;border-radius:50%;border:2.5px solid ${k === "picks" ? P[o].color : "#C2410C"};padding:3px;display:flex"><span style="flex:1;border-radius:50%;background:${bg};color:${fg};display:flex;align-items:center;justify-content:center;font-weight:700;font-size:13px">${esc(s)}</span></span><span style="font-size:11px;white-space:nowrap">${esc(l)}</span></button>`).join("")}
+</nav>${FEED.map(id => item(id)).filter(Boolean).map(deco).map(d => {
+    const cat = CATS[d.c];
+    return `<article class="post"><div class="ph"><span class="av" style="width:34px;height:34px;font-size:10px;background:${cat[3]}">${d.type === "book" ? "Book" : cat[4]}</span><div style="flex:1"><b>${esc(d.source)}</b><small>${esc(d.meta)}</small></div></div>
+<button data-act="open" data-id="${d.id}" aria-label="${esc("Open " + d.title)}" style="display:block;width:100%">${visual(d, true)}</button>
+<div class="acts">${actionsRow(d)}</div><div class="cap">${d.social ? `<div style="font-weight:600;margin-bottom:4px">${esc(d.social)}</div>` : ""}
+<div><b>${esc(d.title)}</b> · ${esc(d.type === "book" ? d.year + " · " + d.author : d.meta)}. ${esc(d.blurb)} <button class="lnk" data-act="open" data-id="${d.id}">more</button></div>
+<button class="lnk" data-act="comment" data-id="${d.id}">${esc(d.commentLabel)}</button><div class="tags">${esc(d.tags)}</div></div></article>`;
+  }).join("")}<p class="empty">You’re all caught up</p></div></div>`;
+}
+function exploreItems() {
+  const o = other(), q = (UI.drafts.q || "").trim().toLowerCase();
+  const pool = Object.values(CAT).concat(["bg-1-1", "bg-2-14", "bg-2-20", "bg-2-47", "bg-2-48", "bg-3-35", "bg-4-7", "bg-6-5", "bg-9-26", "bg-18-66"].map(item));
+  if (UI.cat === "picks") marksOf("save", o).forEach(m => { if (!pool.find(p => p.id === m.item) && item(m.item)) pool.push(item(m.item)); });
+  return pool.filter(it => (UI.cat === "all" || (UI.cat === "picks" ? has("save", o, it.id) : it.c === UI.cat)) &&
+    (!q || (it.title + " " + (it.author || "") + " " + it.source + " " + it.c).toLowerCase().includes(q)));
+}
+function vExplore() {
+  const o = other(), list = exploreItems();
+  const chips = [["all", "All"], ["bias", "Challenging bias"], ["mind", "Mind & brain"], ["funny", "Funny, with a moral"], ["art", "Art"], ["exercise", "Exercises"], ["vedic", "Vedic"], ["picks", P[o].name + "’s picks"]];
+  return `<div class="scr"><header style="flex:none;padding:10px 14px 8px;display:flex;flex-direction:column;gap:10px"><h1 style="margin:0;font-size:22px">Explore</h1>
+<div style="display:flex;align-items:center;gap:8px;height:42px;background:var(--soft);border-radius:10px;padding:0 12px">${I.search(18)}<input id="q" data-in="q" aria-label="Search" value="${esc(UI.drafts.q || "")}" placeholder="Search books, authors, art, verses" style="flex:1;border:0;background:none;outline:none">${UI.drafts.q ? `<button data-act="clearq" style="font-size:13px;color:var(--mut);height:36px">Clear</button>` : ""}</div>
+<div class="chips" role="group" aria-label="Categories">${chips.map(([k, l]) => `<button class="chip${UI.cat === k ? " on" : ""}" aria-pressed="${UI.cat === k}" data-act="cat" data-cat="${k}">${esc(l)}</button>`).join("")}</div></header>
+<div class="sc"><div class="grid3">${list.map(deco).map(t => `<button class="tile" data-act="quick" data-id="${t.id}" aria-label="${esc(t.source + ": " + t.title + ". Quick look")}" style="background:${t.type === "book" ? t.tileBg : t.sky}">
+${t.type === "book" ? `<span style="position:absolute;inset:10px 14px;display:flex">${coverHTML(t, "100%", "100%", 7, 12, "10px 8px")}</span>` : `${illHTML(t, "100%")}<span class="lab" style="position:absolute"><span style="display:block;font-size:8px;font-weight:600;letter-spacing:1px;text-transform:uppercase">${esc(t.source)}</span><span style="display:block;font-size:11px;font-weight:700;line-height:1.2;margin-top:2px">${esc(t.short)}</span></span>`}
+${t.saved ? `<span aria-hidden="true" style="position:absolute;top:6px;right:6px;width:22px;height:22px;border-radius:50%;background:#fff;color:#111;display:flex;align-items:center;justify-content:center">${I.save(12, "#111")}</span>` : ""}</button>`).join("")}</div>
+${list.length ? "" : `<p class="empty">${UI.cat === "picks" && !UI.drafts.q ? esc(P[o].name) + " hasn’t saved anything yet." : "No matches. Try another word or category."}</p>`}
+<p class="empty" style="padding:16px;font-size:12px">Tap any cover or image for a quick look</p></div></div>`;
+}
+function vDaily() {
+  const i = UI.dailyIdx % DAILY.length, d = deco(item(DAILY[i])), g = d.type === "verse" && d.text === "gita" ? gv(d.ch, d.v) : null;
+  const bgs = { verse: "#7C2D12", book: d.bg && d.fg === "#fff" ? d.bg : "#1E3A8A", art: "#4C1D95" };
+  const sa = d.text === "isha" ? ISHA.sa : g ? g.sa : "";
+  return `<div class="scr daily"><header style="height:56px;flex:none;padding:0 16px;display:flex;align-items:center;justify-content:space-between"><h1 style="margin:0;font-size:20px">Daily</h1><span style="font-size:12px;color:#d4d4d4">${i + 1} of ${DAILY.length} today</span></header>
+<div aria-hidden="true" style="display:flex;gap:4px;padding:0 16px">${DAILY.map((x, k) => `<span style="flex:1;height:3px;border-radius:2px;background:${k <= i ? "#fff" : "#404040"}"></span>`).join("")}</div>
+<div style="flex:1;position:relative;display:flex;min-height:0"><div style="flex:1;margin:14px 66px 10px 16px;border-radius:20px;background:${bgs[d.type]};padding:24px 20px;display:flex;flex-direction:column;justify-content:center;gap:14px;overflow-y:auto">
+<span style="font-size:11px;font-weight:600;letter-spacing:1.5px;text-transform:uppercase;color:#FDE68A">${esc(d.source)}</span>
+${sa ? `<p lang="sa" style="margin:0;font-family:'Noto Serif Devanagari',serif;font-size:19px;line-height:1.7;white-space:pre-line">${esc(sa)}</p>` : ""}
+<h2 style="margin:0;font-size:21px;line-height:1.3">${esc(d.type === "book" ? d.title + " (" + d.year + ")" : d.title)}</h2><p style="margin:0;font-size:15px;line-height:1.55;color:#f5f5f5">${esc(d.synopsis)}</p>
+<button class="btn" data-act="open" data-id="${d.id}" style="align-self:flex-start;border-radius:999px;background:#fff;color:#111">${d.type === "book" ? "Open full card" : d.type === "exercise" ? "Open the exercise" : d.type === "art" ? "Read the story" : "Read the explanation"}</button></div>
+<div style="position:absolute;right:8px;bottom:14px;display:flex;flex-direction:column;gap:6px;align-items:center;color:#fff">${actionsRow(d, true).replace('style="margin-left:auto"', "")}
+<button class="ib" data-act="dprev" aria-label="Previous lesson" style="border-radius:50%;border:1px solid #525252">${I.up(22)}</button><button class="ib" data-act="dnext" aria-label="Next lesson" style="border-radius:50%;background:#fff;color:#111">${I.down(22)}</button></div></div>
+<p style="margin:0 0 8px;text-align:center;font-size:12px;color:#a3a3a3">Use the arrows for the previous or next lesson</p></div>`;
+}
+function vScripture() {
+  const L = locked(), dis = L ? " disabled" : "";
+  const left = Math.max(0, Math.ceil((UI.lockUntil - Date.now()) / 1000));
+  let head, body, id;
+  if (UI.text === "isha") {
+    id = "isha-1"; head = ["Isha Upanishad", "Verse 1 · more verses coming"];
+    const d = deco(ISHA);
+    body = verseBody(d, { sa: ISHA.sa, tr: ISHA.tr, en: "" }, { plain: ISHA.plain, exp: ISHA.exp, daily: ISHA.daily }, false, dis);
+  } else if (!S.gita) {
+    head = ["Bhagavad Gita", S.gitaErr ? "Couldn’t load the text" : "Loading the text…"];
+    body = `<p class="empty">${S.gitaErr ? "The Gita text didn’t load. Check your connection and reopen the app." : "Loading all 18 chapters…"}</p>`;
+  } else {
+    const c = UI.ch, v = UI.v; id = "bg-" + c + "-" + v;
+    const d = deco(item(id)), g = gv(c, v), cur = CUR[c + "-" + v], ai = S.data.explanations[id];
+    head = ["Bhagavad Gita", "Chapter " + c + " · " + CHAPTERS[c - 1][0]];
+    body = verseBody(d, g, cur || ai || null, !cur && !!ai, dis, c, v);
+  }
+  const sd = id ? deco(item(id)) : null;
+  return `<div class="scr"><header class="hd" style="padding-left:6px"><button class="ib" data-act="back" aria-label="Back"${dis}>${I.back(24)}</button>
+<div style="flex:1"><h1 style="font-size:16px;flex:none">${esc(head[0])}</h1><div style="font-size:11px;color:var(--mut)">${esc(head[1])}</div></div>
+<button class="ib" data-act="vmenu" aria-label="Chapters and verses"${dis}>${I.list(23)}</button>
+${sd ? `<button class="ib" data-act="save" data-id="${sd.id}" aria-pressed="${sd.saved}" aria-label="${sd.saved ? "Remove from saved" : "Save verse"}"${dis}>${I.save(23, sd.saved ? "currentColor" : "none")}</button>` : ""}</header>
+${L ? `<div class="lock" role="status">${I.book(18)}<span>Reading time</span><i><b id="lockB" style="width:${(100 - (left * 1000 / LOCK_MS) * 100).toFixed(1)}%"></b></i><span id="lockN">${left}s</span></div>` : ""}
+<div class="sc">${body}</div></div>`;
+}
+function verseBody(d, g, ex, isAI, dis, c, v) {
+  const prog = c ? `<div style="display:flex;align-items:center;justify-content:space-between"><h2 style="margin:0;font-size:18px">Verse ${c}.${v}</h2><span style="font-size:12px;color:var(--mut)">${v} of ${chLen(c)}</span></div>
+<div aria-hidden="true" style="height:4px;background:var(--soft);border-radius:2px"><div style="height:4px;background:var(--ved);border-radius:2px;width:${Math.round(v / chLen(c) * 100)}%"></div></div>
+${v === 1 ? `<p style="margin:0;font-size:14px;color:var(--mut)"><b style="color:var(--ink)">Chapter ${c}: ${esc(CHAPTERS[c - 1][1])}.</b> ${esc(CHAPTERS[c - 1][2])}</p>` : ""}` : `<h2 style="margin:0;font-size:18px">Verse 1</h2>`;
+  const explBlock = ex ? `<section class="sec"><h3>In plain words</h3><p style="margin:0;font-size:15px;line-height:1.55">${esc(ex.plain)}</p></section>
+<section class="sec"><h3>Explanation</h3>${(ex.exp || []).map(p => `<p style="margin:0 0 10px;font-size:15px;line-height:1.6">${esc(p)}</p>`).join("")}${isAI ? `<p style="margin:0;font-size:11px;color:var(--mut)">Saved explanation · ${day(ex.at)}</p>` : ""}</section>
+<section style="border:1px solid light-dark(#FED7AA,#4a2a14);border-radius:14px;padding:14px"><h3 style="margin:0 0 6px;font-size:14px">In daily life</h3><p style="margin:0;font-size:14px;line-height:1.55">${esc(ex.daily)}</p></section>`
+    : c ? `<section style="background:var(--card);border-radius:14px;padding:14px;display:flex;flex-direction:column;gap:10px"><p style="margin:0;font-size:14px;color:var(--mut)">A plain-words explanation for this verse is coming in a later update. Read the translation above.</p></section>` : "";
+  return `${illHTML(d, "150px", `<span style="left:14px;bottom:10px;color:#fff;font-weight:700;font-size:13px;text-shadow:0 1px 3px rgba(0,0,0,.5)">${esc(d.meta)}</span>`)}
+<article style="padding:18px 18px 28px;display:flex;flex-direction:column;gap:16px">${prog}
+<div style="background:var(--vedbg);border-radius:14px;padding:16px"><p class="sa" lang="sa">${esc(g.sa)}</p><p class="tr">${esc(g.tr)}</p>
+<button class="ib" data-act="chant" data-src="${c ? `content/audio/gita/${c}-${v}.mp3` : "content/audio/isha/1.mp3"}" aria-label="Play Sanskrit chant for this verse" style="margin-top:8px;display:flex;align-items:center;gap:6px;font-size:13px">${I.play ? I.play(18) : "▶"} Play chant</button></div>
+${g.en ? `<section class="sec"><h3>Translation</h3><p style="margin:0;font-size:15px;line-height:1.55">${esc(g.en)}</p><p style="margin:4px 0 0;font-size:11px;color:var(--mut)">Shri Purohit Swami (1935)</p></section>` : ""}
+${explBlock}
+<div style="display:flex;align-items:center;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+<button class="ib" data-act="like" data-id="${d.id}" aria-pressed="${d.liked}" aria-label="${d.liked ? "Unlike" : "Like"}" style="color:${d.liked ? "#DC2626" : "currentColor"}"${dis}>${I.heart(25, d.liked ? "#DC2626" : "none")}</button>
+<button class="btn" data-act="comment" data-id="${d.id}" style="background:none;padding:0 8px"${dis}>${I.chat(22)}${d.n || "Comment"}</button>
+<button class="btn" data-act="share" data-id="${d.id}" style="background:none;padding:0 8px;margin-left:auto"${dis}>${I.send(21)}Send to ${esc(P[other()].name)}</button></div>
+${c ? `<div style="display:flex;gap:10px"><button class="btn" data-act="vprev" style="flex:1"${dis}>Previous</button><button class="btn pri" data-act="vnext" style="flex:1;background:var(--ved);color:var(--bg)"${dis}>Next verse</button></div>` : ""}</article>`;
+}
+function vProfile() {
+  const me = S.me, o = other(), prof = S.data.profiles[me] || {};
+  const liked = marksOf("like", me), saved = marksOf("save", me), reads = marksOf("read", me), wants = marksOf("want", me).filter(w => !has("read", me, w.item));
+  const tab = UI.profTab;
+  let content = "";
+  if (tab === "saved") content = saved.length ? `<div class="grid3">${saved.map(m => { const it = item(m.item); return it ? `<button data-act="open" data-id="${it.id}" style="height:150px;background:${it.thumbBg};color:${it.thumbFg || "#fff"};padding:10px;display:flex;flex-direction:column;justify-content:flex-end;gap:4px"><span style="font-size:12px;font-weight:700;line-height:1.2">${esc(it.short)}</span><span style="font-size:10px">Saved ${day(m.at)}</span></button>` : ""; }).join("")}</div>` : `<p class="empty">Nothing saved yet. Tap the bookmark on any post.</p>`;
+  else {
+    let rows = [];
+    if (tab === "liked") rows = liked.map(m => [m.item, item(m.item) && item(m.item).title, (item(m.item) || {}).source + " · liked " + ago(m.at) + " (" + day(m.at) + ")", true]);
+    if (tab === "read") rows = reads.map(m => [m.item, (item(m.item) || {}).title, "Finished " + day(m.at), false]).concat(wants.map(m => [m.item, (item(m.item) || {}).title, "Want to read · added " + day(m.at), false]));
+    if (tab === "notes") rows = Object.values(S.data.comments).filter(c => c && c.by === me).sort((a, b) => b.at - a.at).map(c => [c.item, "“" + c.text + "”", "On " + ((item(c.item) || {}).short || "a post") + " · " + ago(c.at), false]);
+    rows = rows.filter(r => item(r[0]));
+    const emp = { liked: "Your liked history will appear here.", read: "Mark books as read or want to read from a book card.", notes: "Comments and notes you write will appear here." }[tab];
+    content = rows.length ? rows.map(([id, t, sub, unl]) => `<div class="row"><button data-act="open" data-id="${id}" aria-label="${esc("Open " + item(id).short)}">${thumb(item(id))}</button><button data-act="open" data-id="${id}" style="flex:1"><div style="font-size:14px;font-weight:600;line-height:1.3">${esc(t)}</div><div style="font-size:12px;color:var(--mut);margin-top:2px">${esc(sub)}</div></button>${unl ? `<button class="btn" data-act="like" data-id="${id}" style="height:34px;font-size:12px">Unlike</button>` : ""}</div>`).join("") : `<p class="empty">${emp}</p>`;
+  }
+  const sync = S.mode === "local" ? "On this phone only · export to keep a copy" : "Connecting…";
+  return `<div class="scr"><header class="hd" style="border-bottom:0"><h1 style="font-size:20px">${esc(P[me].name)}</h1>${S.mode === "local" ? `<button class="btn" data-act="switch" style="height:36px;font-size:13px">Switch to ${esc(P[o].name)}</button>` : ""}<button class="ib" data-act="sheet" data-sheet="menu" aria-label="Menu">${I.menu(24)}</button></header>
+${banner()}<div class="sc"><section style="padding:4px 16px 14px;display:flex;flex-direction:column;gap:12px">
+<div style="display:flex;align-items:center;gap:20px">${av(me, 80, 30)}<div class="grid3" style="flex:1;text-align:center;gap:0">
+${[["liked", liked.length, "Liked"], ["saved", saved.length, "Saved"], ["read", reads.length, "Read"]].map(([k, n, l]) => `<button data-act="ptab" data-tab="${k}" style="text-align:center"><div style="font-size:18px;font-weight:700">${n}</div><div style="font-size:12px;color:var(--mut)">${l}</div></button>`).join("")}</div></div>
+${UI.editingBio ? `<form data-form="bio" style="display:flex;gap:8px"><input id="bio" data-in="bio" class="fld" aria-label="Bio" value="${esc(UI.drafts.bio || "")}" style="border-radius:10px"><button class="btn pri" type="submit">Save</button></form>` : `<div style="font-size:14px"><b>${esc(P[me].name)}</b><br>${esc(prof.bio || "Learning together on Vidya.")}</div>`}
+<div style="font-size:12px;color:var(--mut);display:flex;align-items:center;gap:6px"><span style="width:8px;height:8px;border-radius:4px;background:${S.mode === "sync" && S.canWrite ? "#16A34A" : "#D97706"}"></span>${esc(sync)}</div>
+<div style="display:flex;gap:8px"><button class="btn" data-act="editbio" style="flex:1;height:38px;font-size:13px">${UI.editingBio ? "Cancel" : "Edit profile"}</button><button class="btn" data-act="go" data-to="chat" style="flex:1;height:38px;font-size:13px">${I.send(16)}Message ${esc(P[o].name)}</button></div>
+<button data-act="story" data-cat="picks" style="display:flex;align-items:center;gap:12px;padding:10px;border-radius:12px;background:var(--card)">${av(o, 40, 16)}<span style="flex:1"><b style="display:block;font-size:14px">${esc(P[o].name)}</b><span style="font-size:12px;color:var(--mut)">${marksOf("like", o).length} liked · ${marksOf("save", o).length} saved · ${marksOf("read", o).length} read</span></span><span style="font-size:12px;font-weight:600;color:var(--acc)">See picks</span></button>
+</section><div role="tablist" aria-label="Shelf" style="display:flex;border-top:1px solid var(--line)">${[["liked", "Liked"], ["saved", "Saved"], ["read", "Read"], ["notes", "Notes"]].map(([k, l]) => `<button role="tab" aria-selected="${tab === k}" data-act="ptab" data-tab="${k}" style="flex:1;height:46px;font-size:13px;font-weight:600;text-align:center;color:${tab === k ? "var(--ink)" : "var(--mut)"};border-bottom:2px solid ${tab === k ? "var(--ink)" : "transparent"}">${l}</button>`).join("")}</div>
+${content}</div></div>`;
+}
+function vBook() {
+  const it = item(UI.openId); const b = deco(it && it.type === "book" ? it : CAT.sacks);
+  const want = has("want", S.me, b.id), read = has("read", S.me, b.id), cat = CATS[b.c], colors = ["#1E3A5F", "#B45309", "#6D28D9", "#111"];
+  return `<div class="scr"><header class="hd" style="padding-left:6px"><button class="ib" data-act="back" aria-label="Back">${I.back(24)}</button><h1>Book</h1><button class="ib" data-act="share" data-id="${b.id}" aria-label="Send to ${P[other()].name}">${I.send(23)}</button></header>
+<div class="sc"><div style="padding:20px 18px 28px;display:flex;flex-direction:column;gap:18px">
+<div style="display:flex;gap:16px;align-items:flex-end">${coverHTML(b, "130px", "195px", 8, 16, "14px 12px")}<div style="display:flex;flex-direction:column;gap:8px"><span class="pill" style="background:${cat[1]};color:${cat[2]}">${esc(cat[0])}</span><h2 style="margin:0;font-size:20px;line-height:1.2">${esc(b.title)}</h2><div style="font-size:13px;color:var(--mut)">${esc(b.author)}</div><div style="font-size:13px;color:var(--mut)">Published ${b.year}</div></div></div>
+<button class="btn" data-act="source" data-id="${b.id}" style="width:100%">View source ↗ <span style="font-weight:400;color:var(--mut)">${esc(b.srcName || "")}</span></button>
+<div style="display:flex;gap:8px"><button class="btn" data-act="want" data-id="${b.id}" aria-pressed="${want}" style="flex:1;background:${want ? "#FFEDD5" : "var(--acc)"};color:${want ? "#9A3412" : "#fff"}">${want ? "On " + esc(P[S.me].name) + "’s list" : "Want to read"}</button><button class="btn" data-act="read" data-id="${b.id}" aria-pressed="${read}" style="flex:1;${read ? "background:#DCFCE7;color:#166534" : ""}">${read ? "Read" : "Mark as read"}</button></div>
+<div style="display:flex;align-items:center;border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin:0 -6px"><button class="ib" data-act="like" data-id="${b.id}" aria-pressed="${b.liked}" aria-label="${b.liked ? "Unlike" : "Like"}" style="color:${b.liked ? "#DC2626" : "currentColor"}">${I.heart(25, b.liked ? "#DC2626" : "none")}</button><button class="ib" data-act="save" data-id="${b.id}" aria-pressed="${b.saved}" aria-label="${b.saved ? "Remove from saved" : "Save"}">${I.save(24, b.saved ? "currentColor" : "none")}</button><span style="flex:1;font-size:12px;color:var(--mut)">${esc(b.social)}</span></div>
+<section><h3 style="margin:0 0 10px;font-size:15px">In five lines</h3><ol style="margin:0;padding-left:20px;display:flex;flex-direction:column;gap:6px">${b.five.map(l => `<li>${esc(l)}</li>`).join("")}</ol></section>
+<section><h3 style="margin:0 0 10px;font-size:15px">More by ${esc(b.author)}</h3>${b.works.length ? `<div style="display:flex;gap:10px;overflow-x:auto;padding-bottom:4px">${b.works.map(([t, y], i) => `<div style="width:92px;flex:none"><div style="height:132px;background:${colors[i % 4]};color:#fff;font-size:11px;font-weight:700;padding:8px;border-radius:2px 4px 4px 2px">${esc(t)}</div><div style="font-size:11px;color:var(--mut);margin-top:4px">${y}</div></div>`).join("")}</div>` : `<p style="margin:0;font-size:13px;color:var(--mut)">${esc(b.worksNote)}</p>`}</section>
+<section style="background:var(--card);border-radius:12px;padding:14px;font-size:13px"><div style="font-weight:600;margin-bottom:6px">Why it fits your categories</div><div style="color:var(--mut)">${esc(b.why)}</div><div style="display:flex;flex-wrap:wrap;gap:6px;margin-top:10px">${["Standalone", "Not a period drama", "Plain language"].map(x => `<span class="ok">${I.check(12)}${x}</span>`).join("")}</div></section>
+<section><h3 style="margin:0 0 10px;font-size:15px">Our notes</h3>${commentsOn(b.id).map(c => `<div style="display:flex;gap:10px;margin-bottom:10px">${av(c.by, 30, 12)}<div style="font-size:14px;line-height:1.45"><b>${esc(P[c.by] ? P[c.by].name : "Someone")}</b> ${esc(c.text)}<div style="font-size:11px;color:var(--mut)">${ago(c.at)}</div></div></div>`).join("")}
+<form data-form="note" data-id="${b.id}" style="display:flex;gap:8px"><input id="note" data-in="note" class="fld" aria-label="Add a note" value="${esc(UI.drafts.note || "")}" placeholder="Add a note for ${esc(P[other()].name)}"><button class="btn" type="submit" style="background:none;color:var(--acc)">Post</button></form></section></div></div></div>`;
+}
+function vArticle() {
+  const it = item(UI.openId); const a = deco(it && (it.type === "art" || it.type === "exercise") ? it : CAT.monet);
+  return `<div class="scr"><header class="hd" style="padding-left:6px"><button class="ib" data-act="back" aria-label="Back">${I.back(24)}</button><h1>Art story</h1><button class="ib" data-act="save" data-id="${a.id}" aria-pressed="${a.saved}" aria-label="${a.saved ? "Remove from saved" : "Save"}">${I.save(23, a.saved ? "currentColor" : "none")}</button></header>
+<div class="sc">${a.images && a.images.length > 1 ? `<div style="display:flex;gap:6px;overflow-x:auto">${a.images.map(s => `<img src="${esc(s)}" alt="" loading="lazy" style="height:230px;flex:none;object-fit:contain;background:#fff">`).join("")}</div>` : illHTML(a, "230px")}<article style="padding:18px 18px 28px;display:flex;flex-direction:column;gap:12px"><h2 style="margin:0;font-size:24px;line-height:1.2">${esc(a.title)}</h2><div style="font-size:12px;color:var(--mut)">${esc(a.meta)}</div>
+${a.body.map(p => `<p style="margin:0;font-size:16px;line-height:1.65">${esc(p)}</p>`).join("")}<div class="acts" style="border-top:1px solid var(--line);margin-top:6px">${actionsRow(a)}</div>
+${a.src ? `<button class="btn" data-act="source" data-id="${a.id}" style="width:100%">View source ↗ <span style="font-weight:400;color:var(--mut)">${esc(a.srcName || "")}</span></button>` : ""}
+<button class="lnk" data-act="comment" data-id="${a.id}">${esc(a.commentLabel)}</button></article></div></div>`;
+}
+function vChat() {
+  const o = other(), msgs = Object.values(S.data.messages).filter(Boolean).sort((a, b) => a.at - b.at);
+  return `<div class="scr"><header class="hd" style="padding-left:6px"><button class="ib" data-act="back" aria-label="Back">${I.back(24)}</button>${av(o, 34, 14)}<div style="flex:1;margin-left:6px"><h1 style="font-size:16px">${esc(P[o].name)}</h1><div style="font-size:11px;color:var(--mut)">Private chat · only you two</div></div></header>
+<div class="sc" id="chatsc" style="padding:14px;display:flex;flex-direction:column;gap:10px;background:var(--card)">${msgs.length ? "" : `<p class="empty" style="margin:auto">No messages yet. Share a post or say hello.</p>`}
+${msgs.map(m => { const mine = m.from === S.me, it = m.item ? item(m.item) : null;
+    return `<div style="display:flex;flex-direction:column;align-items:${mine ? "flex-end" : "flex-start"};gap:4px">${it ? `<button data-act="open" data-id="${it.id}" style="width:240px;border-radius:16px;background:var(--bg);border:1px solid var(--line);display:flex;gap:10px;padding:8px;align-items:center">${thumb(it)}<span><span style="display:block;font-size:13px;font-weight:600;line-height:1.3">${esc(it.title)}</span><span style="display:block;font-size:11px;color:var(--mut);margin-top:2px">${esc(it.source)} · tap to open</span></span></button>` : ""}
+${m.text ? `<div class="bub" style="background:${mine ? "var(--acc)" : "var(--soft)"};color:${mine ? "#fff" : "var(--ink)"}">${esc(m.text)}</div>` : ""}<span style="font-size:10px;color:var(--mut)">${mine ? "You" : esc(P[m.from] ? P[m.from].name : "")} · ${ago(m.at)}</span></div>`; }).join("")}</div>
+<form data-form="msg" style="flex:none;display:flex;gap:8px;padding:10px 12px;border-top:1px solid var(--line)"><input id="msg" data-in="msg" class="fld" aria-label="Message" value="${esc(UI.drafts.msg || "")}" placeholder="Message ${esc(P[o].name)}…"><button class="btn pri" type="submit" style="border-radius:22px">Send</button></form></div>`;
+}
+function vActivity() {
+  const me = S.me, o = other(), verbs = { like: "liked", save: "saved", read: "finished reading", want: "wants to read" };
+  let ev = Object.values(S.data.marks).filter(Boolean).map(m => ({ by: m.by, verb: m.kind === "want" && m.by === me ? "want to read" : verbs[m.kind], item: m.item, at: m.at }))
+    .concat(Object.values(S.data.comments).filter(Boolean).map(c => ({ by: c.by, verb: "commented on", item: c.item, at: c.at })))
+    .concat(Object.values(S.data.messages).filter(m => m && m.item).map(m => ({ by: m.from, verb: "shared with " + (m.from === me ? P[o].name : "you") + ":", item: m.item, at: m.at })));
+  ev = ev.filter(e => item(e.item) && (UI.act === "both" || (UI.act === "me" ? e.by === me : e.by === o))).sort((a, b) => b.at - a.at).slice(0, 100);
+  return `<div class="scr"><header class="hd" style="padding-left:6px"><button class="ib" data-act="back" aria-label="Back">${I.back(24)}</button><h1>Activity</h1></header>
+<div class="chips" style="padding:10px 14px;flex:none">${[["both", "Both of us"], ["me", "Me"], ["them", P[o].name]].map(([k, l]) => `<button class="chip${UI.act === k ? " on" : ""}" aria-pressed="${UI.act === k}" data-act="actf" data-f="${k}">${esc(l)}</button>`).join("")}</div>
+<div class="sc">${ev.length ? ev.map(e => { const it = item(e.item); return `<button class="row" data-act="open" data-id="${it.id}" style="border:0">${av(e.by, 38, 15)}<span style="flex:1;font-size:13px;line-height:1.4"><b>${e.by === me ? "You" : esc(P[e.by] ? P[e.by].name : "")}</b> ${esc(e.verb)} <b>${esc(it.short)}</b><span style="display:block;font-size:11px;color:var(--mut)">${ago(e.at)} · ${day(e.at)}</span></span><span style="width:40px;height:50px;flex:none;border-radius:4px;background:${it.thumbBg}"></span></button>`; }).join("") : `<p class="empty">Nothing here yet. Like, save or comment on a post.</p>`}</div></div>`;
+}
+function banner() {
+  if (S.mode === "local") return `<div class="banner">On this phone only. Use Export to send ${esc(P[other()].name)} a copy.</div>`;
+  if (S.mode === "sync" && !S.canWrite) return `<div class="banner">You can read but not save yet. Ask Viral to give you Editor access.</div>`;
+  if (S.stale) return `<div class="banner">Can’t reach sync right now. Showing the last saved data.</div>`;
+  return "";
+}
+
+/* ---------- sheets ---------- */
+function vSheet() {
+  if (!UI.sheet) return "";
+  const o = other(), si = deco(item(UI.sheetItem) || CAT.sacks);
+  let title = "", inner = "";
+  if (UI.sheet === "comments") {
+    const cs = commentsOn(si.id); title = "Comments";
+    inner = `<div style="overflow-y:auto;padding:14px 18px;display:flex;flex-direction:column;gap:14px;min-height:120px">${cs.length ? cs.map(c => `<div style="display:flex;gap:10px">${av(c.by, 32, 13)}<div style="font-size:14px;line-height:1.45"><b>${esc(P[c.by] ? P[c.by].name : "Someone")}</b> ${esc(c.text)}<div style="font-size:11px;color:var(--mut)">${ago(c.at)}</div></div></div>`).join("") : `<p class="empty" style="padding:20px 0">No comments yet. Start the conversation.</p>`}</div>
+<form data-form="comment" style="display:flex;gap:8px;padding:10px 12px 16px;border-top:1px solid var(--line);align-items:center">${av(S.me, 32, 13)}<input id="cm" data-in="cm" class="fld" aria-label="Add a comment" value="${esc(UI.drafts.cm || "")}" placeholder="Comment as ${esc(P[S.me].name)}…"><button class="btn" type="submit" style="background:none;color:var(--acc)">Post</button></form>`;
+  } else if (UI.sheet === "share") {
+    title = "Send to " + P[o].name;
+    inner = `<div style="padding:16px 18px 20px;display:flex;flex-direction:column;gap:14px"><div style="display:flex;gap:12px;align-items:center">${thumb(si)}<div><div style="font-size:14px;font-weight:600">${esc(si.title)}</div><div style="font-size:12px;color:var(--mut)">${esc(si.source)}</div></div></div>
+<form data-form="share" style="display:flex;flex-direction:column;gap:10px"><input id="sh" data-in="sh" class="fld" aria-label="Add a message" value="${esc(UI.drafts.sh || "")}" placeholder="Add a message (optional)" style="flex:none;width:100%;border-radius:10px"><button class="btn pri" type="submit" style="width:100%">${av(o, 26, 11)}Send to ${esc(P[o].name)}</button></form></div>`;
+  } else if (UI.sheet === "menu") {
+    title = "Menu";
+    inner = `<div style="padding:8px 10px 20px;display:flex;flex-direction:column">${S.mode === "local" ? `<button class="row" data-act="switch" style="border:0">Switch to ${esc(P[o].name)}</button>` : ""}<button class="row" data-act="go" data-to="activity" style="border:0">Activity and liked history</button><button class="row" data-act="export" style="border:0">Export likes, comments and notes (.txt)</button><button class="row" data-act="go" data-to="chat" style="border:0">Messages with ${esc(P[o].name)}</button><p style="margin:8px 16px 0;font-size:12px;color:var(--mut)">Everything is stored on this phone only.</p></div>`;
+  } else if (UI.sheet === "quick") {
+    title = "Quick look"; const cat = CATS[si.c];
+    inner = `<div style="overflow-y:auto;padding:14px 18px 22px;display:flex;flex-direction:column;gap:14px"><div style="display:flex;gap:14px;align-items:flex-start">${visual(si, false)}<div style="display:flex;flex-direction:column;gap:6px"><span class="pill" style="background:${cat[1]};color:${cat[2]}">${esc(cat[0])}</span><h3 style="margin:0;font-size:18px;line-height:1.25">${esc(si.title)}</h3><div style="font-size:13px;color:var(--mut)">${esc(si.meta)}</div></div></div>
+<div><h4 style="margin:0 0 6px;font-size:14px">Synopsis</h4><p style="margin:0;font-size:14px;line-height:1.55">${esc(si.synopsis)}</p></div>
+<div style="background:var(--card);border-radius:12px;padding:12px 14px"><h4 style="margin:0 0 6px;font-size:14px">Why it fits your categories</h4><p style="margin:0;font-size:13px;line-height:1.55;color:var(--mut)">${esc(si.why)}</p><div style="display:flex;flex-wrap:wrap;gap:6px;margin-top:10px">${(si.type === "book" ? ["Standalone", "Not a period drama", "Plain language"] : [si.type === "art" ? "Art story" : "Vedic text"]).map(x => `<span class="ok">${I.check(12)}${x}</span>`).join("")}</div></div>
+<div style="display:flex;gap:8px"><button class="btn pri" data-act="open" data-id="${si.id}" style="flex:1">${si.type === "book" ? "Open full card" : si.type === "exercise" ? "Open the exercise" : si.type === "art" ? "Read the story" : "Read the verse"}</button>${actionsRow(si).replace('style="margin-left:auto"', "")}</div></div>`;
+  } else if (UI.sheet === "verses") {
+    title = "Chapters and verses";
+    const t = UI.menuText;
+    const tabs = `<div class="chips" style="padding:10px 18px 4px">${[["gita", "Bhagavad Gita"], ["isha", "Upanishads"]].map(([k, l]) => `<button class="chip${t === k ? " on" : ""}" data-act="mtext" data-t="${k}">${l}</button>`).join("")}</div>`;
+    let list;
+    if (t === "isha") list = `<button class="chrow" data-act="mverse" data-c="0" data-v="1"><span class="chnum">1</span><span style="flex:1"><b style="display:block">Isha Upanishad</b><span style="font-size:12px;color:var(--mut)">Verse 1 · all is pervaded by the divine</span></span></button><p style="font-size:12px;color:var(--mut);margin:10px 4px">More Upanishad verses will be added here.</p>`;
+    else list = CHAPTERS.map(([n, m], i) => { const c = i + 1, open = UI.menuCh === c, len = chLen(c);
+      return `<button class="chrow" data-act="mch" data-c="${c}" aria-expanded="${open}"><span class="chnum">${c}</span><span style="flex:1"><b style="display:block;font-size:14px">${esc(m)}</b><span style="font-size:12px;color:var(--mut)">${esc(n)} · ${len} verses</span></span>${open ? I.up(18) : I.down(18)}</button>
+${open ? `<div class="vgrid">${Array.from({ length: len }, (x, k) => k + 1).map(v => `<button data-act="mverse" data-c="${c}" data-v="${v}" class="${UI.ch === c && UI.v === v && UI.text === "gita" ? "cur" : ""}${CUR[c + "-" + v] || S.data.explanations["bg-" + c + "-" + v] ? " star" : ""}" aria-label="Verse ${c}.${v}">${v}</button>`).join("")}</div>` : ""}`; }).join("");
+    inner = tabs + `<div style="overflow-y:auto;padding:4px 14px 20px">${list}<p style="font-size:12px;color:var(--mut);margin:12px 4px 0;display:flex;align-items:center;gap:6px"><span style="width:6px;height:6px;border-radius:3px;background:var(--acc)"></span>Verse has a written explanation</p></div>`;
+  }
+  return `<div class="sheet"><button class="scrim" data-act="close" aria-label="Close"></button><section class="panel" role="dialog" aria-label="${esc(title)}"><span aria-hidden="true" style="align-self:center;width:40px;height:4px;border-radius:2px;background:var(--line);margin-top:8px"></span><div class="top"><h2>${esc(title)}</h2><button class="ib" data-act="close" aria-label="Close">${I.x(20)}</button></div>${inner}</section></div>`;
+}
+function vNav() {
+  const L = locked() ? " disabled" : "", s = UI.screen;
+  const b = (to, lab, ic) => `<button data-act="go" data-to="${to}" aria-label="${lab}" class="${s === to ? "on" : ""}"${L}>${ic}<span class="dot"></span></button>`;
+  return `<nav class="nav" aria-label="Main">${b("home", "Home", I.home(26))}${b("explore", "Explore", I.search(26))}${b("daily", "Daily lessons", I.play(26))}${b("scripture", "Scriptures", I.book(26))}<button data-act="go" data-to="profile" aria-label="Profile: ${P[S.me].name}" class="${s === "profile" ? "on" : ""}"${L}>${av(S.me, 28, 12)}<span class="dot"></span></button></nav>`;
+}
+
+/* ---------- render ---------- */
+const root = document.getElementById("app");
+function render() {
+  if (S.mode === "connecting") return;
+  const a = document.activeElement, fid = a && a.id && a.tagName === "INPUT" ? a.id : null;
+  const selS = fid ? a.selectionStart : 0, selE = fid ? a.selectionEnd : 0;
+  const key = UI.screen + "|" + UI.openId + "|" + UI.ch + "." + UI.v + "|" + UI.text + "|" + UI.cat + "|" + UI.profTab;
+  const sc = root.querySelector(".scr .sc"); const top = sc && key === lastKey ? sc.scrollTop : 0;
+  const ps = root.querySelector(".panel > div[style*='overflow-y']"); const ptop = ps ? ps.scrollTop : 0;
+  const v = { home: vHome, explore: vExplore, daily: vDaily, scripture: vScripture, profile: vProfile, book: vBook, article: vArticle, chat: vChat, activity: vActivity }[UI.screen] || vHome;
+  root.innerHTML = v() + vNav() + vSheet() + (UI.toast ? `<div class="toast" role="status">${esc(UI.toast)}</div>` : "");
+  const sc2 = root.querySelector(".scr .sc"); if (sc2) sc2.scrollTop = top;
+  const ps2 = root.querySelector(".panel > div[style*='overflow-y']"); if (ps2) ps2.scrollTop = ptop;
+  if (UI.screen === "chat") { const n = Object.keys(S.data.messages).length, c = document.getElementById("chatsc"); if (c && n !== lastChatN) { c.scrollTop = c.scrollHeight; lastChatN = n; } }
+  if (fid) { const el = document.getElementById(fid); if (el) { el.focus(); try { el.setSelectionRange(selS, selE); } catch (e) {} } }
+  lastKey = key;
+}
+
+/* ---------- events ---------- */
+document.addEventListener("click", e => {
+  const el = e.target.closest("[data-act]"); if (!el || el.disabled) return;
+  const d = el.dataset, id = d.id;
+  switch (d.act) {
+    case "go": go(d.to); break;
+    case "chant": {
+      const a = new Audio(d.src);
+      a.play().catch(() => flash("The chant for this verse isn’t available yet."));
+      break;
+    }
+    case "back": go(UI.from && UI.from !== UI.screen ? UI.from : "home"); break;
+    case "like": toggle("like", id); break;
+    case "save": toggle("save", id, "Saved to " + P[S.me].name + "’s shelf", "Removed from saved"); break;
+    case "want": toggle("want", id, "Added to " + P[S.me].name + "’s reading list", "Removed from reading list"); break;
+    case "read": toggle("read", id, "Marked as read for " + P[S.me].name, "Unmarked as read"); break;
+    case "comment": UI.sheet = "comments"; UI.sheetItem = id; render(); setTimeout(() => { const i = document.getElementById("cm"); if (i) i.focus(); }, 50); break;
+    case "share": UI.sheet = "share"; UI.sheetItem = id; render(); break;
+    case "quick": UI.sheet = "quick"; UI.sheetItem = id; render(); break;
+    case "open": openItem(id); break;
+    case "sheet": UI.sheet = d.sheet; render(); break;
+    case "close": UI.sheet = null; render(); break;
+    case "story": go("explore", { cat: d.cat }); UI.drafts.q = ""; render(); break;
+    case "cat": UI.cat = d.cat; render(); break;
+    case "clearq": UI.drafts.q = ""; render(); break;
+    case "dprev": UI.dailyIdx = (UI.dailyIdx - 1 + DAILY.length) % DAILY.length; render(); break;
+    case "dnext": UI.dailyIdx = (UI.dailyIdx + 1) % DAILY.length; render(); break;
+    case "vprev": stepVerse(-1); break;
+    case "vnext": stepVerse(1); break;
+    case "vmenu": UI.sheet = "verses"; UI.menuText = UI.text; UI.menuCh = UI.ch; render(); { const cur = root.querySelector(".vgrid .cur"); if (cur) cur.scrollIntoView({ block: "center" }); } break;
+    case "mtext": UI.menuText = d.t; render(); break;
+    case "mch": UI.menuCh = UI.menuCh === +d.c ? 0 : +d.c; render(); break;
+    case "mverse": if (+d.c === 0) { UI.text = "isha"; UI.sheet = null; startLock(); render(); } else gotoVerse(+d.c, +d.v); break;
+    case "source": { const bk = CAT[d.id]; if (bk && bk.src) { window.VidyaNative ? VidyaNative.openLink(bk.src) : window.open(bk.src, "_blank"); } break; }
+    case "export": exportData(); break;
+    case "ptab": UI.profTab = d.tab; render(); break;
+    case "editbio": UI.editingBio = !UI.editingBio; UI.drafts.bio = (S.data.profiles[S.me] || {}).bio || ""; render(); break;
+    case "actf": UI.act = d.f; render(); break;
+    case "switch": S.me = other(); UI.sheet = null; saveLocal(); flash("Now using Vidya as " + P[S.me].name); break;
+  }
+});
+document.addEventListener("input", e => { const k = e.target.dataset && e.target.dataset.in; if (k) { UI.drafts[k] = e.target.value; if (k === "q") render(); } });
+document.addEventListener("submit", e => {
+  e.preventDefault();
+  const f = e.target.dataset.form, now = Date.now();
+  if (f === "comment" || f === "note") {
+    const k = f === "comment" ? "cm" : "note", t = (UI.drafts[k] || "").trim(), itemId = f === "comment" ? UI.sheetItem : e.target.dataset.id;
+    if (!t) return; UI.drafts[k] = ""; put("comments", newId(), { item: itemId, by: S.me, text: t.slice(0, 2000), at: now });
+  } else if (f === "share") {
+    put("messages", newId(), { from: S.me, item: UI.sheetItem, text: (UI.drafts.sh || "").trim().slice(0, 2000), at: now });
+    UI.drafts.sh = ""; UI.sheet = null; flash("Sent to " + P[other()].name);
+  } else if (f === "msg") {
+    const t = (UI.drafts.msg || "").trim(); if (!t) return; UI.drafts.msg = "";
+    put("messages", newId(), { from: S.me, item: null, text: t.slice(0, 2000), at: now });
+  } else if (f === "bio") {
+    UI.editingBio = false; put("profiles", S.me, Object.assign({}, S.data.profiles[S.me] || {}, { bio: (UI.drafts.bio || "").trim().slice(0, 200) })); flash("Profile updated");
+  }
+});
+
+/* ---------- boot ---------- */
+fetch("gita.json").then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }).then(rows => {
+  const m = {}, lens = {}; rows.forEach(r => { m[r.c + "-" + r.v] = r; lens[r.c] = Math.max(lens[r.c] || 0, r.v); });
+  S.gita = m; S.gitaLens = lens; render();
+}).catch(() => { S.gitaErr = true; render(); });
+
+function subscribe() {
+  const cols = { marks: null, comments: null, messages: q => q.orderBy("at", "desc").limit(800), profiles: null, explanations: null };
+  let fresh = 0;
+  const staleT = setTimeout(() => { S.stale = true; render(); }, 10000);
+  Object.keys(cols).forEach(col => {
+    let q = db.collection(col); if (cols[col]) q = cols[col](q);
+    q.onSnapshot(snap => {
+      const o = {}; snap.docs.forEach(d => { if (d.exists) o[d.id] = d.data(); });
+      S.data[col] = o;
+      if (!snap.metadata.fromCache) { fresh++; if (S.stale) S.stale = false; if (fresh >= 1) clearTimeout(staleT); }
+      render();
+    }, () => { S.stale = true; clearTimeout(staleT); render(); });
+  });
+}
+(() => {
+  S.mode = "local"; loadLocal(); render();
+  loadContentFrom("content/").then(() => render()).catch(() => {});
+  if (window.VidyaNative) VidyaNative.onBack(() => {
+    if (locked()) { flash("Keep reading for " + Math.ceil((UI.lockUntil - Date.now()) / 1000) + " more seconds"); return; }
+    if (UI.sheet) { UI.sheet = null; render(); return; }
+    if (UI.screen !== "home") { go(UI.from && UI.from !== UI.screen ? UI.from : "home"); return; }
+    VidyaNative.exitApp();
+  });
+})();
+}
+</script>
+</body>
+</html>

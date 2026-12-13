@@ -1,0 +1,6 @@
+{
+  "appId": "app.vidya.learn",
+  "appName": "Vidya",
+  "webDir": "www",
+  "android": { "allowMixedContent": false }
+}

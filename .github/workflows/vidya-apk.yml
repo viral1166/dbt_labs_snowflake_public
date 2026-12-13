@@ -1,0 +1,72 @@
+name: Build Vidya APK
+
+on:
+  push:
+    branches: [main, claude/beautiful-rubin-gh5cgb]
+    paths: ["vidya-app/**", ".github/workflows/vidya-apk.yml"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  apk:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: vidya-app
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+          cache-dependency-path: vidya-app/package-lock.json
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 21
+
+      - name: Install an Android platform (tries 37, then 36, then 35)
+        run: |
+          SDKM="$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager"
+          yes | "$SDKM" --sdk_root="$ANDROID_HOME" --licenses > /dev/null 2>&1 || true
+          for N in 37 36 35; do
+            if "$SDKM" --sdk_root="$ANDROID_HOME" "platforms;android-$N" > /tmp/sdk.log 2>&1 && ! grep -q "Failed to find" /tmp/sdk.log; then
+              echo "Using platform $N"; OK=$N; echo "PLATFORM=$N" >> "$GITHUB_ENV"; break
+            fi
+          done
+          test -n "$OK" || { cat /tmp/sdk.log; exit 1; }
+          echo "sdk.dir=$ANDROID_HOME" > "$GITHUB_WORKSPACE/vidya-app/android/local.properties"
+
+      - name: Build web bundle and sync Android project
+        run: |
+          npm ci
+          npm run build
+          npx cap sync android
+
+      - name: Build APK (phones and tablets, Android 8.0+)
+        working-directory: vidya-app/android
+        run: |
+          chmod +x gradlew
+          ./gradlew assembleDebug --no-daemon -PcompileSdkVersion=$PLATFORM -PtargetSdkVersion=$PLATFORM
+
+      - name: Copy APK
+        run: |
+          APK=$(find android -name '*.apk' -path '*outputs*' | head -1)
+          echo "Found $APK"; test -n "$APK"; cp "$APK" Vidya.apk && ls -l Vidya.apk
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Vidya-apk
+          path: vidya-app/Vidya.apk
+
+      - name: Publish release for easy phone download
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: vidya-build-${{ github.run_number }}
+          name: Vidya build ${{ github.run_number }}
+          make_latest: false
+          files: vidya-app/Vidya.apk
